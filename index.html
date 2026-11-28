@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>War Cove Arena — Paper Trading Battlefield</title>
+<style>
+  :root{
+    --bg:#0a0a0c; --panel:#141417; --panel2:#1a1a1f; --line:#2a2a30;
+    --gold:#d4af37; --gold-dim:#9a7f2a; --text:#e8e6df; --muted:#9a97a3;
+    --green:#3fb96b; --red:#e05252;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+       font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       -webkit-text-size-adjust:100%}
+  header{border-bottom:2px solid var(--gold);background:linear-gradient(180deg,#16161a,#0a0a0c);
+         padding:18px 16px 12px;text-align:center}
+  h1{margin:0;font-size:30px;letter-spacing:3px;color:var(--gold);font-weight:800}
+  h1 .sub{display:block;font-size:12px;letter-spacing:4px;color:var(--muted);margin-top:4px;font-weight:600}
+  #asof{margin-top:8px;font-size:13px;color:var(--text)}
+  .note{font-size:12px;color:var(--muted)}
+  .note.warn{color:var(--red)}
+  #ticker{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin-top:10px;font-size:14px}
+  .tick b{color:var(--gold)}
+  .stall{color:var(--red);font-style:normal;font-size:11px;text-transform:uppercase}
+  main{max-width:980px;margin:0 auto;padding:16px 12px 40px}
+  h2{color:var(--gold);font-size:17px;letter-spacing:2px;text-transform:uppercase;
+     border-bottom:1px solid var(--line);padding-bottom:6px;margin:26px 0 10px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+        padding:14px 16px;margin:0 0 16px}
+  .card h3{margin:0 0 8px;color:var(--gold);font-size:19px}
+  .card h4{margin:14px 0 6px;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+  .acct{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-bottom:8px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th{color:var(--muted);text-align:left;font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:6px 8px;border-bottom:1px solid #202026;white-space:nowrap}
+  td.num,th.num{text-align:right}
+  .num{text-align:right;font-variant-numeric:tabular-nums}
+  .rank{font-weight:800;color:var(--muted);width:34px}
+  .rank.r1{color:var(--gold);font-size:18px}
+  .rank.r2{color:#cfcfcf}
+  .rank.r3{color:#c98a4b}
+  .name{font-weight:700}
+  .strong{font-weight:800}
+  .pos{color:var(--green)} .neg{color:var(--red)} .flat{color:var(--muted)} .dim{color:var(--muted)}
+  .side{padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .side.long{background:#12351f;color:var(--green)}
+  .side.short{background:#3d1518;color:var(--red)}
+  #armies{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:14px;margin:6px 0 2px}
+  .army.green{color:var(--green)} .army.red{color:var(--red)}
+  .army span{color:inherit;font-weight:700}
+  #biggest{font-size:14px;margin-top:8px}
+  ul.results,ul#events{list-style:none;margin:0;padding:0;font-size:13px}
+  ul.results li,ul#events li{padding:3px 0;border-bottom:1px solid #1d1d22}
+  .scroll{overflow-x:auto}
+  footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 12px 30px;
+         border-top:1px solid var(--line)}
+  footer b{color:var(--gold-dim)}
+  @media (max-width:640px){
+    h1{font-size:23px}
+    table{font-size:12.5px}
+    td,th{padding:5px 5px}
+    .card{padding:12px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>⚔ WAR COVE ARENA <span class="sub">PAPER TRADING BATTLEFIELD</span></h1>
+  <div id="asof">Loading state…</div>
+  <div id="feednote" class="note">Loading live prices…</div>
+  <div id="ticker"></div>
+</header>
+<main>
+  <h2>Leaderboard</h2>
+  <div class="card scroll">
+    <table>
+      <thead><tr>
+        <th>#</th><th>Player</th><th class="num">Balance (live)</th><th class="num">Realized</th>
+        <th class="num">W–L</th><th class="num">Liqs</th><th class="num">Busts</th>
+        <th class="num">Streak</th><th class="num">Trades</th>
+      </tr></thead>
+      <tbody id="leaderboard"></tbody>
+    </table>
+    <div id="armies"></div>
+    <div id="biggest"></div>
+  </div>
+
+  <h2>Books</h2>
+  <div id="books"></div>
+
+  <h2>Recent events</h2>
+  <div class="card"><ul id="events"></ul></div>
+</main>
+<footer>
+  <b>WAR COVE ARENA</b> — a paper trading game. Balances are in sats; no real money is traded here.<br>
+  The board publishes every few minutes; position P&amp;L ticks live in your browser between publishes.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
