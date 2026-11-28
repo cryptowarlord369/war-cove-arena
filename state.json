@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1795910205.8781254,
- "published_ts": 1795910207.9304607,
+ "engine_ts": 1795910237.8564718,
+ "published_ts": 1795910238.186896,
  "prices": {
   "LTC": 43.78,
   "BTC": 59358.46,
-  "ETH": 1646.67,
+  "ETH": 1646.66,
   "BNB": 552.15,
   "SOL": 70.48
  },
  "price_timestamps": {
-  "LTC": 1795910205.8781254,
-  "BTC": 1795910205.8781254,
-  "ETH": 1795910205.8781254,
-  "BNB": 1795910205.8781254,
-  "SOL": 1795910205.8781254
+  "LTC": 1795910237.8564718,
+  "BTC": 1795910237.8564718,
+  "ETH": 1795910237.8564718,
+  "BNB": 1795910237.8564718,
+  "SOL": 1795910237.8564718
  },
- "price_ts": 1795910205.8781254,
+ "price_ts": 1795910237.8564718,
  "coins": [
   "LTC",
   "BTC",
@@ -37,13 +37,13 @@
  "armies": {
   "green": {
    "realized": -1709,
-   "open": 0,
+   "open": 1,
    "unrealized": 0
   },
   "red": {
    "realized": 0,
    "open": 4,
-   "unrealized": 1036
+   "unrealized": 1037
   }
  },
  "leaderboard": [
@@ -100,7 +100,7 @@
     "balance": 98291,
     "busts": 0,
     "streak": 1,
-    "last_cmd_ts": 1795909092.2398162
+    "last_cmd_ts": 1795910225.8254583
    },
    "positions": [
     {
@@ -154,7 +154,7 @@
      "ref_price": 1649.44,
      "carried_pnl": 0,
      "liq": 1731.912,
-     "upnl": 336,
+     "upnl": 337,
      "pct": 3.4,
      "opened_at": 1795909087.0656338,
      "segments": [
@@ -184,6 +184,27 @@
        "lev": 20,
        "carried_pnl": 0,
        "started_ts": 1795909092.2398162
+      }
+     ]
+    },
+    {
+     "position_id": "P000011",
+     "coin": "BNB",
+     "side": "long",
+     "lev": 20,
+     "entry": 552.15,
+     "ref_price": 552.15,
+     "carried_pnl": 0,
+     "liq": 524.5424999999999,
+     "upnl": 0,
+     "pct": 0.0,
+     "opened_at": 1795910225.8254583,
+     "segments": [
+      {
+       "ref_price": 552.15,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1795910225.8254583
       }
      ]
     }
@@ -518,6 +539,26 @@
       "position_id": "P000010"
      },
      "processed_ts": 1795909092.2398162
+    },
+    {
+     "intent_id": "1795910225825-873c325d-BNB-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "BNB",
+      "side": "long",
+      "lev": 20
+     },
+     "command": "!long BNB 20x",
+     "result": {
+      "status": "opened",
+      "side": "long",
+      "coin": "BNB",
+      "lev": 20,
+      "entry": 552.15,
+      "liq": 524.5424999999999,
+      "position_id": "P000011"
+     },
+     "processed_ts": 1795910225.8254583
     }
    ]
   },
@@ -618,7 +659,7 @@
    "ref_price": 1649.44,
    "carried_pnl": 0,
    "liq": 1731.912,
-   "upnl": 336,
+   "upnl": 337,
    "pct": 3.4,
    "opened_at": 1795909087.0656338,
    "segments": [
@@ -654,9 +695,32 @@
    ],
    "user": "astratrainee",
    "display": "AstraTrainee"
+  },
+  {
+   "position_id": "P000011",
+   "coin": "BNB",
+   "side": "long",
+   "lev": 20,
+   "entry": 552.15,
+   "ref_price": 552.15,
+   "carried_pnl": 0,
+   "liq": 524.5424999999999,
+   "upnl": 0,
+   "pct": 0.0,
+   "opened_at": 1795910225.8254583,
+   "segments": [
+    {
+     "ref_price": 552.15,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1795910225.8254583
+    }
+   ],
+   "user": "astratrainee",
+   "display": "AstraTrainee"
   }
  ],
- "open_positions_total": 4,
+ "open_positions_total": 5,
  "biggest_win": {
   "display": "AstraTrainee",
   "coin": "BTC",
@@ -680,6 +744,13 @@
   }
  ],
  "events": [
+  {
+   "ts": 1795910225.8254583,
+   "kind": "opened",
+   "user": "astratrainee",
+   "display": "AstraTrainee",
+   "text": "AstraTrainee opened LONG BNB 20x @ $552.15"
+  },
   {
    "ts": 1795909092.2398162,
    "kind": "opened",
