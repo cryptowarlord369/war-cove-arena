@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1795909089.5549579,
- "published_ts": 1795909090.9157364,
+ "engine_ts": 1795909118.3032196,
+ "published_ts": 1795909121.075811,
  "prices": {
-  "LTC": 43.77,
+  "LTC": 43.8,
   "BTC": 59442.13,
-  "ETH": 1649.44,
-  "BNB": 552.89,
-  "SOL": 70.71
+  "ETH": 1649.47,
+  "BNB": 552.88,
+  "SOL": 70.73
  },
  "price_timestamps": {
-  "LTC": 1795909089.5549579,
-  "BTC": 1795909089.5549579,
-  "ETH": 1795909089.5549579,
-  "BNB": 1795909089.5549579,
-  "SOL": 1795909089.5549579
+  "LTC": 1795909118.3032196,
+  "BTC": 1795909118.3032196,
+  "ETH": 1795909118.3032196,
+  "BNB": 1795909118.3032196,
+  "SOL": 1795909118.3032196
  },
- "price_ts": 1795909089.5549579,
+ "price_ts": 1795909118.3032196,
  "coins": [
   "LTC",
   "BTC",
@@ -42,8 +42,8 @@
   },
   "red": {
    "realized": 0,
-   "open": 3,
-   "unrealized": -528
+   "open": 4,
+   "unrealized": -556
   }
  },
  "leaderboard": [
@@ -100,7 +100,7 @@
     "balance": 98291,
     "busts": 0,
     "streak": 1,
-    "last_cmd_ts": 1795909087.0656338
+    "last_cmd_ts": 1795909092.2398162
    },
    "positions": [
     {
@@ -112,8 +112,8 @@
      "ref_price": 551.9,
      "carried_pnl": 0,
      "liq": 579.495,
-     "upnl": -359,
-     "pct": -3.6,
+     "upnl": -355,
+     "pct": -3.5,
      "opened_at": 1795905737.0518742,
      "segments": [
       {
@@ -154,8 +154,8 @@
      "ref_price": 1649.44,
      "carried_pnl": 0,
      "liq": 1731.912,
-     "upnl": 0,
-     "pct": 0.0,
+     "upnl": -4,
+     "pct": -0.0,
      "opened_at": 1795909087.0656338,
      "segments": [
       {
@@ -163,6 +163,27 @@
        "lev": 20,
        "carried_pnl": 0,
        "started_ts": 1795909087.0656338
+      }
+     ]
+    },
+    {
+     "position_id": "P000010",
+     "coin": "SOL",
+     "side": "short",
+     "lev": 20,
+     "entry": 70.72,
+     "ref_price": 70.72,
+     "carried_pnl": 0,
+     "liq": 74.256,
+     "upnl": -28,
+     "pct": -0.3,
+     "opened_at": 1795909092.2398162,
+     "segments": [
+      {
+       "ref_price": 70.72,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1795909092.2398162
       }
      ]
     }
@@ -477,6 +498,26 @@
       "position_id": "P000009"
      },
      "processed_ts": 1795909087.0656338
+    },
+    {
+     "intent_id": "1795909092239-beefb8dc-SOL-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "SOL",
+      "side": "short",
+      "lev": 20
+     },
+     "command": "!short SOL 20x",
+     "result": {
+      "status": "opened",
+      "side": "short",
+      "coin": "SOL",
+      "lev": 20,
+      "entry": 70.72,
+      "liq": 74.256,
+      "position_id": "P000010"
+     },
+     "processed_ts": 1795909092.2398162
     }
    ]
   },
@@ -531,8 +572,8 @@
    "ref_price": 551.9,
    "carried_pnl": 0,
    "liq": 579.495,
-   "upnl": -359,
-   "pct": -3.6,
+   "upnl": -355,
+   "pct": -3.5,
    "opened_at": 1795905737.0518742,
    "segments": [
     {
@@ -577,8 +618,8 @@
    "ref_price": 1649.44,
    "carried_pnl": 0,
    "liq": 1731.912,
-   "upnl": 0,
-   "pct": 0.0,
+   "upnl": -4,
+   "pct": -0.0,
    "opened_at": 1795909087.0656338,
    "segments": [
     {
@@ -590,9 +631,32 @@
    ],
    "user": "astratrainee",
    "display": "AstraTrainee"
+  },
+  {
+   "position_id": "P000010",
+   "coin": "SOL",
+   "side": "short",
+   "lev": 20,
+   "entry": 70.72,
+   "ref_price": 70.72,
+   "carried_pnl": 0,
+   "liq": 74.256,
+   "upnl": -28,
+   "pct": -0.3,
+   "opened_at": 1795909092.2398162,
+   "segments": [
+    {
+     "ref_price": 70.72,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1795909092.2398162
+    }
+   ],
+   "user": "astratrainee",
+   "display": "AstraTrainee"
   }
  ],
- "open_positions_total": 3,
+ "open_positions_total": 4,
  "biggest_win": {
   "display": "AstraTrainee",
   "coin": "BTC",
@@ -616,6 +680,13 @@
   }
  ],
  "events": [
+  {
+   "ts": 1795909092.2398162,
+   "kind": "opened",
+   "user": "astratrainee",
+   "display": "AstraTrainee",
+   "text": "AstraTrainee opened SHORT SOL 20x @ $70.72"
+  },
   {
    "ts": 1795909087.0656338,
    "kind": "opened",
