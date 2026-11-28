@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1795905708.6912954,
- "published_ts": 1795905708.9992378,
+ "engine_ts": 1795905738.8207498,
+ "published_ts": 1795905739.1400619,
  "prices": {
-  "LTC": 43.6,
-  "BTC": 59366.0,
-  "ETH": 1644.68,
-  "BNB": 551.85,
-  "SOL": 70.49
+  "LTC": 43.61,
+  "BTC": 59366.01,
+  "ETH": 1644.91,
+  "BNB": 551.9,
+  "SOL": 70.51
  },
  "price_timestamps": {
-  "LTC": 1795905708.6912954,
-  "BTC": 1795905708.6912954,
-  "ETH": 1795905708.6912954,
-  "BNB": 1795905708.6912954,
-  "SOL": 1795905708.6912954
+  "LTC": 1795905738.8207498,
+  "BTC": 1795905738.8207498,
+  "ETH": 1795905738.8207498,
+  "BNB": 1795905738.8207498,
+  "SOL": 1795905738.8207498
  },
- "price_ts": 1795905708.6912954,
+ "price_ts": 1795905738.8207498,
  "coins": [
   "LTC",
   "BTC",
@@ -42,7 +42,7 @@
   },
   "red": {
    "realized": 0,
-   "open": 0,
+   "open": 1,
    "unrealized": 0
   }
  },
@@ -100,9 +100,31 @@
     "balance": 98291,
     "busts": 0,
     "streak": 1,
-    "last_cmd_ts": 1795900017.8875494
+    "last_cmd_ts": 1795905737.0518742
    },
-   "positions": [],
+   "positions": [
+    {
+     "position_id": "P000007",
+     "coin": "BNB",
+     "side": "short",
+     "lev": 20,
+     "entry": 551.9,
+     "ref_price": 551.9,
+     "carried_pnl": 0,
+     "liq": 579.495,
+     "upnl": 0,
+     "pct": 0.0,
+     "opened_at": 1795905737.0518742,
+     "segments": [
+      {
+       "ref_price": 551.9,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1795905737.0518742
+      }
+     ]
+    }
+   ],
    "recent_results": [
     {
      "intent_id": "shadow-seed-BTC-long-1795861260335",
@@ -353,6 +375,26 @@
       "position_id": "P000006"
      },
      "processed_ts": 1795900017.8875494
+    },
+    {
+     "intent_id": "1795905737051-bd3ba02f-BNB-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "BNB",
+      "side": "short",
+      "lev": 20
+     },
+     "command": "!short BNB 20x",
+     "result": {
+      "status": "opened",
+      "side": "short",
+      "coin": "BNB",
+      "lev": 20,
+      "entry": 551.9,
+      "liq": 579.495,
+      "position_id": "P000007"
+     },
+     "processed_ts": 1795905737.0518742
     }
    ]
   },
@@ -397,8 +439,32 @@
    "recent_results": []
   }
  ],
- "open_positions": [],
- "open_positions_total": 0,
+ "open_positions": [
+  {
+   "position_id": "P000007",
+   "coin": "BNB",
+   "side": "short",
+   "lev": 20,
+   "entry": 551.9,
+   "ref_price": 551.9,
+   "carried_pnl": 0,
+   "liq": 579.495,
+   "upnl": 0,
+   "pct": 0.0,
+   "opened_at": 1795905737.0518742,
+   "segments": [
+    {
+     "ref_price": 551.9,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1795905737.0518742
+    }
+   ],
+   "user": "astratrainee",
+   "display": "AstraTrainee"
+  }
+ ],
+ "open_positions_total": 1,
  "biggest_win": {
   "display": "AstraTrainee",
   "coin": "BTC",
@@ -422,6 +488,13 @@
   }
  ],
  "events": [
+  {
+   "ts": 1795905737.0518742,
+   "kind": "opened",
+   "user": "astratrainee",
+   "display": "AstraTrainee",
+   "text": "AstraTrainee opened SHORT BNB 20x @ $551.9"
+  },
   {
    "ts": 1795900017.8875494,
    "kind": "closed",
