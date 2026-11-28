@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1795909058.7779043,
- "published_ts": 1795909060.713024,
+ "engine_ts": 1795909089.5549579,
+ "published_ts": 1795909090.9157364,
  "prices": {
-  "LTC": 43.76,
-  "BTC": 59442.11,
-  "ETH": 1649.28,
-  "BNB": 552.82,
+  "LTC": 43.77,
+  "BTC": 59442.13,
+  "ETH": 1649.44,
+  "BNB": 552.89,
   "SOL": 70.71
  },
  "price_timestamps": {
-  "LTC": 1795909058.7779043,
-  "BTC": 1795909058.7779043,
-  "ETH": 1795909058.7779043,
-  "BNB": 1795909058.7779043,
-  "SOL": 1795909058.7779043
+  "LTC": 1795909089.5549579,
+  "BTC": 1795909089.5549579,
+  "ETH": 1795909089.5549579,
+  "BNB": 1795909089.5549579,
+  "SOL": 1795909089.5549579
  },
- "price_ts": 1795909058.7779043,
+ "price_ts": 1795909089.5549579,
  "coins": [
   "LTC",
   "BTC",
@@ -42,8 +42,8 @@
   },
   "red": {
    "realized": 0,
-   "open": 2,
-   "unrealized": -502
+   "open": 3,
+   "unrealized": -528
   }
  },
  "leaderboard": [
@@ -100,7 +100,7 @@
     "balance": 98291,
     "busts": 0,
     "streak": 1,
-    "last_cmd_ts": 1795908445.5188682
+    "last_cmd_ts": 1795909087.0656338
    },
    "positions": [
     {
@@ -112,8 +112,8 @@
      "ref_price": 551.9,
      "carried_pnl": 0,
      "liq": 579.495,
-     "upnl": -333,
-     "pct": -3.3,
+     "upnl": -359,
+     "pct": -3.6,
      "opened_at": 1795905737.0518742,
      "segments": [
       {
@@ -142,6 +142,27 @@
        "lev": 20,
        "carried_pnl": 0,
        "started_ts": 1795908445.5188682
+      }
+     ]
+    },
+    {
+     "position_id": "P000009",
+     "coin": "ETH",
+     "side": "short",
+     "lev": 20,
+     "entry": 1649.44,
+     "ref_price": 1649.44,
+     "carried_pnl": 0,
+     "liq": 1731.912,
+     "upnl": 0,
+     "pct": 0.0,
+     "opened_at": 1795909087.0656338,
+     "segments": [
+      {
+       "ref_price": 1649.44,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1795909087.0656338
       }
      ]
     }
@@ -436,6 +457,26 @@
       "position_id": "P000008"
      },
      "processed_ts": 1795908445.5188682
+    },
+    {
+     "intent_id": "1795909087065-14c7f594-ETH-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "ETH",
+      "side": "short",
+      "lev": 20
+     },
+     "command": "!short ETH 20x",
+     "result": {
+      "status": "opened",
+      "side": "short",
+      "coin": "ETH",
+      "lev": 20,
+      "entry": 1649.44,
+      "liq": 1731.912,
+      "position_id": "P000009"
+     },
+     "processed_ts": 1795909087.0656338
     }
    ]
   },
@@ -490,8 +531,8 @@
    "ref_price": 551.9,
    "carried_pnl": 0,
    "liq": 579.495,
-   "upnl": -333,
-   "pct": -3.3,
+   "upnl": -359,
+   "pct": -3.6,
    "opened_at": 1795905737.0518742,
    "segments": [
     {
@@ -526,9 +567,32 @@
    ],
    "user": "astratrainee",
    "display": "AstraTrainee"
+  },
+  {
+   "position_id": "P000009",
+   "coin": "ETH",
+   "side": "short",
+   "lev": 20,
+   "entry": 1649.44,
+   "ref_price": 1649.44,
+   "carried_pnl": 0,
+   "liq": 1731.912,
+   "upnl": 0,
+   "pct": 0.0,
+   "opened_at": 1795909087.0656338,
+   "segments": [
+    {
+     "ref_price": 1649.44,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1795909087.0656338
+    }
+   ],
+   "user": "astratrainee",
+   "display": "AstraTrainee"
   }
  ],
- "open_positions_total": 2,
+ "open_positions_total": 3,
  "biggest_win": {
   "display": "AstraTrainee",
   "coin": "BTC",
@@ -552,6 +616,13 @@
   }
  ],
  "events": [
+  {
+   "ts": 1795909087.0656338,
+   "kind": "opened",
+   "user": "astratrainee",
+   "display": "AstraTrainee",
+   "text": "AstraTrainee opened SHORT ETH 20x @ $1,649.44"
+  },
   {
    "ts": 1795908445.5188682,
    "kind": "opened",
