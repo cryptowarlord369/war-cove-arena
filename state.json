@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1795892866.281111,
- "published_ts": 1795892870.0238624,
+ "engine_ts": 1795892899.1368964,
+ "published_ts": 1795892900.1784468,
  "prices": {
-  "LTC": 43.7,
-  "BTC": 59442.21,
-  "ETH": 1648.72,
-  "BNB": 552.45,
-  "SOL": 70.59
+  "LTC": 43.64,
+  "BTC": 59370.03,
+  "ETH": 1645.94,
+  "BNB": 551.97,
+  "SOL": 70.43
  },
  "price_timestamps": {
-  "LTC": 1795892866.281111,
-  "BTC": 1795892866.281111,
-  "ETH": 1795892866.281111,
-  "BNB": 1795892866.281111,
-  "SOL": 1795892866.281111
+  "LTC": 1795892899.1368964,
+  "BTC": 1795892899.1368964,
+  "ETH": 1795892899.1368964,
+  "BNB": 1795892899.1368964,
+  "SOL": 1795892899.1368964
  },
- "price_ts": 1795892866.281111,
+ "price_ts": 1795892899.1368964,
  "coins": [
   "LTC",
   "BTC",
@@ -36,9 +36,9 @@
  },
  "armies": {
   "green": {
-   "realized": 0,
-   "open": 5,
-   "unrealized": -1090
+   "realized": 363,
+   "open": 4,
+   "unrealized": -2732
   },
   "red": {
    "realized": 0,
@@ -50,14 +50,14 @@
   {
    "user": "astratrainee",
    "display": "AstraTrainee",
-   "realized": 0,
-   "wins": 0,
+   "realized": 363,
+   "wins": 1,
    "losses": 0,
    "liqs": 0,
-   "trades": 0,
-   "balance": 100000,
+   "trades": 1,
+   "balance": 100363,
    "busts": 0,
-   "streak": 0
+   "streak": 1
   },
   {
    "user": "cryptowarlord369",
@@ -90,46 +90,19 @@
    "player": "AstraTrainee",
    "display": "AstraTrainee",
    "account": {
-    "realized": 0,
-    "wins": 0,
+    "realized": 363,
+    "wins": 1,
     "losses": 0,
     "liqs": 0,
-    "trades": 0,
-    "long_pnl": 0,
+    "trades": 1,
+    "long_pnl": 363,
     "short_pnl": 0,
-    "balance": 100000,
+    "balance": 100363,
     "busts": 0,
-    "streak": 0,
-    "last_cmd_ts": 1795892863.7045865
+    "streak": 1,
+    "last_cmd_ts": 1795892879.9016023
    },
    "positions": [
-    {
-     "position_id": "P000001",
-     "coin": "BTC",
-     "side": "long",
-     "lev": 50,
-     "entry": 59321.54,
-     "ref_price": 59442.21,
-     "carried_pnl": 407,
-     "liq": 58204.97984106,
-     "upnl": 407,
-     "pct": 4.1,
-     "opened_at": 1795872659.8390408,
-     "segments": [
-      {
-       "ref_price": 59321.54,
-       "lev": 20,
-       "carried_pnl": 0,
-       "started_ts": 1795872659.8390408
-      },
-      {
-       "ref_price": 59442.21,
-       "lev": 50,
-       "carried_pnl": 407,
-       "started_ts": 1795892863.7045865
-      }
-     ]
-    },
     {
      "position_id": "P000002",
      "coin": "ETH",
@@ -139,8 +112,8 @@
      "ref_price": 1648.73,
      "carried_pnl": 0,
      "liq": 1566.2935,
-     "upnl": -1,
-     "pct": -0.0,
+     "upnl": -338,
+     "pct": -3.4,
      "opened_at": 1795872659.9198437,
      "segments": [
       {
@@ -160,8 +133,8 @@
      "ref_price": 43.92,
      "carried_pnl": 0,
      "liq": 41.724,
-     "upnl": -1002,
-     "pct": -10.0,
+     "upnl": -1275,
+     "pct": -12.8,
      "opened_at": 1795872659.9630291,
      "segments": [
       {
@@ -181,8 +154,8 @@
      "ref_price": 70.78,
      "carried_pnl": 0,
      "liq": 67.241,
-     "upnl": -537,
-     "pct": -5.4,
+     "upnl": -989,
+     "pct": -9.9,
      "opened_at": 1795872660.0129094,
      "segments": [
       {
@@ -202,8 +175,8 @@
      "ref_price": 552.33,
      "carried_pnl": 0,
      "liq": 524.7135000000001,
-     "upnl": 43,
-     "pct": 0.4,
+     "upnl": -130,
+     "pct": -1.3,
      "opened_at": 1795892782.2421916,
      "segments": [
       {
@@ -337,6 +310,24 @@
       "position_id": "P000001"
      },
      "processed_ts": 1795892863.7045865
+    },
+    {
+     "intent_id": "shadow-1795892869070-8eac3576-BTC-close.json",
+     "intent": {
+      "action": "close",
+      "coin": "BTC",
+      "side": "long",
+      "position_id": "P000001"
+     },
+     "command": "!close long BTC",
+     "result": {
+      "status": "closed",
+      "pnl": 363,
+      "coin": "BTC",
+      "side": "long",
+      "position_id": "P000001"
+     },
+     "processed_ts": 1795892879.9016023
     }
    ]
   },
@@ -383,35 +374,6 @@
  ],
  "open_positions": [
   {
-   "position_id": "P000001",
-   "coin": "BTC",
-   "side": "long",
-   "lev": 50,
-   "entry": 59321.54,
-   "ref_price": 59442.21,
-   "carried_pnl": 407,
-   "liq": 58204.97984106,
-   "upnl": 407,
-   "pct": 4.1,
-   "opened_at": 1795872659.8390408,
-   "segments": [
-    {
-     "ref_price": 59321.54,
-     "lev": 20,
-     "carried_pnl": 0,
-     "started_ts": 1795872659.8390408
-    },
-    {
-     "ref_price": 59442.21,
-     "lev": 50,
-     "carried_pnl": 407,
-     "started_ts": 1795892863.7045865
-    }
-   ],
-   "user": "astratrainee",
-   "display": "AstraTrainee"
-  },
-  {
    "position_id": "P000002",
    "coin": "ETH",
    "side": "long",
@@ -420,8 +382,8 @@
    "ref_price": 1648.73,
    "carried_pnl": 0,
    "liq": 1566.2935,
-   "upnl": -1,
-   "pct": -0.0,
+   "upnl": -338,
+   "pct": -3.4,
    "opened_at": 1795872659.9198437,
    "segments": [
     {
@@ -443,8 +405,8 @@
    "ref_price": 43.92,
    "carried_pnl": 0,
    "liq": 41.724,
-   "upnl": -1002,
-   "pct": -10.0,
+   "upnl": -1275,
+   "pct": -12.8,
    "opened_at": 1795872659.9630291,
    "segments": [
     {
@@ -466,8 +428,8 @@
    "ref_price": 70.78,
    "carried_pnl": 0,
    "liq": 67.241,
-   "upnl": -537,
-   "pct": -5.4,
+   "upnl": -989,
+   "pct": -9.9,
    "opened_at": 1795872660.0129094,
    "segments": [
     {
@@ -489,8 +451,8 @@
    "ref_price": 552.33,
    "carried_pnl": 0,
    "liq": 524.7135000000001,
-   "upnl": 43,
-   "pct": 0.4,
+   "upnl": -130,
+   "pct": -1.3,
    "opened_at": 1795892782.2421916,
    "segments": [
     {
@@ -504,10 +466,38 @@
    "display": "AstraTrainee"
   }
  ],
- "open_positions_total": 5,
- "biggest_win": null,
- "biggest_wins": [],
+ "open_positions_total": 4,
+ "biggest_win": {
+  "display": "AstraTrainee",
+  "coin": "BTC",
+  "side": "long",
+  "lev": null,
+  "entry": null,
+  "exit": null,
+  "pnl": 363,
+  "ts": 1795892879.9016023
+ },
+ "biggest_wins": [
+  {
+   "display": "AstraTrainee",
+   "coin": "BTC",
+   "side": "long",
+   "lev": null,
+   "entry": null,
+   "exit": null,
+   "pnl": 363,
+   "ts": 1795892879.9016023
+  }
+ ],
  "events": [
+  {
+   "ts": 1795892879.9016023,
+   "kind": "closed",
+   "user": "astratrainee",
+   "display": "AstraTrainee",
+   "text": "AstraTrainee closed LONG BTC",
+   "pnl": 363
+  },
   {
    "ts": 1795892863.7045865,
    "kind": "adjusted",
