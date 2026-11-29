@@ -234,7 +234,7 @@
           '<td class="num">$' + fmtPrice(pos.entry) + '</td>' +
           '<td class="num neg">$' + fmtPrice(pos.liq) + '</td>' +
           '<td class="num ' + pnlClass(pos.carried_pnl) + '">' + fmtSats(pos.carried_pnl) + '</td>' +
-          '<td class="num ' + pnlClass(u) + '">' + fmtSats(u) + '</td>' +
+          '<td class="num ' + pnlClass(u) + '"><b>' + fmtSats(u) + '</b></td>' +
           '<td class="num ' + pnlClass(tot) + '"><b>' + fmtSats(tot) + '</b></td></tr>');
       });
     });
