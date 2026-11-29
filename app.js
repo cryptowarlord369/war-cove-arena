@@ -132,9 +132,20 @@
     // leaderboard (balance ticks live: balance + live uPnL)
     var byUser = {};
     (state.players || []).forEach(function (pl) { byUser[pl.user] = pl; });
-    var rows = (state.leaderboard || []).map(function (e, i) {
+    // Rank by the same live equity the table displays (owner rule 2026-11-28:
+    // the top leader holds the most sats, as shown — never order vs numbers drift).
+    var entries = (state.leaderboard || []).map(function (e) {
       var pl = byUser[e.user];
       var eq = pl ? bookEquity(pl.account, pl.positions, prices) : e.balance;
+      return { e: e, eq: eq };
+    });
+    entries.sort(function (a, b) {
+      return (b.eq - a.eq) || (b.e.realized - a.e.realized) ||
+        String(a.e.display).localeCompare(String(b.e.display));
+    });
+    var rows = entries.map(function (en, i) {
+      var e = en.e;
+      var eq = en.eq;
       var streak = e.streak > 0 ? '+' + e.streak : String(e.streak);
       return '<tr>' +
         '<td class="rank r' + (i + 1) + '">' + (i + 1) + '</td>' +
@@ -206,6 +217,28 @@
         (results ? '<h4>Recent results</h4><ul class="results">' + results + '</ul>' : '') +
         '</section>';
     }).join('');
+
+    // open positions — one table across all books (owner request 2026-11-28,
+    // Longshot-style: leverage, entry, liq, and sats up/down per trade, live)
+    var op = [];
+    (state.players || []).forEach(function (pl) {
+      (pl.positions || []).forEach(function (pos) {
+        var p = effPrice(pos.coin);
+        var u = (p != null) ? computeUpnl(pos, p) : pos.upnl;
+        var tot = (pos.carried_pnl || 0) + u;
+        op.push('<tr>' +
+          '<td class="name">' + esc(pl.display) + '</td>' +
+          '<td><b>' + esc(pos.coin) + '</b></td>' +
+          '<td><span class="side ' + pos.side + '">' + pos.side.toUpperCase() + '</span></td>' +
+          '<td class="num">' + pos.lev + 'x</td>' +
+          '<td class="num">$' + fmtPrice(pos.entry) + '</td>' +
+          '<td class="num neg">$' + fmtPrice(pos.liq) + '</td>' +
+          '<td class="num ' + pnlClass(pos.carried_pnl) + '">' + fmtSats(pos.carried_pnl) + '</td>' +
+          '<td class="num ' + pnlClass(u) + '">' + fmtSats(u) + '</td>' +
+          '<td class="num ' + pnlClass(tot) + '"><b>' + fmtSats(tot) + '</b></td></tr>');
+      });
+    });
+    $('openpos').innerHTML = op.join('') || '<tr><td colspan="9" class="dim">No open positions.</td></tr>';
 
     // desk calls (Dani + Lexa, from state.desk_calls)
     function callLine(c) {
