@@ -181,6 +181,68 @@ html.stream .podium-card b{margin:2px 0}
 html.stream .shot section:nth-of-type(1) table td{padding-top:4px;padding-bottom:4px}
 /* the per-book status sub-line is hidden on stream — the positions strip below shows every position in full */
 html.stream .lb-status{display:none}
+/* ===== Sections 4–7 (2026-11-29) — mirrored from Longshot's board =====
+   4 Win Race bar (under the chart) · 5 Field Radar bottom ticker ·
+   6 Biggest Winner top 3 · 7 Tap-a-soldier player panel. */
+/* 4 — Win Race */
+#winrace{margin-top:10px}
+.wr-head{display:flex;justify-content:space-between;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--sky);padding:2px 2px 6px}
+.wr-head #wr-pct{color:#fff;font-family:'IBM Plex Mono',monospace}
+.wr-bar{height:10px;background:#2a1317;border-radius:999px;overflow:hidden;display:flex}
+.wr-bar #wr-green{display:block;height:100%;background:var(--green);transition:width .6s ease}
+.wr-bar .wr-redfill{flex:1;background:var(--red);opacity:.9}
+.wr-legend{display:flex;justify-content:space-between;padding:7px 2px 0;font-size:12px;font-weight:700}
+.wr-legend .g{color:var(--green)} .wr-legend .r{color:var(--red)}
+.wr-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 18px;padding:5px 2px 0;font-size:12px;color:var(--mut);font-family:'IBM Plex Mono',monospace}
+html.stream #winrace{display:none}
+/* 6 — Biggest Winner banner + top-3 podium */
+.bigwin{display:flex;flex-direction:column;gap:7px;align-items:center;text-align:center;margin:12px 0 4px;
+  padding:16px 14px;border:1px solid var(--gold);border-radius:12px;
+  background:linear-gradient(180deg,rgba(255,201,64,.14),rgba(255,201,64,.04),rgba(255,201,64,.14));
+  box-shadow:0 0 24px rgba(255,201,64,.20);font-size:15px}
+.bigwin[hidden]{display:none}
+.bigwin .bw-holo{width:100%;padding:8px 10px;border:1px solid rgba(57,255,136,.75);border-radius:9px;
+  background:linear-gradient(180deg,rgba(57,255,136,.22),rgba(57,255,136,.07) 55%,rgba(57,255,136,.20));
+  color:#5cff9d;font-weight:900;letter-spacing:.14em;font-size:14.5px;
+  text-shadow:0 0 6px rgba(57,255,136,.95),0 0 18px rgba(57,255,136,.65);box-shadow:0 0 16px rgba(57,255,136,.40)}
+.bigwin .bigwin-label{font-weight:900;letter-spacing:.12em;color:var(--gold);font-size:16px}
+.bigwin #bigWinWho{font-size:19px}
+.bigwin #bigWinTrade{font-size:14px;color:var(--mut);font-family:'IBM Plex Mono',monospace}
+.bigwin .bigwin-pnl{color:var(--green);font-size:23px;font-family:'IBM Plex Mono',monospace}
+.bigwin .bw-podium{width:100%;border-top:1px solid rgba(255,201,64,.35);padding-top:9px;display:flex;flex-direction:column;gap:7px}
+.bigwin .bw-place{display:flex;flex-direction:column;gap:1px;align-items:center;padding:7px 8px;border-radius:9px;font-size:13px;line-height:1.45}
+.bigwin .bw-place .bw-rank{font-weight:900;letter-spacing:.1em;font-size:12.5px}
+.bigwin .bw-place .bw-trade{color:var(--mut);font-family:'IBM Plex Mono',monospace;font-size:12px}
+.bigwin .bw-place .bw-pnl2{font-weight:900;color:var(--green);font-family:'IBM Plex Mono',monospace}
+.bigwin .bw-place.silver{background:linear-gradient(180deg,rgba(192,198,208,.14),rgba(192,198,208,.04));border:1px solid rgba(192,198,208,.55)}
+.bigwin .bw-place.silver .bw-rank{color:#c0c6d0}
+.bigwin .bw-place.bronze{background:linear-gradient(180deg,rgba(205,127,50,.14),rgba(205,127,50,.04));border:1px solid rgba(205,127,50,.55)}
+.bigwin .bw-place.bronze .bw-rank{color:#cd7f32}
+/* 7 — Tap-a-soldier */
+#leaderboard tr[data-user],.podium-card[data-user]{cursor:pointer}
+#leaderboard tr.selected td{background:rgba(0,200,255,.10)}
+#leaderboard tr.selected td.name{color:#fff}
+.podium-card.selected{outline:2px solid var(--cyan);outline-offset:2px}
+#playerpanel{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+#playerName{margin-top:8px;font-size:18px;font-weight:900;color:#fff}
+#playerNote{font-size:12px;color:var(--mut);margin-top:1px}
+.player-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.player-grid div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 11px}
+.player-grid label{display:block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.player-grid b{font-family:'IBM Plex Mono',monospace;font-size:14px}
+/* 5 — Field Radar bottom ticker */
+body{padding-bottom:48px}
+#radar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:stretch;
+  background:#050d18;border-top:1px solid var(--line);box-shadow:0 -4px 18px rgba(0,0,0,.45);height:40px}
+.radar-label{display:flex;align-items:center;background:var(--gold);color:#111;font-weight:900;
+  letter-spacing:.1em;font-size:11px;padding:0 12px;white-space:nowrap}
+.radar-track{white-space:nowrap;overflow:hidden;flex:1;display:flex;align-items:center}
+.radar-inner{display:inline-block;padding-left:100%;animation-name:radar-scroll;animation-timing-function:linear;
+  animation-iteration-count:infinite;font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--mut)}
+.radar-inner b{color:var(--text)}
+@keyframes radar-scroll{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion: reduce){.radar-inner{animation:none;padding-left:12px}}
+html.stream main{padding-bottom:52px}
 html.stream #openpos{display:grid;grid-template-columns:repeat(auto-fill,minmax(600px,1fr));gap:5px}
 html.stream .pos-row{margin:0;padding:3px 9px;gap:3px 10px;flex-wrap:nowrap;overflow:hidden}
 html.stream .pos-num{white-space:nowrap}
@@ -212,6 +274,12 @@ html.stream .pos-num b{font-size:12px}
     <div class="tgl" id="tf-tgl"></div>
     <div id="chart-wrap"><canvas id="chart"></canvas></div>
     <div id="chart-meta"></div>
+    <div id="winrace">
+      <div class="wr-head"><span id="wr-label">WIN RACE — LTC 6H BATTLE RANGE</span><span id="wr-pct">—</span></div>
+      <div class="wr-bar"><span id="wr-green" style="width:50%"></span><span class="wr-redfill"></span></div>
+      <div class="wr-legend"><span class="g">● GREEN ARMY <span id="wr-green-label">—</span></span><span class="r"><span id="wr-red-label">—</span> RED ARMY ●</span></div>
+      <div class="wr-meta"><span id="wr-bulls">Bulls —</span><span id="wr-bears">Bears —</span></div>
+    </div>
     <div class="small mut">Scroll to zoom · drag to pan · double-click to reset. The live forming candle is outlined in cyan. Prices: Binance.</div>
   </section>
 
@@ -242,7 +310,26 @@ html.stream .pos-num b{font-size:12px}
     <table><thead><tr><th>#</th><th>Trader</th><th class="num">Balance</th><th class="num">Realized</th><th class="num">W–L</th><th class="num">Liqs</th><th class="num">Busts</th><th class="num">Streak</th><th class="num">Trades</th></tr></thead>
     <tbody id="leaderboard"></tbody></table>
     <div id="armies"></div>
-    <div id="biggest"></div>
+    <aside class="bigwin" id="bigWin" hidden>
+      <div class="bw-holo">🐺 ⚔️ WAR COVE BIGGEST WINNER 👑 🏆 ★</div>
+      <div>🏆 <span class="bigwin-label">BIGGEST WIN SO FAR</span></div>
+      <b id="bigWinWho">—</b>
+      <span id="bigWinTrade">—</span>
+      <b class="bigwin-pnl" id="bigWinPnl">—</b>
+      <div class="bw-podium" id="bigWinPodium"></div>
+    </aside>
+    <div id="playerpanel">
+      <h4>🎖 Player / Balance</h4>
+      <p class="small mut" style="margin:0">Tap a name on the leaderboard or podium to load them here.</p>
+      <div id="playerName">—</div>
+      <div id="playerNote">—</div>
+      <div class="player-grid">
+        <div><label>Balance</label><b id="playerBal">—</b></div>
+        <div><label>Army</label><b id="playerArmy">—</b></div>
+        <div><label>Open P&amp;L</label><b id="playerPnl">—</b></div>
+        <div><label>Rank</label><b id="playerRank">—</b></div>
+      </div>
+    </div>
   </section>
 
   <section>
@@ -272,6 +359,7 @@ html.stream .pos-num b{font-size:12px}
 
 </main>
 <footer>WAR COVE ARENA — short the top, long the bottom. Paper game — no real money.</footer>
-<script src="app.js?v=20261129-10"></script>
+<div id="radar" aria-label="Field Radar updates"><div class="radar-label">FIELD RADAR</div><div class="radar-track"><div class="radar-inner" id="radar-inner">Standing by for the first radar sweep…</div></div></div>
+<script src="app.js?v=20261129-11"></script>
 </body>
 </html>

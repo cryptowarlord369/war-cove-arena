@@ -62,6 +62,8 @@
 
   var COIN_SYMBOLS = { LTC: 'LTCUSDT', BTC: 'BTCUSDT', ETH: 'ETHUSDT', BNB: 'BNBUSDT', SOL: 'SOLUSDT' };
   var state = null;          // last published state.json
+  var selectedUser = null;   // tap-a-soldier selection (section 7)
+  var lastRadar = '';        // field radar content guard (section 5)
   var livePrices = null;     // {COIN: price} from Binance, null until first success
   var priceError = false;    // last live fetch failed
   var live24 = null;         // {COIN: {chg, high, low}} 24h stats from Binance
@@ -153,7 +155,7 @@
       var pl2 = byUser[e.user];
       var fp = pl2 && pl2.positions && pl2.positions[0];
       var status = fp ? (esc(fp.coin) + ' ' + fp.side.toUpperCase() + ' ' + fp.lev + 'x @ $' + fmtPrice(fp.entry)) : 'on the books';
-      return '<tr>' +
+      return '<tr data-user="' + esc(e.user) + '"' + (selectedUser === e.user ? ' class="selected"' : '') + '>' +
         '<td class="rank r' + (i + 1) + '">' + (i + 1) + '</td>' +
         '<td class="name">' + esc(e.display) + '<span class="lb-status">' + status + '</span></td>' +
         '<td class="num strong">' + fmtPlain(eq) + '</td>' +
@@ -174,9 +176,40 @@
     ];
     $('podium').innerHTML = entries.slice(0, 3).map(function (en, i) {
       var e = en.e;
-      return '<div class="podium-card ' + tiers[i].cls + '"><small>' + tiers[i].label + '</small>' +
+      return '<div class="podium-card ' + tiers[i].cls + (selectedUser === e.user ? ' selected' : '') + '" data-user="' + esc(e.user) + '"><small>' + tiers[i].label + '</small>' +
         '<b>' + esc(e.display) + '</b><span>' + fmtPlain(en.eq) + ' sats · ' + e.wins + 'W–' + e.losses + 'L</span></div>';
     }).join('');
+
+    // tap-a-soldier panel (section 7, 2026-11-29 — Longshot mirror):
+    // the tapped book, live — defaults to the #1 book.
+    if (!selectedUser || !byUser[selectedUser]) {
+      selectedUser = entries.length ? entries[0].e.user : null;
+    }
+    if (selectedUser && byUser[selectedUser]) {
+      var spl = byUser[selectedUser];
+      var sEq = bookEquity(spl.account, spl.positions, prices);
+      var sLong = 0, sShort = 0, sPnl = 0;
+      (spl.positions || []).forEach(function (pos) {
+        var p = effPrice(pos.coin);
+        var u = (p != null) ? computeUpnl(pos, p) : pos.upnl;
+        sPnl += (pos.carried_pnl || 0) + u;
+        if (pos.side === 'long') sLong++; else sShort++;
+      });
+      var sfp = spl.positions && spl.positions[0];
+      $('playerName').textContent = spl.display;
+      $('playerNote').textContent = sfp
+        ? sfp.coin + ' ' + sfp.side.toUpperCase() + ' ' + sfp.lev + 'x @ $' + fmtPrice(sfp.entry) +
+          (spl.positions.length > 1 ? ' · +' + (spl.positions.length - 1) + ' more open' : '')
+        : 'No open positions — standing by';
+      $('playerBal').textContent = fmtPlain(sEq) + ' sats';
+      $('playerArmy').textContent = (sLong && sShort) ? '⚔ Mixed — long & short'
+        : sLong ? '🟢 Green — riding long' : sShort ? '🔴 Red — riding short' : '— No open position';
+      var pnlEl = $('playerPnl');
+      var hasPos = !!(spl.positions && spl.positions.length);
+      pnlEl.textContent = hasPos ? fmtSats(sPnl) + ' sats' : '—';
+      pnlEl.className = hasPos ? pnlClass(sPnl) : '';
+      $('playerRank').textContent = '#' + (rankOf[selectedUser] || '—');
+    }
 
     // armies
     if (state.armies) {
@@ -189,12 +222,29 @@
         fmtSats(state.armies.red.unrealized) + '</span></span>';
     }
 
-    if (state.biggest_win) {
-      var bw = state.biggest_win;
-      $('biggest').innerHTML = '🏆 BIGGEST WIN SO FAR — <b>' + esc(bw.display) + '</b> · ' +
-        esc(bw.side).toUpperCase() + ' ' + esc(bw.coin) + (bw.lev ? ' ' + bw.lev + 'x' : '') +
-        ' · <span class="pos"><b>' + fmtSats(bw.pnl) + ' sats</b></span>';
-    }
+    // biggest winner — top 3 (section 6, 2026-11-29 — Longshot mirror):
+    // banner for #1, silver/bronze places for #2/#3, all from the
+    // publisher's biggest_wins (fallback: the single biggest_win).
+    var winsList = (state.biggest_wins && state.biggest_wins.length) ? state.biggest_wins
+      : (state.biggest_win ? [state.biggest_win] : []);
+    var bwEl = $('bigWin');
+    if (winsList.length) {
+      var bw = winsList[0];
+      bwEl.hidden = false;
+      $('bigWinWho').textContent = bw.display || '—';
+      $('bigWinTrade').textContent = (bw.side === 'long' ? 'LONG' : 'SHORT') + ' ' + bw.coin +
+        (bw.lev ? ' ' + bw.lev + 'x' : '') + ' · $' + fmtPrice(bw.entry) + ' → $' + fmtPrice(bw.exit);
+      $('bigWinPnl').textContent = '+' + fmtPlain(bw.pnl) + ' sats';
+      var places = [['silver', '🥈 2ND PLACE'], ['bronze', '🥉 3RD PLACE']];
+      $('bigWinPodium').innerHTML = winsList.slice(1, 3).map(function (w, i) {
+        return '<div class="bw-place ' + places[i][0] + '"><span class="bw-rank">' + places[i][1] + '</span>' +
+          '<b>' + esc(w.display || '—') + '</b>' +
+          '<span class="bw-trade">' + (w.side === 'long' ? 'LONG' : 'SHORT') + ' ' + esc(w.coin) +
+          (w.lev ? ' ' + w.lev + 'x' : '') + ' · $' + fmtPrice(w.entry) + ' → $' + fmtPrice(w.exit) + '</span>' +
+          '<span class="bw-pnl2">+' + fmtPlain(w.pnl) + ' sats</span></div>';
+      }).join('');
+      $('bigWinPodium').style.display = winsList.length > 1 ? '' : 'none';
+    } else { bwEl.hidden = true; }
 
     // coin cards (section 3, 2026-11-29): one card per desk coin — live
     // price, 24h change/range from Binance, and the desk's live position on
@@ -344,6 +394,37 @@
         ? ' <span class="' + pnlClass(ev.pnl) + '">' + fmtSats(ev.pnl) + '</span>' : '';
       return '<li><span class="dim">' + fmtTime(ev.ts) + '</span> ' + esc(ev.text) + pnl + '</li>';
     }).join('') || '<li class="dim">No events yet.</li>';
+
+    // field radar ticker (section 5, 2026-11-29 — Longshot mirror):
+    // prices, the latest battlefield events, the latest desk calls and the
+    // biggest win run through the bottom bar. Rebuilt only when the content
+    // actually changes, so the scroll never restarts on a price tick.
+    var radarItems = [];
+    (state.coins || Object.keys(COIN_SYMBOLS)).forEach(function (c) {
+      var p = effPrice(c);
+      if (p != null) radarItems.push('<b>' + c + '</b> $' + fmtPrice(p));
+    });
+    (state.events || []).slice(0, 8).forEach(function (ev) { radarItems.push(esc(ev.text)); });
+    var dcR = state.desk_calls || {};
+    (dcR.dani || []).slice(0, 3).forEach(function (c) {
+      radarItems.push('🎯 DANI — ' + esc(c.coin) + ' ' + esc(c.frame) + ' ' +
+        esc(String(c.kind || '').replace('_', ' ')) + ' ' + esc(c.state || ''));
+    });
+    (dcR.lexa || []).slice(0, 3).forEach(function (c) {
+      radarItems.push('🎯 LEXA — ' + esc(c.coin) + ' ' + esc(c.frame) + ' ' +
+        esc(String(c.kind || '').replace('_', ' ')) + ' ' + esc(c.state || ''));
+    });
+    if (winsList.length) {
+      radarItems.push('🏆 BIGGEST WIN — ' + esc(winsList[0].display || '') + ' +' + fmtPlain(winsList[0].pnl) + ' sats');
+    }
+    var radarText = radarItems.join(' &nbsp;⚔&nbsp; ');
+    if (radarText && radarText !== lastRadar) {
+      lastRadar = radarText;
+      var ri = $('radar-inner');
+      ri.innerHTML = radarText;
+      var plainLen = (ri.textContent || '').length;
+      ri.style.animationDuration = Math.max(30, Math.round(plainLen * 0.16)) + 's';
+    }
   }
 
   function loadState() {
@@ -391,6 +472,18 @@
       .catch(function () { /* keep last 24h stats; cards fall back to — */ });
   }
 
+  // tap-a-soldier selection (section 7): delegated clicks survive the
+  // per-second re-renders because they live on the containers, not the rows.
+  function selectUser(u) { if (u && u !== selectedUser) { selectedUser = u; render(); } }
+  $('leaderboard').addEventListener('click', function (ev) {
+    var tr = ev.target.closest ? ev.target.closest('tr[data-user]') : null;
+    if (tr) selectUser(tr.getAttribute('data-user'));
+  });
+  $('podium').addEventListener('click', function (ev) {
+    var card = ev.target.closest ? ev.target.closest('[data-user]') : null;
+    if (card) selectUser(card.getAttribute('data-user'));
+  });
+
   loadState();
   tickPrices();
   tick24();
@@ -408,6 +501,7 @@
  * Coins: the five desk coins. Frames: MONTH/WEEK/DAY/6H/4H/3M.
  */
 (function(){
+  if (typeof document === 'undefined') return; // node (math tests): no DOM work
   const COINS=[["LTC","LTCUSDT"],["BTC","BTCUSDT"],["ETH","ETHUSDT"],["BNB","BNBUSDT"],["SOL","SOLUSDT"]];
   const TFS=[["MONTH","1M"],["WEEK","1w"],["DAY","1d"],["6H","6h"],["4H","4h"],["3M","3m"]];
   let coin="LTCUSDT", coinName="LTC", tf="6h", tfName="6H";
@@ -448,6 +542,29 @@
       if(view.count>candles.length) view.count=candles.length;
       draw(); drawMeta();
     }catch(e){ if(meta) meta.textContent='chart feed unavailable — retrying'; }
+    loadRace();
+  }
+  /* Win Race bar (section 4, 2026-11-29 — Longshot mirror): where live
+   * price sits inside the selected coin's forming 6H candle range —
+   * pct = (live − low)/(high − low) on the RAW 6H candle, bulls measure
+   * the distance left to the high, bears to the low. */
+  async function loadRace(){
+    try{
+      const r=await fetch(`https://data-api.binance.vision/api/v3/klines?symbol=${coin}&interval=6h&limit=2`);
+      const raw=await r.json();
+      const f=raw[raw.length-1]; if(!f) return;
+      const hi=+f[2], lo=+f[3], px=+f[4];
+      if(!(hi>lo) || !isFinite(px)) return;
+      const pct=Math.max(0,Math.min(100,(px-lo)/(hi-lo)*100));
+      const fp=v=>v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+      document.getElementById('wr-label').textContent=`WIN RACE — ${coinName} 6H BATTLE RANGE`;
+      document.getElementById('wr-pct').textContent=pct.toFixed(0)+'%';
+      document.getElementById('wr-green').style.width=pct.toFixed(1)+'%';
+      document.getElementById('wr-green-label').textContent=pct.toFixed(0)+'% — '+(pct>=50?'Pressing the high':'Building');
+      document.getElementById('wr-red-label').textContent=(100-pct).toFixed(0)+'% — '+(pct<50?'Pressing the low':'Building');
+      document.getElementById('wr-bulls').textContent=`Bulls $${fp(hi-px)} to the 6H high $${fp(hi)}`;
+      document.getElementById('wr-bears').textContent=`Bears $${fp(px-lo)} to the low $${fp(lo)}`;
+    }catch(e){ /* keep the last race read */ }
   }
   function drawMeta(){
     const k=candles[candles.length-1]; if(!k) return;
