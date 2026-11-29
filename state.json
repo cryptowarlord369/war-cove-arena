@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1795926496.787335,
- "published_ts": 1795926497.5197392,
+ "engine_ts": 1795926526.530233,
+ "published_ts": 1795926530.2236068,
  "prices": {
   "LTC": 43.58,
   "BTC": 59278.58,
-  "ETH": 1641.72,
+  "ETH": 1641.77,
   "BNB": 550.3,
-  "SOL": 70.28
+  "SOL": 70.26
  },
  "price_timestamps": {
-  "LTC": 1795926496.787335,
-  "BTC": 1795926496.787335,
-  "ETH": 1795926496.787335,
-  "BNB": 1795926496.787335,
-  "SOL": 1795926496.787335
+  "LTC": 1795926526.530233,
+  "BTC": 1795926526.530233,
+  "ETH": 1795926526.530233,
+  "BNB": 1795926526.530233,
+  "SOL": 1795926526.530233
  },
- "price_ts": 1795926496.787335,
+ "price_ts": 1795926526.530233,
  "coins": [
   "LTC",
   "BTC",
@@ -43,7 +43,7 @@
   "red": {
    "realized": 1253,
    "open": 3,
-   "unrealized": 474
+   "unrealized": 617
   }
  },
  "leaderboard": [
@@ -226,8 +226,8 @@
      "ref_price": 70.33,
      "carried_pnl": 28,
      "liq": 71.74053848,
-     "upnl": 383,
-     "pct": 3.8,
+     "upnl": 526,
+     "pct": 5.3,
      "opened_at": 1795925073.8289776,
      "segments": [
       {
@@ -1185,7 +1185,7 @@
     "balance": 100000,
     "busts": 0,
     "streak": 0,
-    "last_cmd_ts": 1795917992.2381685
+    "last_cmd_ts": 1795926521.4796612
    },
    "positions": [
     {
@@ -1219,11 +1219,11 @@
      "position_id": "P000013",
      "coin": "LTC",
      "side": "long",
-     "lev": 50,
+     "lev": 10,
      "entry": 44.02,
-     "ref_price": 44.03,
-     "carried_pnl": 45,
-     "liq": 43.1454373,
+     "ref_price": 43.58,
+     "carried_pnl": -5065,
+     "liq": 41.429327,
      "upnl": -5065,
      "pct": -50.6,
      "opened_at": 1795916852.539671,
@@ -1239,6 +1239,12 @@
        "lev": 50,
        "carried_pnl": 45,
        "started_ts": 1795916863.6808589
+      },
+      {
+       "ref_price": 43.58,
+       "lev": 10,
+       "carried_pnl": -5065,
+       "started_ts": 1795926521.4796612
       }
      ]
     }
@@ -1395,6 +1401,28 @@
       "text": "your LTC LONG already rides at 50x. Name a different leverage to turn the dial."
      },
      "processed_ts": 1795917992.2381685
+    },
+    {
+     "intent_id": "1795926521479-6ba81215-LTC-push.json",
+     "intent": {
+      "action": "push",
+      "coin": "LTC",
+      "side": "long",
+      "lev": 10,
+      "position_id": "P000013"
+     },
+     "command": "!pull long LTC 10x",
+     "result": {
+      "status": "adjusted",
+      "coin": "LTC",
+      "side": "long",
+      "old_lev": 50,
+      "lev": 10,
+      "liq": 41.429327,
+      "carried_pnl": -5065,
+      "position_id": "P000013"
+     },
+     "processed_ts": 1795926521.4796612
     }
    ]
   },
@@ -1527,8 +1555,8 @@
    "ref_price": 70.33,
    "carried_pnl": 28,
    "liq": 71.74053848,
-   "upnl": 383,
-   "pct": 3.8,
+   "upnl": 526,
+   "pct": 5.3,
    "opened_at": 1795925073.8289776,
    "segments": [
     {
@@ -1626,11 +1654,11 @@
    "position_id": "P000013",
    "coin": "LTC",
    "side": "long",
-   "lev": 50,
+   "lev": 10,
    "entry": 44.02,
-   "ref_price": 44.03,
-   "carried_pnl": 45,
-   "liq": 43.1454373,
+   "ref_price": 43.58,
+   "carried_pnl": -5065,
+   "liq": 41.429327,
    "upnl": -5065,
    "pct": -50.6,
    "opened_at": 1795916852.539671,
@@ -1646,6 +1674,12 @@
      "lev": 50,
      "carried_pnl": 45,
      "started_ts": 1795916863.6808589
+    },
+    {
+     "ref_price": 43.58,
+     "lev": 10,
+     "carried_pnl": -5065,
+     "started_ts": 1795926521.4796612
     }
    ],
    "user": "cwl_lyratrainee",
@@ -1676,6 +1710,13 @@
   }
  ],
  "events": [
+  {
+   "ts": 1795926521.4796612,
+   "kind": "adjusted",
+   "user": "cwl_lyratrainee",
+   "display": "CWL_LyraTrainee",
+   "text": "CWL_LyraTrainee pushed LONG LTC to 10x (carried -5065)"
+  },
   {
    "ts": 1795925366.80719,
    "kind": "adjusted",
@@ -2749,6 +2790,6 @@
     "detail": "live -0.19% below 4H HA high; 3M PVC gap 0.00%"
    }
   ],
-  "updated": 1795926497.5197492
+  "updated": 1795926530.223617
  }
 }
