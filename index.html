@@ -125,7 +125,7 @@ html.stream #asof{margin:2px 20px 0;text-align:right}
 html.stream #feednote{display:none}
 html.stream main{flex:1;min-height:0;width:100%;max-width:none;margin:0;padding:8px 14px 12px;
   display:grid;gap:12px;grid-template-columns:minmax(0,1fr) 600px;
-  grid-template-rows:160px minmax(0,1fr) 344px;
+  grid-template-rows:154px minmax(0,1fr) 334px;
   grid-template-areas:"chart army" "chart dash" "pos pos"}
 html.stream main>section{margin:0;overflow:hidden}
 html.stream .shot{display:contents}
@@ -159,6 +159,12 @@ html.stream .shot section:nth-of-type(1) table th:nth-child(7),
 html.stream .shot section:nth-of-type(1) table td:nth-child(7){display:none}
 html.stream #armies{display:none}
 html.stream #biggest{font-size:14.5px}
+html.stream .shot section:nth-of-type(1) h4{margin:6px 0 2px}
+html.stream .podium-card{padding:6px 8px}
+html.stream .podium-card b{margin:2px 0}
+html.stream .shot section:nth-of-type(1) table td{padding-top:4px;padding-bottom:4px}
+/* the per-book status sub-line is hidden on stream — the positions strip below shows every position in full */
+html.stream .lb-status{display:none}
 html.stream #openpos{display:grid;grid-template-columns:repeat(auto-fill,minmax(600px,1fr));gap:5px}
 html.stream .pos-row{margin:0;padding:3px 9px;gap:3px 10px;flex-wrap:nowrap;overflow:hidden}
 html.stream .pos-num{white-space:nowrap}
