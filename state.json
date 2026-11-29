@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1795927595.6057222,
- "published_ts": 1795927597.7827456,
+ "engine_ts": 1795927627.4658515,
+ "published_ts": 1795927630.0942535,
  "prices": {
   "LTC": 43.74,
-  "BTC": 59311.98,
-  "ETH": 1643.9,
-  "BNB": 550.9,
+  "BTC": 59318.11,
+  "ETH": 1644.2,
+  "BNB": 550.97,
   "SOL": 70.38
  },
  "price_timestamps": {
-  "LTC": 1795927595.6057222,
-  "BTC": 1795927595.6057222,
-  "ETH": 1795927595.6057222,
-  "BNB": 1795927595.6057222,
-  "SOL": 1795927595.6057222
+  "LTC": 1795927627.4658515,
+  "BTC": 1795927627.4658515,
+  "ETH": 1795927627.4658515,
+  "BNB": 1795927627.4658515,
+  "SOL": 1795927627.4658515
  },
- "price_ts": 1795927595.6057222,
+ "price_ts": 1795927627.4658515,
  "coins": [
   "LTC",
   "BTC",
@@ -38,12 +38,12 @@
   "green": {
    "realized": -1953,
    "open": 6,
-   "unrealized": -3977
+   "unrealized": -3850
   },
   "red": {
    "realized": 1253,
    "open": 4,
-   "unrealized": -704
+   "unrealized": -750
   }
  },
  "leaderboard": [
@@ -124,7 +124,7 @@
     "balance": 99300,
     "busts": 0,
     "streak": -1,
-    "last_cmd_ts": 1795927341.7378874
+    "last_cmd_ts": 1795927604.3352494
    },
    "positions": [
     {
@@ -157,8 +157,8 @@
      "ref_price": 550.78,
      "carried_pnl": 15,
      "liq": 539.7478765999999,
-     "upnl": 124,
-     "pct": 1.2,
+     "upnl": 187,
+     "pct": 1.9,
      "opened_at": 1795923737.9719222,
      "segments": [
       {
@@ -184,8 +184,8 @@
      "ref_price": 550.54,
      "carried_pnl": 0,
      "liq": 578.067,
-     "upnl": -131,
-     "pct": -1.3,
+     "upnl": -156,
+     "pct": -1.6,
      "opened_at": 1795924852.4269226,
      "segments": [
       {
@@ -205,8 +205,8 @@
      "ref_price": 59279.7,
      "carried_pnl": 0,
      "liq": 62243.685,
-     "upnl": -109,
-     "pct": -1.1,
+     "upnl": -130,
+     "pct": -1.3,
      "opened_at": 1795925037.3682022,
      "segments": [
       {
@@ -1150,6 +1150,23 @@
       "text": "your BNB LONG already rides at 50x. Name a different leverage to turn the dial."
      },
      "processed_ts": 1795927341.7378874
+    },
+    {
+     "intent_id": "1795927604335-38737841-BNB-push.json",
+     "intent": {
+      "action": "push",
+      "coin": "BNB",
+      "side": "long",
+      "lev": 50,
+      "position_id": "P000017"
+     },
+     "command": "!pull long BNB 50x",
+     "result": {
+      "status": "rejected",
+      "reason": "same_leverage",
+      "text": "your BNB LONG already rides at 50x. Name a different leverage to turn the dial."
+     },
+     "processed_ts": 1795927604.3352494
     }
    ]
   },
@@ -1306,8 +1323,8 @@
      "ref_price": 551.63,
      "carried_pnl": 69,
      "liq": 540.52127506,
-     "upnl": -593,
-     "pct": -5.9,
+     "upnl": -529,
+     "pct": -5.3,
      "opened_at": 1795916189.6782887,
      "segments": [
       {
@@ -1589,8 +1606,8 @@
    "ref_price": 550.78,
    "carried_pnl": 15,
    "liq": 539.7478765999999,
-   "upnl": 124,
-   "pct": 1.2,
+   "upnl": 187,
+   "pct": 1.9,
    "opened_at": 1795923737.9719222,
    "segments": [
     {
@@ -1618,8 +1635,8 @@
    "ref_price": 550.54,
    "carried_pnl": 0,
    "liq": 578.067,
-   "upnl": -131,
-   "pct": -1.3,
+   "upnl": -156,
+   "pct": -1.6,
    "opened_at": 1795924852.4269226,
    "segments": [
     {
@@ -1641,8 +1658,8 @@
    "ref_price": 59279.7,
    "carried_pnl": 0,
    "liq": 62243.685,
-   "upnl": -109,
-   "pct": -1.1,
+   "upnl": -130,
+   "pct": -1.3,
    "opened_at": 1795925037.3682022,
    "segments": [
     {
@@ -1762,8 +1779,8 @@
    "ref_price": 551.63,
    "carried_pnl": 69,
    "liq": 540.52127506,
-   "upnl": -593,
-   "pct": -5.9,
+   "upnl": -529,
+   "pct": -5.3,
    "opened_at": 1795916189.6782887,
    "segments": [
     {
@@ -2929,6 +2946,6 @@
     "detail": "live -0.19% below 4H HA high; 3M PVC gap 0.00%"
    }
   ],
-  "updated": 1795927597.7827551
+  "updated": 1795927630.0942633
  }
 }
