@@ -207,6 +207,24 @@
         '</section>';
     }).join('');
 
+    // desk calls (Dani + Lexa, from state.desk_calls)
+    function callLine(c) {
+      var what;
+      if (c.kind === 'temp_top') what = 'temp TOP @ ' + fmtPrice(c.level);
+      else if (c.kind === 'temp_bottom') what = 'temp BOTTOM @ ' + fmtPrice(c.level);
+      else if (c.kind === 'exit_call') what = 'EXIT CALL';
+      else if (c.kind === 'spread') what = 'spread — ' + esc(c.detail || '');
+      else what = esc(c.kind || 'call');
+      var det = (c.kind === 'temp_top' || c.kind === 'temp_bottom')
+        ? ' · live ' + fmtPrice(c.live) : '';
+      return '<li><span class="dim">' + esc(c.ts_mst || '') + '</span> <b>' +
+        esc(c.coin) + ' ' + esc(c.frame) + '</b> ' + what + ' — ' +
+        esc(c.state || '') + det + '</li>';
+    }
+    var dc = state.desk_calls || {};
+    $('calls-dani').innerHTML = (dc.dani || []).slice(0, 15).map(callLine).join('') || '<li class="dim">No calls yet.</li>';
+    $('calls-lexa').innerHTML = (dc.lexa || []).slice(0, 15).map(callLine).join('') || '<li class="dim">No calls yet.</li>';
+
     // global events feed
     $('events').innerHTML = (state.events || []).slice(0, 30).map(function (ev) {
       var pnl = (typeof ev.pnl === 'number')
