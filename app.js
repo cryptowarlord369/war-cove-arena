@@ -264,3 +264,111 @@
   setInterval(loadState, 60000);       // pick up new publishes
   setInterval(render, 1000);           // keep the "state as of … ago" honest
 })(typeof window !== 'undefined' ? window : this);
+
+
+/* ===== Live Heikin Ashi chart (added 2026-11-28) =====
+ * Binance klines in-browser, HA computed with the desk formula:
+ *   HA close = (O+H+L+C)/4; HA open = prev (HA open+HA close)/2 (seed (O+C)/2);
+ *   HA high = max(H, HA open, HA close); HA low = min(L, HA open, HA close).
+ * Coins: the five desk coins. Frames: MONTH/WEEK/DAY/6H/4H/3M.
+ */
+(function(){
+  const COINS=[["LTC","LTCUSDT"],["BTC","BTCUSDT"],["ETH","ETHUSDT"],["BNB","BNBUSDT"],["SOL","SOLUSDT"]];
+  const TFS=[["MONTH","1M"],["WEEK","1w"],["DAY","1d"],["6H","6h"],["4H","4h"],["3M","3m"]];
+  let coin="LTCUSDT", coinName="LTC", tf="6h", tfName="6H";
+  let candles=[], view={count:60, end:0}; // end = index of last visible candle
+  const cv=document.getElementById('chart'); if(!cv) return;
+  const ctx=cv.getContext('2d');
+  const meta=document.getElementById('chart-meta');
+
+  function toggles(elId, items, cur, fn){
+    const el=document.getElementById(elId); el.innerHTML='';
+    items.forEach(([label,val])=>{
+      const b=document.createElement('button'); b.textContent=label;
+      if(val===cur) b.className='on';
+      b.onclick=()=>fn(label,val); el.appendChild(b);
+    });
+  }
+  function drawToggles(){
+    toggles('coin-tgl', COINS.map(([n,s])=>[n,s]), coin, (n,s)=>{coin=s;coinName=n;drawToggles();load();});
+    toggles('tf-tgl', TFS, tf, (n,v)=>{tf=v;tfName=n;drawToggles();load();});
+  }
+  function toHA(raw){
+    const out=[]; let po=null, pc=null;
+    for(const k of raw){
+      const o=+k[1], h=+k[2], l=+k[3], c=+k[4];
+      const hc=(o+h+l+c)/4;
+      const ho=(po===null)?(o+c)/2:(po+pc)/2;
+      out.push({t:k[0], o:ho, c:hc, h:Math.max(h,ho,hc), l:Math.min(l,ho,hc), raw:{o,h,l,c}});
+      po=ho; pc=hc;
+    }
+    return out;
+  }
+  async function load(){
+    try{
+      const r=await fetch(`https://api.binance.com/api/v3/klines?symbol=${coin}&interval=${tf}&limit=500`);
+      const raw=await r.json();
+      candles=toHA(raw);
+      view.end=candles.length-1;
+      if(view.count>candles.length) view.count=candles.length;
+      draw(); drawMeta();
+    }catch(e){ if(meta) meta.textContent='chart feed unavailable — retrying'; }
+  }
+  function drawMeta(){
+    const k=candles[candles.length-1]; if(!k) return;
+    const live=k.raw.c, spread=((live-k.c)/k.c*100);
+    meta.innerHTML=`<span>${coinName} / USDT — <b>${tfName}</b> HA</span>`+
+      `<span>HA Open <b>${k.o.toFixed(2)}</b></span><span>HA Close <b>${k.c.toFixed(2)}</b></span>`+
+      `<span>HA High <b>${k.h.toFixed(2)}</b></span><span>HA Low <b>${k.l.toFixed(2)}</b></span>`+
+      `<span>Live <b>${live.toFixed(2)}</b></span>`+
+      `<span>Spread vs HA close <b class="${spread>=0?'pos':'neg'}">${spread>=0?'+':''}${spread.toFixed(2)}%</b></span>`;
+  }
+  function resize(){
+    const dpr=window.devicePixelRatio||1, r=cv.getBoundingClientRect();
+    cv.width=r.width*dpr; cv.height=r.height*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); draw();
+  }
+  function draw(){
+    const W=cv.getBoundingClientRect().width, H=cv.getBoundingClientRect().height;
+    ctx.clearRect(0,0,W,H);
+    ctx.fillStyle='#03182e'; ctx.fillRect(0,0,W,H);
+    if(!candles.length){ ctx.fillStyle='#8fa9c4'; ctx.font='14px IBM Plex Mono'; ctx.fillText('loading candles…',18,30); return; }
+    const end=Math.min(view.end, candles.length-1), start=Math.max(0, end-view.count+1);
+    const vis=candles.slice(start,end+1);
+    let hi=-Infinity, lo=Infinity;
+    vis.forEach(k=>{hi=Math.max(hi,k.h); lo=Math.min(lo,k.l);});
+    const pad=(hi-lo)*0.08||1; hi+=pad; lo-=pad;
+    const axisW=64, cw=(W-axisW)/vis.length, bw=Math.max(2, cw*0.68);
+    const Y=v=>H-((v-lo)/(hi-lo))*H;
+    ctx.strokeStyle='rgba(13,58,102,.55)'; ctx.fillStyle='#8fa9c4'; ctx.font='11px IBM Plex Mono'; ctx.lineWidth=1;
+    for(let i=0;i<=4;i++){ const v=lo+(hi-lo)*i/4, y=Y(v);
+      ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(W-axisW,y); ctx.stroke();
+      ctx.fillText(v.toFixed(v>=100?0:2), W-axisW+6, y+4); }
+    vis.forEach((k,i)=>{
+      const x=i*cw+cw/2, up=k.c>=k.o, col=up?'#2fd67a':'#ff4d5e', live=(start+i===candles.length-1);
+      ctx.strokeStyle=col; ctx.fillStyle=col; ctx.lineWidth=Math.max(1,bw*0.14);
+      ctx.beginPath(); ctx.moveTo(x,Y(k.h)); ctx.lineTo(x,Y(k.l)); ctx.stroke();
+      const yO=Y(k.o), yC=Y(k.c), top=Math.min(yO,yC), hgt=Math.max(2,Math.abs(yC-yO));
+      ctx.fillRect(x-bw/2, top, bw, hgt);
+      if(live){ ctx.strokeStyle='#00c8ff'; ctx.lineWidth=2; ctx.shadowColor='#00c8ff'; ctx.shadowBlur=9;
+        ctx.strokeRect(x-bw/2-1.5, top-1.5, bw+3, hgt+3); ctx.shadowBlur=0; }
+    });
+    const last=candles[candles.length-1].raw.c, ly=Y(last);
+    if(ly>=0&&ly<=H){ ctx.strokeStyle='rgba(0,200,255,.5)'; ctx.setLineDash([4,4]);
+      ctx.beginPath(); ctx.moveTo(0,ly); ctx.lineTo(W-axisW,ly); ctx.stroke(); ctx.setLineDash([]); }
+  }
+  let drag=null;
+  cv.addEventListener('wheel',e=>{ e.preventDefault();
+    const f=e.deltaY>0?1.18:0.85;
+    view.count=Math.max(12,Math.min(candles.length||500,Math.round(view.count*f))); draw();
+  },{passive:false});
+  cv.addEventListener('pointerdown',e=>{ drag={x:e.clientX,end:view.end}; cv.setPointerCapture(e.pointerId); });
+  cv.addEventListener('pointermove',e=>{ if(!drag) return;
+    const W=cv.getBoundingClientRect().width-64, cw=W/Math.max(1,view.count);
+    const shift=Math.round((e.clientX-drag.x)/cw);
+    view.end=Math.max(view.count-1, Math.min(candles.length-1, drag.end-shift)); draw(); });
+  cv.addEventListener('pointerup',()=>drag=null);
+  cv.addEventListener('dblclick',()=>{ view.count=60; view.end=candles.length-1; draw(); });
+  window.addEventListener('resize',resize);
+  drawToggles(); resize(); load();
+  setInterval(()=>{ load(); }, 20000);
+})();
