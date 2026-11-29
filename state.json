@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1795930610.3931234,
- "published_ts": 1795930613.1009734,
+ "engine_ts": 1795930643.9037232,
+ "published_ts": 1795930645.0873094,
  "prices": {
-  "LTC": 43.75,
-  "BTC": 59443.97,
-  "ETH": 1646.47,
-  "BNB": 551.56,
-  "SOL": 70.5
+  "LTC": 43.74,
+  "BTC": 59450.64,
+  "ETH": 1646.85,
+  "BNB": 551.63,
+  "SOL": 70.52
  },
  "price_timestamps": {
-  "LTC": 1795930610.3931234,
-  "BTC": 1795930610.3931234,
-  "ETH": 1795930610.3931234,
-  "BNB": 1795930610.3931234,
-  "SOL": 1795930610.3931234
+  "LTC": 1795930643.9037232,
+  "BTC": 1795930643.9037232,
+  "ETH": 1795930643.9037232,
+  "BNB": 1795930643.9037232,
+  "SOL": 1795930643.9037232
  },
- "price_ts": 1795930610.3931234,
+ "price_ts": 1795930643.9037232,
  "coins": [
   "LTC",
   "BTC",
@@ -38,12 +38,12 @@
   "green": {
    "realized": -1953,
    "open": 6,
-   "unrealized": -2618
+   "unrealized": -2652
   },
   "red": {
    "realized": 1253,
    "open": 6,
-   "unrealized": -2785
+   "unrealized": -3038
   }
  },
  "leaderboard": [
@@ -124,7 +124,7 @@
     "balance": 99300,
     "busts": 0,
     "streak": -1,
-    "last_cmd_ts": 1795930552.2885103
+    "last_cmd_ts": 1795930620.5376248
    },
    "positions": [
     {
@@ -136,8 +136,8 @@
      "ref_price": 43.66,
      "carried_pnl": 0,
      "liq": 41.477,
-     "upnl": 412,
-     "pct": 4.1,
+     "upnl": 366,
+     "pct": 3.7,
      "opened_at": 1795923575.7993436,
      "segments": [
       {
@@ -157,8 +157,8 @@
      "ref_price": 550.78,
      "carried_pnl": 15,
      "liq": 539.7478765999999,
-     "upnl": 723,
-     "pct": 7.2,
+     "upnl": 787,
+     "pct": 7.9,
      "opened_at": 1795923737.9719222,
      "segments": [
       {
@@ -184,8 +184,8 @@
      "ref_price": 550.54,
      "carried_pnl": 0,
      "liq": 578.067,
-     "upnl": -371,
-     "pct": -3.7,
+     "upnl": -396,
+     "pct": -4.0,
      "opened_at": 1795924852.4269226,
      "segments": [
       {
@@ -205,8 +205,8 @@
      "ref_price": 59279.7,
      "carried_pnl": 0,
      "liq": 62243.685,
-     "upnl": -554,
-     "pct": -5.5,
+     "upnl": -577,
+     "pct": -5.8,
      "opened_at": 1795925037.3682022,
      "segments": [
       {
@@ -226,8 +226,8 @@
      "ref_price": 70.33,
      "carried_pnl": 28,
      "liq": 71.74053848,
-     "upnl": -1181,
-     "pct": -11.8,
+     "upnl": -1323,
+     "pct": -13.2,
      "opened_at": 1795925073.8289776,
      "segments": [
       {
@@ -253,8 +253,8 @@
      "ref_price": 43.71,
      "carried_pnl": 0,
      "liq": 45.895500000000006,
-     "upnl": -183,
-     "pct": -1.8,
+     "upnl": -137,
+     "pct": -1.4,
      "opened_at": 1795926839.4110765,
      "segments": [
       {
@@ -274,8 +274,8 @@
      "ref_price": 1643.07,
      "carried_pnl": 0,
      "liq": 1725.2235,
-     "upnl": -414,
-     "pct": -4.1,
+     "upnl": -460,
+     "pct": -4.6,
      "opened_at": 1795928434.291945,
      "segments": [
       {
@@ -288,26 +288,6 @@
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "shadow-1795893182621-ea42f43e-BTC-open.json",
-     "intent": {
-      "action": "open",
-      "coin": "BTC",
-      "side": "long",
-      "lev": 20
-     },
-     "command": "!long BTC 20x",
-     "result": {
-      "status": "opened",
-      "side": "long",
-      "coin": "BTC",
-      "lev": 20,
-      "entry": 59305.83,
-      "liq": 56340.5385,
-      "position_id": "P000006"
-     },
-     "processed_ts": 1795893192.588637
-    },
     {
      "intent_id": "1795900017516-22ea005b-ETH-close.json",
      "intent": {
@@ -1221,6 +1201,23 @@
       "text": "your BNB LONG already rides at 50x. Name a different leverage to turn the dial."
      },
      "processed_ts": 1795930552.2885103
+    },
+    {
+     "intent_id": "1795930620537-9db722ad-BNB-push.json",
+     "intent": {
+      "action": "push",
+      "coin": "BNB",
+      "side": "long",
+      "lev": 50,
+      "position_id": "P000017"
+     },
+     "command": "!pull long BNB 50x",
+     "result": {
+      "status": "rejected",
+      "reason": "same_leverage",
+      "text": "your BNB LONG already rides at 50x. Name a different leverage to turn the dial."
+     },
+     "processed_ts": 1795930620.5376248
     }
    ]
   },
@@ -1251,8 +1248,8 @@
      "ref_price": 43.65,
      "carried_pnl": 0,
      "liq": 41.467499999999994,
-     "upnl": 458,
-     "pct": 4.6,
+     "upnl": 412,
+     "pct": 4.1,
      "opened_at": 1795923296.962559,
      "segments": [
       {
@@ -1314,8 +1311,8 @@
      "ref_price": 43.65,
      "carried_pnl": 0,
      "liq": 41.467499999999994,
-     "upnl": 458,
-     "pct": 4.6,
+     "upnl": 412,
+     "pct": 4.1,
      "opened_at": 1795923297.7723334,
      "segments": [
       {
@@ -1365,7 +1362,7 @@
     "balance": 100000,
     "busts": 0,
     "streak": 0,
-    "last_cmd_ts": 1795930344.3923364
+    "last_cmd_ts": 1795930625.3596206
    },
    "positions": [
     {
@@ -1377,8 +1374,8 @@
      "ref_price": 551.63,
      "carried_pnl": 69,
      "liq": 540.52127506,
-     "upnl": 6,
-     "pct": 0.1,
+     "upnl": 69,
+     "pct": 0.7,
      "opened_at": 1795916189.6782887,
      "segments": [
       {
@@ -1404,8 +1401,8 @@
      "ref_price": 43.58,
      "carried_pnl": -5065,
      "liq": 41.429327,
-     "upnl": -4675,
-     "pct": -46.8,
+     "upnl": -4698,
+     "pct": -47.0,
      "opened_at": 1795916852.539671,
      "segments": [
       {
@@ -1437,8 +1434,8 @@
      "ref_price": 551.43,
      "carried_pnl": 36,
      "liq": 562.49830296,
-     "upnl": -82,
-     "pct": -0.8,
+     "upnl": -145,
+     "pct": -1.4,
      "opened_at": 1795930207.897427,
      "segments": [
       {
@@ -1723,6 +1720,23 @@
       "text": "your BNB SHORT already rides at 50x. Name a different leverage to turn the dial."
      },
      "processed_ts": 1795930344.3923364
+    },
+    {
+     "intent_id": "1795930625359-764dcb1c-BNB-push.json",
+     "intent": {
+      "action": "push",
+      "coin": "BNB",
+      "side": "long",
+      "lev": 50,
+      "position_id": "P000012"
+     },
+     "command": "!pull long BNB 50x",
+     "result": {
+      "status": "rejected",
+      "reason": "same_leverage",
+      "text": "your BNB LONG already rides at 50x. Name a different leverage to turn the dial."
+     },
+     "processed_ts": 1795930625.3596206
     }
    ]
   },
@@ -1757,8 +1771,8 @@
    "ref_price": 43.66,
    "carried_pnl": 0,
    "liq": 41.477,
-   "upnl": 412,
-   "pct": 4.1,
+   "upnl": 366,
+   "pct": 3.7,
    "opened_at": 1795923575.7993436,
    "segments": [
     {
@@ -1780,8 +1794,8 @@
    "ref_price": 550.78,
    "carried_pnl": 15,
    "liq": 539.7478765999999,
-   "upnl": 723,
-   "pct": 7.2,
+   "upnl": 787,
+   "pct": 7.9,
    "opened_at": 1795923737.9719222,
    "segments": [
     {
@@ -1809,8 +1823,8 @@
    "ref_price": 550.54,
    "carried_pnl": 0,
    "liq": 578.067,
-   "upnl": -371,
-   "pct": -3.7,
+   "upnl": -396,
+   "pct": -4.0,
    "opened_at": 1795924852.4269226,
    "segments": [
     {
@@ -1832,8 +1846,8 @@
    "ref_price": 59279.7,
    "carried_pnl": 0,
    "liq": 62243.685,
-   "upnl": -554,
-   "pct": -5.5,
+   "upnl": -577,
+   "pct": -5.8,
    "opened_at": 1795925037.3682022,
    "segments": [
     {
@@ -1855,8 +1869,8 @@
    "ref_price": 70.33,
    "carried_pnl": 28,
    "liq": 71.74053848,
-   "upnl": -1181,
-   "pct": -11.8,
+   "upnl": -1323,
+   "pct": -13.2,
    "opened_at": 1795925073.8289776,
    "segments": [
     {
@@ -1884,8 +1898,8 @@
    "ref_price": 43.71,
    "carried_pnl": 0,
    "liq": 45.895500000000006,
-   "upnl": -183,
-   "pct": -1.8,
+   "upnl": -137,
+   "pct": -1.4,
    "opened_at": 1795926839.4110765,
    "segments": [
     {
@@ -1907,8 +1921,8 @@
    "ref_price": 1643.07,
    "carried_pnl": 0,
    "liq": 1725.2235,
-   "upnl": -414,
-   "pct": -4.1,
+   "upnl": -460,
+   "pct": -4.6,
    "opened_at": 1795928434.291945,
    "segments": [
     {
@@ -1930,8 +1944,8 @@
    "ref_price": 43.65,
    "carried_pnl": 0,
    "liq": 41.467499999999994,
-   "upnl": 458,
-   "pct": 4.6,
+   "upnl": 412,
+   "pct": 4.1,
    "opened_at": 1795923296.962559,
    "segments": [
     {
@@ -1953,8 +1967,8 @@
    "ref_price": 43.65,
    "carried_pnl": 0,
    "liq": 41.467499999999994,
-   "upnl": 458,
-   "pct": 4.6,
+   "upnl": 412,
+   "pct": 4.1,
    "opened_at": 1795923297.7723334,
    "segments": [
     {
@@ -1976,8 +1990,8 @@
    "ref_price": 551.63,
    "carried_pnl": 69,
    "liq": 540.52127506,
-   "upnl": 6,
-   "pct": 0.1,
+   "upnl": 69,
+   "pct": 0.7,
    "opened_at": 1795916189.6782887,
    "segments": [
     {
@@ -2005,8 +2019,8 @@
    "ref_price": 43.58,
    "carried_pnl": -5065,
    "liq": 41.429327,
-   "upnl": -4675,
-   "pct": -46.8,
+   "upnl": -4698,
+   "pct": -47.0,
    "opened_at": 1795916852.539671,
    "segments": [
     {
@@ -2040,8 +2054,8 @@
    "ref_price": 551.43,
    "carried_pnl": 36,
    "liq": 562.49830296,
-   "upnl": -82,
-   "pct": -0.8,
+   "upnl": -145,
+   "pct": -1.4,
    "opened_at": 1795930207.897427,
    "segments": [
     {
@@ -2360,13 +2374,6 @@
    "display": "AstraTrainee",
    "text": "AstraTrainee closed LONG ETH",
    "pnl": -274
-  },
-  {
-   "ts": 1795893192.588637,
-   "kind": "opened",
-   "user": "astratrainee",
-   "display": "AstraTrainee",
-   "text": "AstraTrainee opened LONG BTC 20x @ $59,305.83"
   }
  ],
  "desk_calls": {
@@ -3351,6 +3358,6 @@
     "detail": "live -0.19% below 4H HA high; 3M PVC gap 0.00%"
    }
   ],
-  "updated": 1795930613.1009817
+  "updated": 1795930645.087319
  }
 }
