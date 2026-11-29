@@ -306,7 +306,7 @@
   }
   async function load(){
     try{
-      const r=await fetch(`https://api.binance.com/api/v3/klines?symbol=${coin}&interval=${tf}&limit=500`);
+      const r=await fetch(`https://data-api.binance.vision/api/v3/klines?symbol=${coin}&interval=${tf}&limit=500`);
       const raw=await r.json();
       candles=toHA(raw);
       view.end=candles.length-1;

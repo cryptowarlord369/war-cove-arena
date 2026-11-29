@@ -16,42 +16,54 @@
 body{margin:0;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);color:var(--text);
   font-family:'Archivo',system-ui,sans-serif;min-height:100vh}
 .mono{font-family:'IBM Plex Mono',monospace}
-header{padding:22px 16px 6px;text-align:center}
+header{padding:22px 16px 4px;text-align:center}
 h1{margin:0;font-size:34px;font-weight:900;letter-spacing:2px;color:#fff}
 h1 .gold{color:var(--gold)}
 .sub{color:var(--sky);font-size:13px;letter-spacing:3px;text-transform:uppercase;margin-top:4px}
-#fresh{text-align:center;color:var(--mut);font-size:12px;margin:8px 0 4px}
+#ticker{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin:14px auto 2px;
+  font-family:'IBM Plex Mono',monospace;font-size:15px}
+#ticker .tick b{color:var(--ice)}
+#ticker .stall{color:var(--gold);font-style:normal;font-size:11px}
+#asof{text-align:center;color:var(--mut);font-size:12px;margin-top:8px;font-family:'IBM Plex Mono',monospace}
+.note{text-align:center;color:var(--mut);font-size:12px;margin:2px 0 4px}
+.note.warn{color:var(--gold)}
 main{max-width:1180px;margin:0 auto;padding:10px 14px 40px}
 section{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0;
   box-shadow:0 4px 24px rgba(0,0,0,.35)}
 h2{margin:0 0 10px;font-size:17px;font-weight:800;letter-spacing:1.5px;color:var(--ice);text-transform:uppercase}
+h3{margin:0 0 6px;font-size:16px;color:#fff}
+h4{margin:10px 0 4px;font-size:12px;color:var(--sky);letter-spacing:1px;text-transform:uppercase}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th{color:var(--sky);text-align:left;font-weight:700;font-size:12px;letter-spacing:1px;text-transform:uppercase;
   padding:6px 8px;border-bottom:2px solid var(--line)}
 td{padding:7px 8px;border-bottom:1px solid rgba(13,58,102,.6)}
-tr.me td{background:rgba(0,119,230,.14)}
-.pos{color:var(--green)} .neg{color:var(--red)} .gold{color:var(--gold)}
-.tag{display:inline-block;padding:1px 7px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:.5px}
-.tag.long{background:rgba(47,214,122,.16);color:var(--green);border:1px solid rgba(47,214,122,.5)}
-.tag.short{background:rgba(255,77,94,.14);color:var(--red);border:1px solid rgba(255,77,94,.5)}
-.tag.king{background:rgba(255,201,64,.15);color:var(--gold);border:1px solid rgba(255,201,64,.55)}
-.mut{color:var(--mut)} .small{font-size:12px}
+td.num,th.num{text-align:right;font-family:'IBM Plex Mono',monospace}
+.pos{color:var(--green)} .neg{color:var(--red)} .flat{color:var(--mut)} .gold{color:var(--gold)}
+.dim{color:var(--mut)} .strong{font-weight:700;color:#fff}
+.rank{font-weight:900;color:var(--sky)} .rank.r1{color:var(--gold)}
+.name{font-weight:700}
+.side{display:inline-block;padding:1px 7px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:.5px}
+.side.long{background:rgba(47,214,122,.16);color:var(--green);border:1px solid rgba(47,214,122,.5)}
+.side.short{background:rgba(255,77,94,.14);color:var(--red);border:1px solid rgba(255,77,94,.5)}
+#armies{display:flex;flex-wrap:wrap;gap:8px 26px;margin:10px 0 2px;font-size:13.5px}
+.army.green{color:var(--green)} .army.red{color:var(--red)}
+#biggest{font-size:13.5px;margin:6px 0 2px}
+.card{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+.acct{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13.5px;margin-bottom:6px}
+ul.results,ul.plain{list-style:none;margin:4px 0;padding:0;font-size:12.5px}
+ul.results li,ul.plain li{padding:3px 0;border-bottom:1px dashed rgba(13,58,102,.6)}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:760px){.grid2{grid-template-columns:1fr}}
-.call{padding:8px 10px;border:1px solid var(--line);border-radius:8px;margin:7px 0;background:var(--panel2);font-size:13px}
-.call .when{color:var(--mut);font-size:11px}
-.call .lvl{color:var(--gold);font-weight:700}
-.evt{font-size:13px;padding:5px 2px;border-bottom:1px dashed rgba(13,58,102,.7)}
 .tgl{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
 .tgl button{background:var(--panel2);color:var(--sky);border:1px solid var(--line);border-radius:8px;
   padding:6px 13px;font-family:'Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.5px;cursor:pointer}
 .tgl button.on{background:var(--blue);color:#fff;border-color:var(--cyan);box-shadow:0 0 10px rgba(0,200,255,.45)}
-.tgl .lbl{align-self:center;color:var(--mut);font-size:11px;letter-spacing:2px;margin-right:2px}
 #chart-wrap{position:relative;background:#03182e;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 #chart{display:block;width:100%;height:430px;cursor:grab;touch-action:none}
 #chart:active{cursor:grabbing}
-#chart-meta{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;margin-top:8px}
+#chart-meta{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;margin-top:8px;font-family:'IBM Plex Mono',monospace}
 #chart-meta b{color:#fff}
+.small{font-size:12px} .mut{color:var(--mut)}
 footer{text-align:center;color:var(--mut);font-size:12px;padding:0 16px 26px}
 </style>
 </head>
@@ -59,43 +71,47 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 16px 26px}
 <header>
   <h1>WAR COVE <span class="gold">ARENA</span></h1>
   <div class="sub">War Cove's Own Paper Game — Live Board</div>
+  <div id="ticker"></div>
 </header>
-<div id="fresh" class="mono">loading…</div>
+<div id="asof">loading…</div>
+<div id="feednote" class="note"></div>
 <main>
   <section>
     <h2>📈 Battlefield Chart — Heikin Ashi</h2>
     <div class="tgl" id="coin-tgl"></div>
     <div class="tgl" id="tf-tgl"></div>
     <div id="chart-wrap"><canvas id="chart"></canvas></div>
-    <div id="chart-meta" class="mono"></div>
+    <div id="chart-meta"></div>
     <div class="small mut">Scroll to zoom · drag to pan · double-click to reset. The live forming candle is outlined in cyan. Prices: Binance.</div>
   </section>
 
   <section>
     <h2>🏆 Leaderboard</h2>
-    <table><thead><tr><th>#</th><th>Trader</th><th>Balance</th><th>Realized</th><th>W–L</th><th>Win %</th><th>Streak</th><th>Trades</th><th>Liqs</th><th>Busts</th></tr></thead>
-    <tbody id="lb"></tbody></table>
+    <table><thead><tr><th>#</th><th>Trader</th><th class="num">Balance</th><th class="num">Realized</th><th class="num">W–L</th><th class="num">Liqs</th><th class="num">Busts</th><th class="num">Streak</th><th class="num">Trades</th></tr></thead>
+    <tbody id="leaderboard"></tbody></table>
+    <div id="armies"></div>
+    <div id="biggest"></div>
   </section>
 
   <section>
-    <h2>📍 Open Positions — Net P&amp;L Live</h2>
-    <div id="positions"></div>
+    <h2>📚 Books — Positions &amp; Recent Results</h2>
+    <div id="books"></div>
   </section>
 
   <section>
     <h2>🎯 Desk Calls</h2>
     <div class="grid2">
-      <div><h2 style="font-size:14px">Dani — Caller · Tops &amp; Bottoms</h2><div id="calls-dani"></div></div>
-      <div><h2 style="font-size:14px">Lexa — Watcher · Spreads &amp; Extremes</h2><div id="calls-lexa"></div></div>
+      <div><h3 style="font-size:14px;color:var(--ice)">DANI — CALLER · TOPS &amp; BOTTOMS</h3><ul class="plain" id="calls-dani"></ul></div>
+      <div><h3 style="font-size:14px;color:var(--ice)">LEXA — WATCHER · SPREADS &amp; EXTREMES</h3><ul class="plain" id="calls-lexa"></ul></div>
     </div>
   </section>
 
   <section>
     <h2>📜 Battlefield Log</h2>
-    <div id="events"></div>
+    <ul class="plain" id="events"></ul>
   </section>
 </main>
 <footer>WAR COVE ARENA — short the top, long the bottom. Paper game — no real money.</footer>
-<script src="app.js?v=20261128-3"></script>
+<script src="app.js?v=20261128-4"></script>
 </body>
 </html>
