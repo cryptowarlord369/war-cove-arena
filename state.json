@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1795925348.3368573,
- "published_ts": 1795925349.7146716,
+ "engine_ts": 1795925380.302942,
+ "published_ts": 1795925382.2138631,
  "prices": {
   "LTC": 43.68,
-  "BTC": 59321.75,
-  "ETH": 1643.95,
+  "BTC": 59322.34,
+  "ETH": 1643.85,
   "BNB": 551.0,
-  "SOL": 70.34
+  "SOL": 70.33
  },
  "price_timestamps": {
-  "LTC": 1795925348.3368573,
-  "BTC": 1795925348.3368573,
-  "ETH": 1795925348.3368573,
-  "BNB": 1795925348.3368573,
-  "SOL": 1795925348.3368573
+  "LTC": 1795925380.302942,
+  "BTC": 1795925380.302942,
+  "ETH": 1795925380.302942,
+  "BNB": 1795925380.302942,
+  "SOL": 1795925380.302942
  },
- "price_ts": 1795925348.3368573,
+ "price_ts": 1795925380.302942,
  "coins": [
   "LTC",
   "BTC",
@@ -43,7 +43,7 @@
   "red": {
    "realized": 1253,
    "open": 3,
-   "unrealized": -309
+   "unrealized": -283
   }
  },
  "leaderboard": [
@@ -100,7 +100,7 @@
     "balance": 99300,
     "busts": 0,
     "streak": -1,
-    "last_cmd_ts": 1795925348.8620641
+    "last_cmd_ts": 1795925366.80719
    },
    "positions": [
     {
@@ -181,7 +181,7 @@
      "ref_price": 59279.7,
      "carried_pnl": 0,
      "liq": 62243.685,
-     "upnl": -142,
+     "upnl": -144,
      "pct": -1.4,
      "opened_at": 1795925037.3682022,
      "segments": [
@@ -197,13 +197,13 @@
      "position_id": "P000020",
      "coin": "SOL",
      "side": "short",
-     "lev": 20,
+     "lev": 50,
      "entry": 70.34,
-     "ref_price": 70.34,
-     "carried_pnl": 0,
-     "liq": 73.85700000000001,
-     "upnl": 0,
-     "pct": 0.0,
+     "ref_price": 70.33,
+     "carried_pnl": 28,
+     "liq": 71.74053848,
+     "upnl": 28,
+     "pct": 0.3,
      "opened_at": 1795925073.8289776,
      "segments": [
       {
@@ -211,6 +211,12 @@
        "lev": 20,
        "carried_pnl": 0,
        "started_ts": 1795925073.8289776
+      },
+      {
+       "ref_price": 70.33,
+       "lev": 50,
+       "carried_pnl": 28,
+       "started_ts": 1795925366.80719
       }
      ]
     }
@@ -938,6 +944,28 @@
       "text": "your BNB LONG already rides at 50x. Name a different leverage to turn the dial."
      },
      "processed_ts": 1795925348.8620641
+    },
+    {
+     "intent_id": "1795925366807-3dbcbf4e-SOL-push.json",
+     "intent": {
+      "action": "push",
+      "coin": "SOL",
+      "side": "short",
+      "lev": 50,
+      "position_id": "P000020"
+     },
+     "command": "!pull short SOL 50x",
+     "result": {
+      "status": "adjusted",
+      "coin": "SOL",
+      "side": "short",
+      "old_lev": 20,
+      "lev": 50,
+      "liq": 71.74053848,
+      "carried_pnl": 28,
+      "position_id": "P000020"
+     },
+     "processed_ts": 1795925366.80719
     }
    ]
   },
@@ -1275,7 +1303,7 @@
    "ref_price": 59279.7,
    "carried_pnl": 0,
    "liq": 62243.685,
-   "upnl": -142,
+   "upnl": -144,
    "pct": -1.4,
    "opened_at": 1795925037.3682022,
    "segments": [
@@ -1293,13 +1321,13 @@
    "position_id": "P000020",
    "coin": "SOL",
    "side": "short",
-   "lev": 20,
+   "lev": 50,
    "entry": 70.34,
-   "ref_price": 70.34,
-   "carried_pnl": 0,
-   "liq": 73.85700000000001,
-   "upnl": 0,
-   "pct": 0.0,
+   "ref_price": 70.33,
+   "carried_pnl": 28,
+   "liq": 71.74053848,
+   "upnl": 28,
+   "pct": 0.3,
    "opened_at": 1795925073.8289776,
    "segments": [
     {
@@ -1307,6 +1335,12 @@
      "lev": 20,
      "carried_pnl": 0,
      "started_ts": 1795925073.8289776
+    },
+    {
+     "ref_price": 70.33,
+     "lev": 50,
+     "carried_pnl": 28,
+     "started_ts": 1795925366.80719
     }
    ],
    "user": "astratrainee",
@@ -1395,6 +1429,13 @@
   }
  ],
  "events": [
+  {
+   "ts": 1795925366.80719,
+   "kind": "adjusted",
+   "user": "astratrainee",
+   "display": "AstraTrainee",
+   "text": "AstraTrainee pushed SHORT SOL to 50x (carried +28)"
+  },
   {
    "ts": 1795925136.0737932,
    "kind": "adjusted",
@@ -2369,6 +2410,6 @@
     "detail": "live -0.19% below 4H HA high; 3M PVC gap 0.00%"
    }
   ],
-  "updated": 1795925349.7146811
+  "updated": 1795925382.2139022
  }
 }
