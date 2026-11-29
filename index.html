@@ -104,6 +104,21 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 16px 26px}
 .pos-who .star{color:var(--gold)}
 .pos-num label{display:block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:700}
 .pos-num b{font-family:'IBM Plex Mono',monospace;font-size:14px}
+/* ===== Coin cards strip (section 3, 2026-11-29) =====
+   One card per desk coin: live price, 24h change + range (Binance), and the
+   desk's live position on that coin off the published books. */
+.coingrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+@media(max-width:980px){.coingrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.coingrid{grid-template-columns:1fr}}
+.coincard{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.coincard .cc-head{display:flex;align-items:baseline;justify-content:space-between}
+.coincard .cc-name{font-size:17px;font-weight:900;letter-spacing:1px;color:#fff}
+.coincard .cc-name .star{color:var(--gold)}
+.coincard .cc-chg{font-family:'IBM Plex Mono',monospace;font-size:12.5px;font-weight:700}
+.coincard .cc-price{font-family:'IBM Plex Mono',monospace;font-size:21px;font-weight:700;color:var(--ice);margin:5px 0 3px}
+.coincard .cc-range{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--mut)}
+.coincard .cc-desk{border-top:1px solid rgba(13,58,102,.7);margin-top:9px;padding-top:8px;font-size:12.5px}
+.coincard .cc-desk .cc-net{font-family:'IBM Plex Mono',monospace;font-weight:700}
 .lb-status{display:block;font-weight:400;font-size:11.5px;color:var(--mut)}
 .shot{display:grid;grid-template-columns:1.3fr 1.1fr .9fr;gap:14px;align-items:start;margin:14px 0}
 .shot section{margin:0}
@@ -138,7 +153,8 @@ html.stream main>section:nth-of-type(2){grid-area:army;padding:10px 12px}
 html.stream .shot section:nth-of-type(1){grid-area:dash}
 html.stream .shot section:nth-of-type(2){grid-area:pos}
 html.stream .shot section:nth-of-type(3){display:none}
-html.stream main>section:nth-of-type(3),html.stream main>section:nth-of-type(4){display:none}
+html.stream main>section:nth-of-type(3),html.stream main>section:nth-of-type(4),html.stream main>section:nth-of-type(5){display:none}
+html.stream #coincards{display:none}
 html.stream footer{display:none}
 html.stream .small.mut{display:none}
 html.stream .army{padding:7px 6px}
@@ -211,6 +227,11 @@ html.stream .pos-num b{font-size:12px}
     <div class="army-bar"><span id="army-bar-green"></span><span class="redfill"></span></div>
   </section>
 
+  <section id="coincards">
+    <h2>🪙 The Coins — Five Battlefields</h2>
+    <div class="coingrid" id="coingrid"></div>
+  </section>
+
   <div class="shot">
   <section>
     <h2>🏆 The Leading Dashboard</h2>
@@ -251,6 +272,6 @@ html.stream .pos-num b{font-size:12px}
 
 </main>
 <footer>WAR COVE ARENA — short the top, long the bottom. Paper game — no real money.</footer>
-<script src="app.js?v=20261129-9"></script>
+<script src="app.js?v=20261129-10"></script>
 </body>
 </html>

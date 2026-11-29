@@ -64,6 +64,7 @@
   var state = null;          // last published state.json
   var livePrices = null;     // {COIN: price} from Binance, null until first success
   var priceError = false;    // last live fetch failed
+  var live24 = null;         // {COIN: {chg, high, low}} 24h stats from Binance
 
   function $(id) { return document.getElementById(id); }
 
@@ -194,6 +195,38 @@
         esc(bw.side).toUpperCase() + ' ' + esc(bw.coin) + (bw.lev ? ' ' + bw.lev + 'x' : '') +
         ' · <span class="pos"><b>' + fmtSats(bw.pnl) + ' sats</b></span>';
     }
+
+    // coin cards (section 3, 2026-11-29): one card per desk coin — live
+    // price, 24h change/range from Binance, and the desk's live position on
+    // that coin aggregated across every book (count, L/S split, net sats).
+    $('coingrid').innerHTML = (state.coins || Object.keys(COIN_SYMBOLS)).map(function (c) {
+      var p = effPrice(c);
+      var s24 = live24 && live24[c];
+      var chg = s24
+        ? '<span class="cc-chg ' + pnlClass(s24.chg) + '">' + (s24.chg > 0 ? '+' : '') + s24.chg.toFixed(2) + '% 24h</span>'
+        : '<span class="cc-chg flat">24h —</span>';
+      var range = s24
+        ? '24h H $' + fmtPrice(s24.high) + ' · L $' + fmtPrice(s24.low)
+        : '24h range —';
+      var n = 0, nL = 0, nS = 0, net = 0;
+      (state.players || []).forEach(function (pl) {
+        (pl.positions || []).forEach(function (pos) {
+          if (pos.coin !== c) return;
+          var pp = effPrice(pos.coin);
+          var u = (pp != null) ? computeUpnl(pos, pp) : pos.upnl;
+          n++; if (pos.side === 'long') nL++; else nS++;
+          net += (pos.carried_pnl || 0) + u;
+        });
+      });
+      var desk = n
+        ? '<b>' + n + ' open</b> · ' + nL + 'L / ' + nS + 'S · net <span class="cc-net ' + pnlClass(net) + '">' + fmtSats(net) + ' sats</span>'
+        : '<span class="dim">Flat — no soldiers on this coin</span>';
+      return '<div class="coincard">' +
+        '<div class="cc-head"><span class="cc-name">' + esc(c) + (c === 'LTC' ? ' <span class="star">★</span>' : '') + '</span>' + chg + '</div>' +
+        '<div class="cc-price">$' + fmtPrice(p) + '</div>' +
+        '<div class="cc-range">' + range + '</div>' +
+        '<div class="cc-desk">' + desk + '</div></div>';
+    }).join('');
 
     // per-book cards
     $('books').innerHTML = (state.players || []).map(function (pl) {
@@ -338,9 +371,31 @@
       .catch(function () { priceError = true; render(); });
   }
 
+  function tick24() {
+    var symbols = Object.keys(COIN_SYMBOLS).map(function (c) { return COIN_SYMBOLS[c]; });
+    var url = 'https://data-api.binance.vision/api/v3/ticker/24hr?symbols=' +
+      encodeURIComponent(JSON.stringify(symbols));
+    fetch(url)
+      .then(function (r) { if (!r.ok) throw new Error('binance ' + r.status); return r.json(); })
+      .then(function (rows) {
+        var map = {};
+        rows.forEach(function (row) {
+          Object.keys(COIN_SYMBOLS).forEach(function (c) {
+            if (COIN_SYMBOLS[c] === row.symbol) {
+              map[c] = { chg: parseFloat(row.priceChangePercent), high: parseFloat(row.highPrice), low: parseFloat(row.lowPrice) };
+            }
+          });
+        });
+        if (Object.keys(map).length) { live24 = map; render(); }
+      })
+      .catch(function () { /* keep last 24h stats; cards fall back to — */ });
+  }
+
   loadState();
   tickPrices();
+  tick24();
   setInterval(tickPrices, 5000);       // live P&L ticking (Addition 1)
+  setInterval(tick24, 60000);          // 24h stats for the coin cards
   setInterval(loadState, 60000);       // pick up new publishes
   setInterval(render, 1000);           // keep the "state as of … ago" honest
 })(typeof window !== 'undefined' ? window : this);
