@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1795917961.8255055,
- "published_ts": 1795917964.7640653,
+ "engine_ts": 1795917993.1270468,
+ "published_ts": 1795917994.9517276,
  "prices": {
-  "LTC": 44.01,
-  "BTC": 59336.81,
-  "ETH": 1645.72,
-  "BNB": 552.49,
-  "SOL": 70.67
+  "LTC": 44.07,
+  "BTC": 59388.14,
+  "ETH": 1647.53,
+  "BNB": 553.01,
+  "SOL": 70.72
  },
  "price_timestamps": {
-  "LTC": 1795917961.8255055,
-  "BTC": 1795917961.8255055,
-  "ETH": 1795917961.8255055,
-  "BNB": 1795917961.8255055,
-  "SOL": 1795917961.8255055
+  "LTC": 1795917993.1270468,
+  "BTC": 1795917993.1270468,
+  "ETH": 1795917993.1270468,
+  "BNB": 1795917993.1270468,
+  "SOL": 1795917993.1270468
  },
- "price_ts": 1795917961.8255055,
+ "price_ts": 1795917993.1270468,
  "coins": [
   "LTC",
   "BTC",
@@ -38,7 +38,7 @@
   "green": {
    "realized": -1709,
    "open": 3,
-   "unrealized": 790
+   "unrealized": 2131
   },
   "red": {
    "realized": 1253,
@@ -112,8 +112,8 @@
      "ref_price": 552.15,
      "carried_pnl": 0,
      "liq": 524.5424999999999,
-     "upnl": 123,
-     "pct": 1.2,
+     "upnl": 312,
+     "pct": 3.1,
      "opened_at": 1795910225.8254583,
      "segments": [
       {
@@ -653,7 +653,7 @@
     "balance": 100000,
     "busts": 0,
     "streak": 0,
-    "last_cmd_ts": 1795917700.8605573
+    "last_cmd_ts": 1795917992.2381685
    },
    "positions": [
     {
@@ -665,8 +665,8 @@
      "ref_price": 551.63,
      "carried_pnl": 69,
      "liq": 540.52127506,
-     "upnl": 849,
-     "pct": 8.5,
+     "upnl": 1320,
+     "pct": 13.2,
      "opened_at": 1795916189.6782887,
      "segments": [
       {
@@ -692,8 +692,8 @@
      "ref_price": 44.03,
      "carried_pnl": 45,
      "liq": 43.1454373,
-     "upnl": -182,
-     "pct": -1.8,
+     "upnl": 499,
+     "pct": 5.0,
      "opened_at": 1795916852.539671,
      "segments": [
       {
@@ -846,6 +846,23 @@
       "text": "your BNB LONG already rides at 50x. Name a different leverage to turn the dial."
      },
      "processed_ts": 1795917700.8605573
+    },
+    {
+     "intent_id": "1795917992237-79664625-LTC-push.json",
+     "intent": {
+      "action": "push",
+      "coin": "LTC",
+      "side": "long",
+      "lev": 50,
+      "position_id": "P000013"
+     },
+     "command": "!pull long LTC 50x",
+     "result": {
+      "status": "rejected",
+      "reason": "same_leverage",
+      "text": "your LTC LONG already rides at 50x. Name a different leverage to turn the dial."
+     },
+     "processed_ts": 1795917992.2381685
     }
    ]
   },
@@ -880,8 +897,8 @@
    "ref_price": 552.15,
    "carried_pnl": 0,
    "liq": 524.5424999999999,
-   "upnl": 123,
-   "pct": 1.2,
+   "upnl": 312,
+   "pct": 3.1,
    "opened_at": 1795910225.8254583,
    "segments": [
     {
@@ -903,8 +920,8 @@
    "ref_price": 551.63,
    "carried_pnl": 69,
    "liq": 540.52127506,
-   "upnl": 849,
-   "pct": 8.5,
+   "upnl": 1320,
+   "pct": 13.2,
    "opened_at": 1795916189.6782887,
    "segments": [
     {
@@ -932,8 +949,8 @@
    "ref_price": 44.03,
    "carried_pnl": 45,
    "liq": 43.1454373,
-   "upnl": -182,
-   "pct": -1.8,
+   "upnl": 499,
+   "pct": 5.0,
    "opened_at": 1795916852.539671,
    "segments": [
     {
@@ -1802,6 +1819,6 @@
    }
   ],
   "lexa": [],
-  "updated": 1795917964.764074
+  "updated": 1795917994.9517362
  }
 }
