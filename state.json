@@ -1,7 +1,7 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1795927337.138897,
- "published_ts": 1795927339.1362388,
+ "engine_ts": 1795927368.5272512,
+ "published_ts": 1795927371.7645717,
  "prices": {
   "LTC": 43.75,
   "BTC": 59328.74,
@@ -10,13 +10,13 @@
   "SOL": 70.37
  },
  "price_timestamps": {
-  "LTC": 1795927337.138897,
-  "BTC": 1795927337.138897,
-  "ETH": 1795927337.138897,
-  "BNB": 1795927337.138897,
-  "SOL": 1795927337.138897
+  "LTC": 1795927368.5272512,
+  "BTC": 1795927368.5272512,
+  "ETH": 1795927368.5272512,
+  "BNB": 1795927368.5272512,
+  "SOL": 1795927368.5272512
  },
- "price_ts": 1795927337.138897,
+ "price_ts": 1795927368.5272512,
  "coins": [
   "LTC",
   "BTC",
@@ -124,7 +124,7 @@
     "balance": 99300,
     "busts": 0,
     "streak": -1,
-    "last_cmd_ts": 1795927271.0271435
+    "last_cmd_ts": 1795927341.7378874
    },
    "positions": [
     {
@@ -1133,6 +1133,23 @@
       "text": "your BNB LONG already rides at 50x. Name a different leverage to turn the dial."
      },
      "processed_ts": 1795927271.0271435
+    },
+    {
+     "intent_id": "1795927341737-bbfe7102-BNB-push.json",
+     "intent": {
+      "action": "push",
+      "coin": "BNB",
+      "side": "long",
+      "lev": 50,
+      "position_id": "P000017"
+     },
+     "command": "!pull long BNB 50x",
+     "result": {
+      "status": "rejected",
+      "reason": "same_leverage",
+      "text": "your BNB LONG already rides at 50x. Name a different leverage to turn the dial."
+     },
+     "processed_ts": 1795927341.7378874
     }
    ]
   },
@@ -2912,6 +2929,6 @@
     "detail": "live -0.19% below 4H HA high; 3M PVC gap 0.00%"
    }
   ],
-  "updated": 1795927339.1362488
+  "updated": 1795927371.7645814
  }
 }
