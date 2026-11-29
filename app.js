@@ -143,13 +143,18 @@
       return (b.eq - a.eq) || (b.e.realized - a.e.realized) ||
         String(a.e.display).localeCompare(String(b.e.display));
     });
+    var rankOf = {};
+    entries.forEach(function (en, i) { rankOf[en.e.user] = i + 1; });
     var rows = entries.map(function (en, i) {
       var e = en.e;
       var eq = en.eq;
       var streak = e.streak > 0 ? '+' + e.streak : String(e.streak);
+      var pl2 = byUser[e.user];
+      var fp = pl2 && pl2.positions && pl2.positions[0];
+      var status = fp ? (esc(fp.coin) + ' ' + fp.side.toUpperCase() + ' ' + fp.lev + 'x @ $' + fmtPrice(fp.entry)) : 'on the books';
       return '<tr>' +
         '<td class="rank r' + (i + 1) + '">' + (i + 1) + '</td>' +
-        '<td class="name">' + esc(e.display) + '</td>' +
+        '<td class="name">' + esc(e.display) + '<span class="lb-status">' + status + '</span></td>' +
         '<td class="num strong">' + fmtPlain(eq) + '</td>' +
         '<td class="num ' + pnlClass(e.realized) + '">' + fmtSats(e.realized) + '</td>' +
         '<td class="num">' + e.wins + '–' + e.losses + '</td>' +
@@ -159,6 +164,18 @@
         '<td class="num dim">' + e.trades + '</td></tr>';
     }).join('');
     $('leaderboard').innerHTML = rows || '<tr><td colspan="9" class="dim">No books yet.</td></tr>';
+
+    // the podium — top of the books (Longshot-style, owner request 2026-11-28)
+    var tiers = [
+      { cls: 'diamond', label: '💎 #1 DIAMOND' },
+      { cls: 'gold', label: '🥇 #2 · 24-KARAT GOLD' },
+      { cls: 'platinum', label: '🤍 #3 PLATINUM' }
+    ];
+    $('podium').innerHTML = entries.slice(0, 3).map(function (en, i) {
+      var e = en.e;
+      return '<div class="podium-card ' + tiers[i].cls + '"><small>' + tiers[i].label + '</small>' +
+        '<b>' + esc(e.display) + '</b><span>' + fmtPlain(en.eq) + ' sats · ' + e.wins + 'W–' + e.losses + 'L</span></div>';
+    }).join('');
 
     // armies
     if (state.armies) {
@@ -173,8 +190,9 @@
 
     if (state.biggest_win) {
       var bw = state.biggest_win;
-      $('biggest').innerHTML = 'Biggest win: <b>' + esc(bw.display) + '</b> ' + esc(bw.coin) + ' ' +
-        esc(bw.side) + (bw.lev ? ' ' + bw.lev + 'x' : '') + ' → <span class="pos">' + fmtSats(bw.pnl) + ' sats</span>';
+      $('biggest').innerHTML = '🏆 BIGGEST WIN SO FAR — <b>' + esc(bw.display) + '</b> · ' +
+        esc(bw.side).toUpperCase() + ' ' + esc(bw.coin) + (bw.lev ? ' ' + bw.lev + 'x' : '') +
+        ' · <span class="pos"><b>' + fmtSats(bw.pnl) + ' sats</b></span>';
     }
 
     // per-book cards
@@ -204,7 +222,7 @@
           ' <span class="dim">' + esc(res.status || '') + '</span>' + pnl + '</li>';
       }).join('');
       return '<section class="card">' +
-        '<h3>' + esc(pl.display) + '</h3>' +
+        '<h3>' + (rankOf[pl.user] === 1 ? '💎 ' : rankOf[pl.user] === 2 ? '🥇 ' : rankOf[pl.user] === 3 ? '🤍 ' : '') + esc(pl.display) + '</h3>' +
         '<div class="acct">' +
           '<span>Balance <b>' + fmtPlain(eq) + '</b> <span class="dim">sats (live)</span></span>' +
           '<span>Realized <span class="' + pnlClass(a.realized) + '">' + fmtSats(a.realized) + '</span></span>' +
@@ -229,34 +247,45 @@
         if (pos.side === 'long') { gN++; gS += tot; } else { rN++; rS += tot; }
       });
     });
-    $('army-green').textContent = gN;
-    $('army-red').textContent = rN;
+    // Longshot-style army stats: "N soldiers in" + "sats riding · settled"
+    // (every Arena position rides a 10,000-sat base — the same base his board uses)
+    $('army-green').textContent = gN + ' soldiers in';
+    $('army-red').textContent = rN + ' soldiers in';
     $('army-total').textContent = gN + rN;
-    $('army-green-sats').textContent = fmtSats(gS) + ' sats';
-    $('army-red-sats').textContent = fmtSats(rS) + ' sats';
-    $('army-total-sub').textContent = gN + ' long · ' + rN + ' short';
+    var aG = (state.armies && state.armies.green) || {}, aR = (state.armies && state.armies.red) || {};
+    $('army-green-sats').textContent = fmtPlain(gN * 10000) + ' sats riding · settled ' + fmtSats(aG.realized || 0);
+    $('army-red-sats').textContent = fmtPlain(rN * 10000) + ' sats riding · settled ' + fmtSats(aR.realized || 0);
+    var gp = (gN + rN) > 0 ? Math.round(gN / (gN + rN) * 100) : 50;
+    $('army-pct').textContent = 'Green ' + gp + '% · Red ' + (100 - gp) + '%';
+    $('army-bar-green').style.width = gp + '%';
 
-    // open positions — one table across all books (owner request 2026-11-28,
-    // Longshot-style: leverage, entry, liq, and sats up/down per trade, live)
-    var op = [];
+    // open positions — Longshot-style cards (owner request 2026-11-28):
+    // trader + ★ on LTC, SIDE LEVx pill, labelled Entry / Now / Liq / uPnL.
+    // uPnL shows the trade's TOTAL sats (carried + segment) — our books carry
+    // pushed P&L his board folds in; carried is noted on the sub-line.
+    var op = [], net = 0, nOpen = 0;
     (state.players || []).forEach(function (pl) {
       (pl.positions || []).forEach(function (pos) {
         var p = effPrice(pos.coin);
         var u = (p != null) ? computeUpnl(pos, p) : pos.upnl;
         var tot = (pos.carried_pnl || 0) + u;
-        op.push('<tr>' +
-          '<td class="name">' + esc(pl.display) + '</td>' +
-          '<td><b>' + esc(pos.coin) + '</b></td>' +
-          '<td><span class="side ' + pos.side + '">' + pos.side.toUpperCase() + '</span></td>' +
-          '<td class="num">' + pos.lev + 'x</td>' +
-          '<td class="num">$' + fmtPrice(pos.entry) + '</td>' +
-          '<td class="num neg">$' + fmtPrice(pos.liq) + '</td>' +
-          '<td class="num ' + pnlClass(pos.carried_pnl) + '">' + fmtSats(pos.carried_pnl) + '</td>' +
-          '<td class="num ' + pnlClass(u) + '"><b>' + fmtSats(u) + '</b></td>' +
-          '<td class="num ' + pnlClass(tot) + '"><b>' + fmtSats(tot) + '</b></td></tr>');
+        net += tot; nOpen++;
+        var pct = tot / 100;
+        op.push('<div class="pos-row">' +
+          '<span class="pos-who"><b>' + esc(pl.display) + (pos.coin === 'LTC' ? ' <span class="star">★</span>' : '') + '</b>' +
+          '<small>' + esc(pos.coin) + ' ' + pos.side.toUpperCase() + ((pos.carried_pnl || 0) !== 0 ? ' · carried ' + fmtSats(pos.carried_pnl) : '') + '</small></span>' +
+          '<span class="side ' + pos.side + '">' + pos.side.toUpperCase() + ' ' + pos.lev + 'x</span>' +
+          '<span class="pos-num"><label>Entry</label><b>$' + fmtPrice(pos.entry) + '</b></span>' +
+          '<span class="pos-num"><label>Now</label><b>' + (p != null ? '$' + fmtPrice(p) : '—') + '</b></span>' +
+          '<span class="pos-num"><label>Liq</label><b class="neg">$' + fmtPrice(pos.liq) + '</b></span>' +
+          '<span class="pos-num"><label>uPnL</label><b class="' + pnlClass(tot) + '">' + fmtSats(tot) + ' sats (' + (pct > 0 ? '+' : '') + pct.toFixed(1) + '%)</b></span></div>');
       });
     });
-    $('openpos').innerHTML = op.join('') || '<tr><td colspan="9" class="dim">No open positions.</td></tr>';
+    $('openpos').innerHTML = op.join('') || '<div class="dim" style="padding:6px 2px">No open positions — the field is empty.</div>';
+    $('pos-summary').textContent = nOpen + ' open • Net P&L calculated live';
+    var npEl = $('pos-net');
+    npEl.textContent = fmtSats(net) + ' sats';
+    npEl.className = pnlClass(net);
 
     // desk calls (Dani + Lexa, from state.desk_calls)
     function callLine(c) {
