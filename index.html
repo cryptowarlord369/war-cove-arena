@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>War Cove Arena — Live Board</title>
+<script>
+/* Stream view (section 2, 2026-11-29): ?view=stream puts the board into the
+ * 1920x1080 broadcast layout. The class goes on <html> in <head> so the very
+ * first paint is already the stream layout — no flash of the normal board. */
+if (new URLSearchParams(location.search).get('view') === 'stream') {
+  document.documentElement.classList.add('stream');
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -104,6 +112,67 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 16px 26px}
 .shot td.num{white-space:nowrap}
 .shot #events{max-height:780px;overflow-y:auto}
 @media(max-width:980px){.shot{grid-template-columns:1fr}}
+/* ===== Stream view (?view=stream) — 1920x1080 broadcast layout (section 2, 2026-11-29) =====
+   One screen, no scroll: chart dominant left, Army + Leading Dashboard in the
+   right rail, Open Positions as a full-width strip. Log / Books / Desk Calls
+   stay on the normal board only. The normal view is untouched. */
+html.stream body{height:100vh;overflow:hidden;display:flex;flex-direction:column}
+html.stream header{display:flex;align-items:center;gap:26px;padding:12px 20px 2px;text-align:left}
+html.stream h1{font-size:32px;white-space:nowrap}
+html.stream header .sub{margin-top:0;white-space:nowrap}
+html.stream #ticker{margin:0 0 0 auto;justify-content:flex-end;flex-wrap:nowrap;font-size:17px}
+html.stream #asof{margin:2px 20px 0;text-align:right}
+html.stream #feednote{display:none}
+html.stream main{flex:1;min-height:0;width:100%;max-width:none;margin:0;padding:8px 14px 12px;
+  display:grid;gap:12px;grid-template-columns:minmax(0,1fr) 600px;
+  grid-template-rows:160px minmax(0,1fr) 344px;
+  grid-template-areas:"chart army" "chart dash" "pos pos"}
+html.stream main>section{margin:0;overflow:hidden}
+html.stream .shot{display:contents}
+html.stream .shot section{margin:0;overflow:hidden}
+html.stream main>section:nth-of-type(1){grid-area:chart;display:flex;flex-direction:column}
+html.stream #chart-wrap{flex:1;min-height:0}
+html.stream #chart{height:100%}
+html.stream #chart-meta{font-size:14px}
+html.stream main>section:nth-of-type(2){grid-area:army;padding:10px 12px}
+html.stream .shot section:nth-of-type(1){grid-area:dash}
+html.stream .shot section:nth-of-type(2){grid-area:pos}
+html.stream .shot section:nth-of-type(3){display:none}
+html.stream main>section:nth-of-type(3),html.stream main>section:nth-of-type(4){display:none}
+html.stream footer{display:none}
+html.stream .small.mut{display:none}
+html.stream .army{padding:7px 6px}
+html.stream .army .n{font-size:20px;white-space:nowrap}
+html.stream .army .sub{font-size:11px}
+html.stream .strength{margin:3px 2px 4px;font-size:11px}
+html.stream main>section:nth-of-type(1) h2{margin-bottom:4px}
+html.stream main>section:nth-of-type(1) .tgl{margin:2px 0 5px}
+html.stream main>section:nth-of-type(1) .tgl button{padding:4px 10px;font-size:12px}
+html.stream .shot section:nth-of-type(2){padding:9px 12px}
+html.stream .shot section:nth-of-type(2) h2{margin-bottom:2px}
+html.stream .poshead{margin:0 0 5px;font-size:12.5px}
+html.stream #pos-net{font-size:17px}
+html.stream .side{font-size:10px;padding:1px 5px}
+html.stream .shot section:nth-of-type(1) table th:nth-child(6),
+html.stream .shot section:nth-of-type(1) table td:nth-child(6),
+html.stream .shot section:nth-of-type(1) table th:nth-child(7),
+html.stream .shot section:nth-of-type(1) table td:nth-child(7){display:none}
+html.stream #armies{display:none}
+html.stream #biggest{font-size:14.5px}
+html.stream #openpos{display:grid;grid-template-columns:repeat(auto-fill,minmax(600px,1fr));gap:5px}
+html.stream .pos-row{margin:0;padding:3px 9px;gap:3px 10px;flex-wrap:nowrap;overflow:hidden}
+html.stream .pos-num{white-space:nowrap}
+/* NOW is hidden on stream cards — the header ticker already carries every live price */
+html.stream .pos-row > span:nth-of-type(4){display:none}
+html.stream .shot section:nth-of-type(2){position:relative}
+html.stream .poshead{position:absolute;top:11px;right:14px;margin:0}
+html.stream #pos-summary{display:none}
+html.stream .pos-who{min-width:112px}
+html.stream .pos-who b{font-size:12.5px}
+html.stream .pos-who small{font-size:10.5px}
+html.stream .pos-num{display:flex;align-items:baseline;gap:5px}
+html.stream .pos-num label{display:inline}
+html.stream .pos-num b{font-size:12px}
 </style>
 </head>
 <body>
@@ -176,6 +245,6 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 16px 26px}
 
 </main>
 <footer>WAR COVE ARENA — short the top, long the bottom. Paper game — no real money.</footer>
-<script src="app.js?v=20261128-8"></script>
+<script src="app.js?v=20261129-9"></script>
 </body>
 </html>
