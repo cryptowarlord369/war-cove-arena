@@ -65,6 +65,13 @@ ul.results li,ul.plain li{padding:3px 0;border-bottom:1px dashed rgba(13,58,102,
 #chart-meta b{color:#fff}
 .small{font-size:12px} .mut{color:var(--mut)}
 footer{text-align:center;color:var(--mut);font-size:12px;padding:0 16px 26px}
+.armygrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.army{border:1px solid #0f3a5f;border-radius:10px;padding:14px 8px;text-align:center;background:#04182e}
+.army .n{font-size:36px;font-weight:800;line-height:1.1}
+.army.g .n{color:#2fd67a}.army.r .n{color:#ff4d5e}.army.t .n{color:#ffc940}
+.army .lbl{font-size:12px;letter-spacing:1.5px;color:#9fd8ff;margin-top:4px}
+.army .sub{font-family:"IBM Plex Mono",monospace;font-size:13px;color:#cfe9ff;margin-top:2px}
+@media (max-width:640px){.armygrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -94,6 +101,15 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 16px 26px}
   </section>
 
   <section>
+    <h2>⚔️ The Armies — Soldiers On The Field</h2>
+    <div class="armygrid">
+      <div class="army g"><div class="n" id="army-green">–</div><div class="lbl">GREEN ARMY · LONGS</div><div class="sub" id="army-green-sats"></div></div>
+      <div class="army r"><div class="n" id="army-red">–</div><div class="lbl">RED ARMY · SHORTS</div><div class="sub" id="army-red-sats"></div></div>
+      <div class="army t"><div class="n" id="army-total">–</div><div class="lbl">OPEN POSITIONS</div><div class="sub" id="army-total-sub"></div></div>
+    </div>
+  </section>
+
+  <section>
     <h2>📍 Open Positions — Sats Up / Down Live</h2>
     <table><thead><tr><th>Trader</th><th>Coin</th><th>Side</th><th class="num">Lev</th><th class="num">Entry</th><th class="num">Liq</th><th class="num">Carried</th><th class="num">uPnL</th><th class="num">Total</th></tr></thead>
     <tbody id="openpos"></tbody></table>
@@ -118,6 +134,6 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 16px 26px}
   </section>
 </main>
 <footer>WAR COVE ARENA — short the top, long the bottom. Paper game — no real money.</footer>
-<script src="app.js?v=20261128-6"></script>
+<script src="app.js?v=20261128-7"></script>
 </body>
 </html>

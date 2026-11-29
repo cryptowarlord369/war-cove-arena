@@ -218,6 +218,24 @@
         '</section>';
     }).join('');
 
+    // the armies — soldiers on the field (owner request 2026-11-28):
+    // green = open longs, red = open shorts, counted live off the same books
+    var gN = 0, rN = 0, gS = 0, rS = 0;
+    (state.players || []).forEach(function (pl) {
+      (pl.positions || []).forEach(function (pos) {
+        var p = effPrice(pos.coin);
+        var u = (p != null) ? computeUpnl(pos, p) : pos.upnl;
+        var tot = (pos.carried_pnl || 0) + u;
+        if (pos.side === 'long') { gN++; gS += tot; } else { rN++; rS += tot; }
+      });
+    });
+    $('army-green').textContent = gN;
+    $('army-red').textContent = rN;
+    $('army-total').textContent = gN + rN;
+    $('army-green-sats').textContent = fmtSats(gS) + ' sats';
+    $('army-red-sats').textContent = fmtSats(rS) + ' sats';
+    $('army-total-sub').textContent = gN + ' long · ' + rN + ' short';
+
     // open positions — one table across all books (owner request 2026-11-28,
     // Longshot-style: leverage, entry, liq, and sats up/down per trade, live)
     var op = [];
