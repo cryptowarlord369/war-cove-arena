@@ -503,7 +503,7 @@
 (function(){
   if (typeof document === 'undefined') return; // node (math tests): no DOM work
   const COINS=[["LTC","LTCUSDT"],["BTC","BTCUSDT"],["ETH","ETHUSDT"],["BNB","BNBUSDT"],["SOL","SOLUSDT"]];
-  const TFS=[["MONTH","1M"],["WEEK","1w"],["DAY","1d"],["6H","6h"],["4H","4h"],["3M","3m"]];
+  const TFS=[["MONTH","1M"],["WEEK","1w"],["DAY","1d"],["6H","6h"],["4H","4h"],["1H","1h"],["3M","3m"]];
   let coin="LTCUSDT", coinName="LTC", tf="6h", tfName="6H";
   let candles=[], view={count:60, end:0}; // end = index of last visible candle
   const cv=document.getElementById('chart'); if(!cv) return;
