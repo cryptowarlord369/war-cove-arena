@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1796009775.713206,
- "published_ts": 1796009777.4829745,
+ "engine_ts": 1796009807.3441775,
+ "published_ts": 1796009809.8568025,
  "prices": {
   "LTC": 43.61,
-  "BTC": 60349.26,
-  "ETH": 1669.04,
-  "BNB": 558.1,
-  "SOL": 71.81
+  "BTC": 60353.02,
+  "ETH": 1669.16,
+  "BNB": 558.2,
+  "SOL": 71.82
  },
  "price_timestamps": {
-  "LTC": 1796009775.713206,
-  "BTC": 1796009775.713206,
-  "ETH": 1796009775.713206,
-  "BNB": 1796009775.713206,
-  "SOL": 1796009775.713206
+  "LTC": 1796009807.3441775,
+  "BTC": 1796009807.3441775,
+  "ETH": 1796009807.3441775,
+  "BNB": 1796009807.3441775,
+  "SOL": 1796009807.3441775
  },
- "price_ts": 1796009775.713206,
+ "price_ts": 1796009807.3441775,
  "coins": [
   "LTC",
   "BTC",
@@ -37,8 +37,8 @@
  "armies": {
   "green": {
    "realized": 31925,
-   "open": 10,
-   "unrealized": 2302
+   "open": 11,
+   "unrealized": 2357
   },
   "red": {
    "realized": -3789,
@@ -1468,8 +1468,8 @@
      "ref_price": 1672.6,
      "carried_pnl": 0,
      "liq": 1588.9699999999998,
-     "upnl": -426,
-     "pct": -4.3,
+     "upnl": -411,
+     "pct": -4.1,
      "opened_at": 1796007320.7559898,
      "segments": [
       {
@@ -1489,8 +1489,8 @@
      "ref_price": 71.96,
      "carried_pnl": 0,
      "liq": 68.362,
-     "upnl": -417,
-     "pct": -4.2,
+     "upnl": -389,
+     "pct": -3.9,
      "opened_at": 1796007322.7670264,
      "segments": [
       {
@@ -2148,7 +2148,7 @@
     "balance": 104544,
     "busts": 0,
     "streak": 1,
-    "last_cmd_ts": 1796006745.1830049
+    "last_cmd_ts": 1796009798.9467943
    },
    "positions": [
     {
@@ -2222,26 +2222,30 @@
        "started_ts": 1795946105.7610722
       }
      ]
+    },
+    {
+     "position_id": "P000081",
+     "coin": "BTC",
+     "side": "long",
+     "lev": 20,
+     "entry": 60349.26,
+     "ref_price": 60349.26,
+     "carried_pnl": 0,
+     "liq": 57331.797,
+     "upnl": 12,
+     "pct": 0.1,
+     "opened_at": 1796009798.9467943,
+     "segments": [
+      {
+       "ref_price": 60349.26,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1796009798.9467943
+      }
+     ]
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1795932966137-42c1de85-BNB-push.json",
-     "intent": {
-      "action": "push",
-      "coin": "BNB",
-      "side": "long",
-      "lev": 50,
-      "position_id": "P000012"
-     },
-     "command": "!pull long BNB 50x",
-     "result": {
-      "status": "rejected",
-      "reason": "same_leverage",
-      "text": "your BNB LONG already rides at 50x. Name a different leverage to turn the dial."
-     },
-     "processed_ts": 1795932966.137385
-    },
     {
      "intent_id": "1795933035383-8219db7b-BNB-push.json",
      "intent": {
@@ -3226,6 +3230,26 @@
       "position_id": "P000075"
      },
      "processed_ts": 1796006745.1830049
+    },
+    {
+     "intent_id": "1796009798946-e0cc1aac-BTC-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "BTC",
+      "side": "long",
+      "lev": 20
+     },
+     "command": "!long BTC 20x",
+     "result": {
+      "status": "opened",
+      "side": "long",
+      "coin": "BTC",
+      "lev": 20,
+      "entry": 60349.26,
+      "liq": 57331.797,
+      "position_id": "P000081"
+     },
+     "processed_ts": 1796009798.9467943
     }
    ]
   },
@@ -3999,8 +4023,8 @@
    "ref_price": 1672.6,
    "carried_pnl": 0,
    "liq": 1588.9699999999998,
-   "upnl": -426,
-   "pct": -4.3,
+   "upnl": -411,
+   "pct": -4.1,
    "opened_at": 1796007320.7559898,
    "segments": [
     {
@@ -4022,8 +4046,8 @@
    "ref_price": 71.96,
    "carried_pnl": 0,
    "liq": 68.362,
-   "upnl": -417,
-   "pct": -4.2,
+   "upnl": -389,
+   "pct": -3.9,
    "opened_at": 1796007322.7670264,
    "segments": [
     {
@@ -4111,9 +4135,32 @@
    ],
    "user": "cwl_lyratrainee",
    "display": "CWL_LyraTrainee"
+  },
+  {
+   "position_id": "P000081",
+   "coin": "BTC",
+   "side": "long",
+   "lev": 20,
+   "entry": 60349.26,
+   "ref_price": 60349.26,
+   "carried_pnl": 0,
+   "liq": 57331.797,
+   "upnl": 12,
+   "pct": 0.1,
+   "opened_at": 1796009798.9467943,
+   "segments": [
+    {
+     "ref_price": 60349.26,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1796009798.9467943
+    }
+   ],
+   "user": "cwl_lyratrainee",
+   "display": "CWL_LyraTrainee"
   }
  ],
- "open_positions_total": 10,
+ "open_positions_total": 11,
  "biggest_win": {
   "display": "CWL_DaniTrainee",
   "coin": "BNB",
@@ -4157,6 +4204,13 @@
   }
  ],
  "events": [
+  {
+   "ts": 1796009798.9467943,
+   "kind": "opened",
+   "user": "cwl_lyratrainee",
+   "display": "CWL_LyraTrainee",
+   "text": "CWL_LyraTrainee opened LONG BTC 20x @ $60,349.26"
+  },
   {
    "ts": 1796007322.7670264,
    "kind": "opened",
@@ -4520,13 +4574,6 @@
    "user": "cwl_lexatrainee",
    "display": "CWL_LexaTrainee",
    "text": "CWL_LexaTrainee pushed LONG BNB to 5x (carried -1278)"
-  },
-  {
-   "ts": 1795978355.733584,
-   "kind": "opened",
-   "user": "cwl_lexatrainee",
-   "display": "CWL_LexaTrainee",
-   "text": "CWL_LexaTrainee opened LONG BNB 20x @ $560.08"
   }
  ],
  "desk_calls": {
@@ -5784,6 +5831,6 @@
     "detail": "fresh extreme beyond prior called level 43.24; live 0.56% above HA low; inside: 1H reds stacking (4 reds), approaching, no rejection yet; velocity: 3M PVC gap +0.07%"
    }
   ],
-  "updated": 1796009777.4829957
+  "updated": 1796009809.8568232
  }
 }
