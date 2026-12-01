@@ -624,3 +624,129 @@
   drawToggles(); resize(); load();
   setInterval(()=>{ load(); }, 20000);
 })();
+
+/* ===== Temp tops & bottoms — THE LIGHTS (2026-12-01, CryptoWarLord369's order) =====
+ * The Live Board light law, running on OUR board, computed in the browser
+ * straight off Binance (data-api.binance.vision) — no publishing lag.
+ * Law: level rides the FORMING Heikin-Ashi candle (bottom = HA low, top =
+ * HA high). Hit within 0.15%; through = more than 0.05% past it. A fresh
+ * extension of the extreme is a new hit and fires once per level; a candle
+ * roll starts clean. LIT = on the level now + a 60s flashing hold after a
+ * hit or a bounce off the point. King's read (2026-12-01): a light STAYING
+ * lit means still pressing — pumping into a top / dumping into a bottom,
+ * or pinned — NOT a turn. Lit, never through, then OUT = the rejection.
+ * The internal desk reads the same law from the house lit watcher. */
+(function(){
+  var BASE='https://data-api.binance.vision';
+  var COINS=[['LTC','LTCUSDT'],['BTC','BTCUSDT'],['ETH','ETHUSDT'],['BNB','BNBUSDT'],['SOL','SOLUSDT']];
+  var FRAMES=[['MONTH','1M'],['WEEK','1w'],['DAY','1d'],['6H','6h'],['4H','4h']];
+  var HIT_BAND=0.0015, PIERCE_BAND=0.0005, FLASH_MS=60000, POLL_MS=10000;
+  var cells={};   // key sym|frame|side -> cell state
+  var prices={};
+
+  function key(sym,frame,side){ return sym+'|'+frame+'|'+side; }
+  function cell(sym,frame,side){
+    var k=key(sym,frame,side);
+    if(!cells[k]) cells[k]={candleTime:null,level:null,record:null,state:null,flashUntil:0};
+    return cells[k];
+  }
+  function toHA(raw){
+    var out=[],po=null,pc=null;
+    for(var i=0;i<raw.length;i++){
+      var o=+raw[i][1],h=+raw[i][2],l=+raw[i][3],c=+raw[i][4];
+      var hc=(o+h+l+c)/4, ho=(po===null)?(o+c)/2:(po+pc)/2;
+      out.push({time:raw[i][0],open:ho,close:hc,high:Math.max(h,ho,hc),low:Math.min(l,ho,hc)});
+      po=ho; pc=hc;
+    }
+    return out;
+  }
+  function hitState(side,live,level){
+    if(side==='bottom'){
+      if(live<level*(1-PIERCE_BAND)) return {s:'through'};
+      if(live<=level*(1+HIT_BAND)) return {s:'hit'};
+      return {s:'clear',dist:(live-level)/level*100};
+    }
+    if(live>level*(1+PIERCE_BAND)) return {s:'through'};
+    if(live>=level*(1-HIT_BAND)) return {s:'hit'};
+    return {s:'clear',dist:(level-live)/level*100};
+  }
+  function fireHit(c,level){
+    c.record={price:level,ts:Date.now(),count:c.record?c.record.count+1:1};
+    c.flashUntil=Date.now()+FLASH_MS;
+  }
+  function evaluate(c,ha,live){
+    var now=Date.now(), forming=ha[ha.length-1];
+    if(c.candleTime!==forming.time){
+      c.candleTime=forming.time; c.level=null; c.record=null; c.state=null; c.flashUntil=0;
+    }
+    var extreme=(c.side==='bottom')?forming.low:forming.high;
+    if(c.level===null){ c.level=extreme; if(hitState(c.side,live,extreme).s==='hit') fireHit(c,extreme); }
+    else if(extreme!==c.level){ c.level=extreme; fireHit(c,extreme); }
+    var hs=hitState(c.side,live,c.level);
+    if(c.state==='hit'&&hs.s!=='hit'&&c.flashUntil<now+FLASH_MS) c.flashUntil=now+FLASH_MS;
+    c.state=hs.s; c.dist=hs.dist;
+    c.lit=(hs.s==='hit')||(now<c.flashUntil);
+  }
+  function fmtP(v){ return v==null?'—':v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}); }
+  function fmtT(ts){ return new Date(ts).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}); }
+  function cellHTML(sym,frame,side){
+    var c=cell(sym,frame,side), live=prices[sym];
+    var cls='tcell', st='';
+    if(c.level===null||live==null){ return '<td class="'+cls+'"><div class="lv">—</div><div class="st">loading</div></td>'; }
+    if(c.state==='through'){ cls+=' through'; st='THROUGH — level failed'; }
+    else if(c.lit){
+      cls+=(side==='bottom')?' lit-b':' lit-t';
+      st='<b class="'+(side==='bottom'?'litword-b':'litword-t')+'">LIT</b> '+(c.state==='hit'?'· price on it':'· holding flash');
+      if(c.record) st+='<br>hit '+fmtP(c.record.price)+' · '+fmtT(c.record.ts)+' · ×'+c.record.count;
+    }
+    else if(c.state==='clear'){
+      st=(c.dist!=null?c.dist.toFixed(2)+'% away':'');
+      if(c.record) st+='<br>hit '+fmtP(c.record.price)+' · '+fmtT(c.record.ts)+' · ×'+c.record.count;
+    }
+    return '<td class="'+cls+'"><div class="lv">'+fmtP(c.level)+'</div><div class="st">'+st+'</div></td>';
+  }
+  function renderSide(elId,side){
+    var el=document.getElementById(elId); if(!el) return;
+    var h='<table class="tempgrid"><tr><th></th>';
+    for(var f=0;f<FRAMES.length;f++) h+='<th>'+FRAMES[f][0]+'</th>';
+    h+='</tr>';
+    for(var i=0;i<COINS.length;i++){
+      h+='<tr><td class="coin">'+COINS[i][0]+'</td>';
+      for(var j=0;j<FRAMES.length;j++) h+=cellHTML(COINS[i][1],FRAMES[j][0],side);
+      h+='</tr>';
+    }
+    el.innerHTML=h+'</table>';
+  }
+  function render(){
+    renderSide('temp-bottoms','bottom');
+    renderSide('temp-tops','top');
+    var a=document.getElementById('temp-asof');
+    if(a) a.textContent='lights updated '+new Date().toLocaleTimeString('en-US')+' — Binance live, computed on this page';
+  }
+  function getJSON(url){
+    return fetch(url,{headers:{}}).then(function(r){ if(!r.ok) throw new Error('http '+r.status); return r.json(); });
+  }
+  function cycle(){
+    COINS.forEach(function(coin){
+      var sym=coin[1];
+      getJSON(BASE+'/api/v3/ticker/price?symbol='+sym).then(function(t){
+        prices[sym]=+t.price;
+        FRAMES.forEach(function(fr){
+          getJSON(BASE+'/api/v3/klines?symbol='+sym+'&interval='+fr[1]+'&limit=100').then(function(raw){
+            var ha=toHA(raw);
+            ['bottom','top'].forEach(function(side){
+              var c=cell(sym,fr[0],side); c.side=side;
+              evaluate(c,ha,prices[sym]);
+            });
+            render();
+          }).catch(function(){ /* keep last state — never guess */ });
+        });
+      }).catch(function(){});
+    });
+  }
+  // seed side on every cell up front
+  COINS.forEach(function(coin){ FRAMES.forEach(function(fr){ ['bottom','top'].forEach(function(side){ cell(coin[1],fr[0],side).side=side; }); }); });
+  cycle();
+  setInterval(cycle, POLL_MS);
+  setInterval(render, 1000);  // the 60s flash hold must expire on screen even between polls
+})();

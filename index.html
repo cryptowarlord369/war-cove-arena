@@ -260,6 +260,25 @@ html.stream .pos-who small{font-size:10.5px}
 html.stream .pos-num{display:flex;align-items:baseline;gap:5px}
 html.stream .pos-num label{display:inline}
 html.stream .pos-num b{font-size:12px}
+/* ===== Temp tops & bottoms — the lights (2026-12-01) =====
+ * The light law runs in the browser off Binance — no publishing lag.
+ * Lit = price ON the extreme now (+60s hold after a hit/bounce).
+ * Staying lit = still pressing, not a turn. Lit, never through, then
+ * out = the rejection. Through = the level failed. */
+html.stream main>section.temp-sec{display:none}
+.tempgrid{width:100%;border-collapse:separate;border-spacing:4px;margin:6px 0 12px}
+.tempgrid th{font-size:11px;letter-spacing:1px;color:var(--mut);text-align:left;padding:2px 6px}
+.tempgrid td.coin{font-weight:700;color:var(--ice);white-space:nowrap;padding:2px 6px}
+.tcell{background:var(--panel2,#101623);border:1px solid var(--line);border-radius:8px;padding:6px 8px;min-width:118px;vertical-align:top}
+.tcell .lv{font-weight:700;font-size:14px}
+.tcell .st{font-size:11px;color:var(--mut);margin-top:2px}
+.tcell.lit-b{border-color:#2bd97c;box-shadow:0 0 10px #2bd97c88;background:#0d2417;animation:tpulse 1s infinite}
+.tcell.lit-t{border-color:#ff5252;box-shadow:0 0 10px #ff525288;background:#2a0f12;animation:tpulse 1s infinite}
+.tcell.through{border-color:#ff9800;background:#241a08}
+.tcell.through .st{color:#ffb74d}
+.tcell .st b.litword-b{color:#2bd97c}
+.tcell .st b.litword-t{color:#ff7979}
+@keyframes tpulse{0%,100%{filter:brightness(1)}50%{filter:brightness(1.35)}}
 </style>
 </head>
 <body>
@@ -360,9 +379,19 @@ html.stream .pos-num b{font-size:12px}
     </div>
   </section>
 
+  <section class="temp-sec">
+    <h2>💡 Temp Tops &amp; Bottoms — The Lights</h2>
+    <div class="small mut" style="margin:-4px 0 10px">Computed live in your browser off Binance — no publishing lag. A cell lights when price is ON the extreme, and holds for 60 seconds after a hit or a bounce off the point. <b>Staying lit = still pressing</b> — pumping into a top, dumping into a bottom — not a turn. <b>Lit, never through, then out = the rejection.</b> More than 0.05% through = the level failed. Strength: MONTH strongest, then WEEK, DAY, 6H, 4H.</div>
+    <h3 style="font-size:14px;color:#2bd97c">TEMP BOTTOMS — LONG THE BOTTOM</h3>
+    <div id="temp-bottoms"></div>
+    <h3 style="font-size:14px;color:#ff7979">TEMP TOPS — SHORT THE TOP</h3>
+    <div id="temp-tops"></div>
+    <div class="small mut" id="temp-asof">lights loading…</div>
+  </section>
+
 </main>
 <footer>WAR COVE ARENA — short the top, long the bottom. Paper game — no real money.</footer>
 <div id="radar" aria-label="Field Radar updates"><div class="radar-label">FIELD RADAR</div><div class="radar-track"><div class="radar-inner" id="radar-inner">Standing by for the first radar sweep…</div></div></div>
-<script src="app.js?v=20261129-12"></script>
+<script src="app.js?v=20261201-13"></script>
 </body>
 </html>
