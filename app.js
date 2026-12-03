@@ -192,7 +192,7 @@
       (spl.positions || []).forEach(function (pos) {
         var p = effPrice(pos.coin);
         var u = (p != null) ? computeUpnl(pos, p) : pos.upnl;
-        sPnl += (pos.carried_pnl || 0) + u;
+        sPnl += u;
         if (pos.side === 'long') sLong++; else sShort++;
       });
       var sfp = spl.positions && spl.positions[0];
@@ -265,7 +265,7 @@
           var pp = effPrice(pos.coin);
           var u = (pp != null) ? computeUpnl(pos, pp) : pos.upnl;
           n++; if (pos.side === 'long') nL++; else nS++;
-          net += (pos.carried_pnl || 0) + u;
+          net += u;
         });
       });
       var desk = n
@@ -326,7 +326,7 @@
       (pl.positions || []).forEach(function (pos) {
         var p = effPrice(pos.coin);
         var u = (p != null) ? computeUpnl(pos, p) : pos.upnl;
-        var tot = (pos.carried_pnl || 0) + u;
+        var tot = u;
         if (pos.side === 'long') { gN++; gS += tot; } else { rN++; rS += tot; }
       });
     });
@@ -351,7 +351,7 @@
       (pl.positions || []).forEach(function (pos) {
         var p = effPrice(pos.coin);
         var u = (p != null) ? computeUpnl(pos, p) : pos.upnl;
-        var tot = (pos.carried_pnl || 0) + u;
+        var tot = u;
         net += tot; nOpen++;
         var pct = tot / 100;
         op.push('<div class="pos-row">' +
