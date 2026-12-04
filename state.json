@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1796373511.2470224,
- "published_ts": 1796373513.5600119,
+ "engine_ts": 1796373544.2453067,
+ "published_ts": 1796373545.6789665,
  "prices": {
   "LTC": 39.36,
-  "BTC": 50931.46,
-  "ETH": 1551.66,
-  "BNB": 500.87,
-  "SOL": 66.89
+  "BTC": 50934.43,
+  "ETH": 1550.47,
+  "BNB": 500.38,
+  "SOL": 66.86
  },
  "price_timestamps": {
-  "LTC": 1796373511.2470224,
-  "BTC": 1796373511.2470224,
-  "ETH": 1796373511.2470224,
-  "BNB": 1796373511.2470224,
-  "SOL": 1796373511.2470224
+  "LTC": 1796373544.2453067,
+  "BTC": 1796373544.2453067,
+  "ETH": 1796373544.2453067,
+  "BNB": 1796373544.2453067,
+  "SOL": 1796373544.2453067
  },
- "price_ts": 1796373511.2470224,
+ "price_ts": 1796373544.2453067,
  "coins": [
   "LTC",
   "BTC",
@@ -43,7 +43,7 @@
   "red": {
    "realized": -35247,
    "open": 5,
-   "unrealized": -12330
+   "unrealized": -12146
   }
  },
  "leaderboard": [
@@ -136,20 +136,20 @@
     "balance": 393,
     "busts": 0,
     "streak": 1,
-    "last_cmd_ts": 1796372998.6466768
+    "last_cmd_ts": 1796373545.4337223
    },
    "positions": [
     {
      "position_id": "P000309",
      "coin": "BNB",
      "side": "short",
-     "lev": 10,
+     "lev": 5,
      "entry": 500.6,
-     "ref_price": 513.99,
-     "carried_pnl": -5350,
-     "liq": 537.890535,
-     "upnl": -2797,
-     "pct": -28.0,
+     "ref_price": 500.38,
+     "carried_pnl": -2702,
+     "liq": 573.4154648,
+     "upnl": -2702,
+     "pct": -27.0,
      "opened_at": 1796300158.9298325,
      "segments": [
       {
@@ -163,6 +163,12 @@
        "lev": 10,
        "carried_pnl": -5350,
        "started_ts": 1796306641.4776957
+      },
+      {
+       "ref_price": 500.38,
+       "lev": 5,
+       "carried_pnl": -2702,
+       "started_ts": 1796373545.4337223
       }
      ]
     },
@@ -175,8 +181,8 @@
      "ref_price": 51173.57,
      "carried_pnl": -2661,
      "liq": 58684.82660459999,
-     "upnl": -2424,
-     "pct": -24.2,
+     "upnl": -2427,
+     "pct": -24.3,
      "opened_at": 1796328402.2008452,
      "segments": [
       {
@@ -201,28 +207,6 @@
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1796331016463-2195d5e2-ETH-push.json",
-     "intent": {
-      "action": "push",
-      "coin": "ETH",
-      "side": "long",
-      "lev": 50,
-      "position_id": "P000325"
-     },
-     "command": "!pull long ETH 50x",
-     "result": {
-      "status": "adjusted",
-      "coin": "ETH",
-      "side": "long",
-      "old_lev": 20,
-      "lev": 50,
-      "liq": 1580.6817818999998,
-      "carried_pnl": 355,
-      "position_id": "P000325"
-     },
-     "processed_ts": 1796331016.4632382
-    },
     {
      "intent_id": "1796331023499-26249215-ETH-close.json",
      "intent": {
@@ -1182,6 +1166,28 @@
       "text": "balance 393 cannot post the 10000-sat margin"
      },
      "processed_ts": 1796372998.6466768
+    },
+    {
+     "intent_id": "1796373545433-33501370-BNB-push.json",
+     "intent": {
+      "action": "push",
+      "coin": "BNB",
+      "side": "short",
+      "lev": 5,
+      "position_id": "P000309"
+     },
+     "command": "!pull short BNB 5x",
+     "result": {
+      "status": "adjusted",
+      "coin": "BNB",
+      "side": "short",
+      "old_lev": 10,
+      "lev": 5,
+      "liq": 573.4154648,
+      "carried_pnl": -2702,
+      "position_id": "P000309"
+     },
+     "processed_ts": 1796373545.4337223
     }
    ]
   },
@@ -2245,8 +2251,8 @@
      "ref_price": 514.27,
      "carried_pnl": -5408,
      "liq": 537.8852784,
-     "upnl": -2802,
-     "pct": -28.0,
+     "upnl": -2707,
+     "pct": -27.1,
      "opened_at": 1796300167.92459,
      "segments": [
       {
@@ -2272,7 +2278,7 @@
      "ref_price": 51173.57,
      "carried_pnl": -2646,
      "liq": 58700.17867559999,
-     "upnl": -2409,
+     "upnl": -2412,
      "pct": -24.1,
      "opened_at": 1796328395.4478366,
      "segments": [
@@ -6430,13 +6436,13 @@
    "position_id": "P000309",
    "coin": "BNB",
    "side": "short",
-   "lev": 10,
+   "lev": 5,
    "entry": 500.6,
-   "ref_price": 513.99,
-   "carried_pnl": -5350,
-   "liq": 537.890535,
-   "upnl": -2797,
-   "pct": -28.0,
+   "ref_price": 500.38,
+   "carried_pnl": -2702,
+   "liq": 573.4154648,
+   "upnl": -2702,
+   "pct": -27.0,
    "opened_at": 1796300158.9298325,
    "segments": [
     {
@@ -6450,6 +6456,12 @@
      "lev": 10,
      "carried_pnl": -5350,
      "started_ts": 1796306641.4776957
+    },
+    {
+     "ref_price": 500.38,
+     "lev": 5,
+     "carried_pnl": -2702,
+     "started_ts": 1796373545.4337223
     }
    ],
    "user": "astratrainee",
@@ -6464,8 +6476,8 @@
    "ref_price": 51173.57,
    "carried_pnl": -2661,
    "liq": 58684.82660459999,
-   "upnl": -2424,
-   "pct": -24.2,
+   "upnl": -2427,
+   "pct": -24.3,
    "opened_at": 1796328402.2008452,
    "segments": [
     {
@@ -6499,8 +6511,8 @@
    "ref_price": 514.27,
    "carried_pnl": -5408,
    "liq": 537.8852784,
-   "upnl": -2802,
-   "pct": -28.0,
+   "upnl": -2707,
+   "pct": -27.1,
    "opened_at": 1796300167.92459,
    "segments": [
     {
@@ -6528,7 +6540,7 @@
    "ref_price": 51173.57,
    "carried_pnl": -2646,
    "liq": 58700.17867559999,
-   "upnl": -2409,
+   "upnl": -2412,
    "pct": -24.1,
    "opened_at": 1796328395.4478366,
    "segments": [
@@ -6622,6 +6634,13 @@
   }
  ],
  "events": [
+  {
+   "ts": 1796373545.4337223,
+   "kind": "adjusted",
+   "user": "astratrainee",
+   "display": "AstraTrainee",
+   "text": "AstraTrainee pushed SHORT BNB to 5x (carried -2702)"
+  },
   {
    "ts": 1796372790.848745,
    "kind": "opened",
@@ -6985,14 +7004,6 @@
    "user": "cwl_danitrainee",
    "display": "CWL_DaniTrainee",
    "text": "CWL_DaniTrainee pushed LONG LTC to 5x (carried -1254)"
-  },
-  {
-   "ts": 1796367127.78067,
-   "kind": "closed",
-   "user": "cwl_lyratrainee",
-   "display": "CWL_LyraTrainee",
-   "text": "CWL_LyraTrainee closed LONG LTC",
-   "pnl": -991
   }
  ],
  "desk_calls": {
@@ -8250,6 +8261,6 @@
     "detail": "temp BOTTOM @ 505.68, live +0.89% above, new 6H candle; inside: 1H reds, bodies 4.66/4.40/6.48/6.09 - no slowing; velocity: 3M PVC gap +0.20 (+0.04%)"
    }
   ],
-  "updated": 1796373513.5600414
+  "updated": 1796373545.6789947
  }
 }
