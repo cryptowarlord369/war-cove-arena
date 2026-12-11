@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1796995006.4508328,
- "published_ts": 1796995007.2741973,
+ "engine_ts": 1796995038.3004632,
+ "published_ts": 1796995041.006055,
  "prices": {
   "LTC": 37.32,
-  "BTC": 46802.14,
-  "ETH": 1453.86,
-  "BNB": 441.67,
-  "SOL": 57.4
+  "BTC": 46788.3,
+  "ETH": 1453.28,
+  "BNB": 441.7,
+  "SOL": 57.41
  },
  "price_timestamps": {
-  "LTC": 1796995006.4508328,
-  "BTC": 1796995006.4508328,
-  "ETH": 1796995006.4508328,
-  "BNB": 1796995006.4508328,
-  "SOL": 1796995006.4508328
+  "LTC": 1796995038.3004632,
+  "BTC": 1796995038.3004632,
+  "ETH": 1796995038.3004632,
+  "BNB": 1796995038.3004632,
+  "SOL": 1796995038.3004632
  },
- "price_ts": 1796995006.4508328,
+ "price_ts": 1796995038.3004632,
  "coins": [
   "LTC",
   "BTC",
@@ -37,13 +37,13 @@
  "armies": {
   "green": {
    "realized": -205357,
-   "open": 12,
-   "unrealized": -29523
+   "open": 16,
+   "unrealized": -29935
   },
   "red": {
    "realized": 24083,
    "open": 5,
-   "unrealized": -12417
+   "unrealized": -12453
   }
  },
  "leaderboard": [
@@ -136,7 +136,7 @@
     "balance": 125964,
     "busts": 1,
     "streak": 1,
-    "last_cmd_ts": 1796994122.9235616
+    "last_cmd_ts": 1796995011.3326075
    },
    "positions": [
     {
@@ -148,8 +148,8 @@
      "ref_price": 58.97,
      "carried_pnl": -5122,
      "liq": 56.0934434,
-     "upnl": -7784,
-     "pct": -77.8,
+     "upnl": -7767,
+     "pct": -77.7,
      "opened_at": 1796867847.7034717,
      "segments": [
       {
@@ -196,8 +196,8 @@
      "ref_price": 46743.6,
      "carried_pnl": 0,
      "liq": 44406.42,
-     "upnl": 250,
-     "pct": 2.5,
+     "upnl": 191,
+     "pct": 1.9,
      "opened_at": 1796993743.0741434,
      "segments": [
       {
@@ -217,8 +217,8 @@
      "ref_price": 1452.68,
      "carried_pnl": 0,
      "liq": 1380.046,
-     "upnl": 162,
-     "pct": 1.6,
+     "upnl": 83,
+     "pct": 0.8,
      "opened_at": 1796993743.9794128,
      "segments": [
       {
@@ -228,31 +228,30 @@
        "started_ts": 1796993743.9794128
       }
      ]
+    },
+    {
+     "position_id": "P000653",
+     "coin": "BNB",
+     "side": "long",
+     "lev": 20,
+     "entry": 441.68,
+     "ref_price": 441.68,
+     "carried_pnl": 0,
+     "liq": 419.596,
+     "upnl": 9,
+     "pct": 0.1,
+     "opened_at": 1796995011.3326075,
+     "segments": [
+      {
+       "ref_price": 441.68,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1796995011.3326075
+      }
+     ]
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1796964401616-99f6f525-BNB-push.json",
-     "intent": {
-      "action": "push",
-      "coin": "BNB",
-      "side": "long",
-      "lev": 50,
-      "position_id": "P000577"
-     },
-     "command": "!pull long BNB 50x",
-     "result": {
-      "status": "adjusted",
-      "coin": "BNB",
-      "side": "long",
-      "old_lev": 20,
-      "lev": 50,
-      "liq": 433.2068718,
-      "carried_pnl": 998,
-      "position_id": "P000577"
-     },
-     "processed_ts": 1796964401.6165824
-    },
     {
      "intent_id": "1796964403120-d9e0d36f-BNB-close.json",
      "intent": {
@@ -1228,6 +1227,26 @@
       "position_id": "P000633"
      },
      "processed_ts": 1796994122.9235616
+    },
+    {
+     "intent_id": "1796995011332-207a42d5-BNB-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "BNB",
+      "side": "long",
+      "lev": 20
+     },
+     "command": "!long BNB 20x",
+     "result": {
+      "status": "opened",
+      "side": "long",
+      "coin": "BNB",
+      "lev": 20,
+      "entry": 441.68,
+      "liq": 419.596,
+      "position_id": "P000653"
+     },
+     "processed_ts": 1796995011.3326075
     }
    ]
   },
@@ -1246,7 +1265,7 @@
     "balance": 54446,
     "busts": 0,
     "streak": 5,
-    "last_cmd_ts": 1796994123.5631084
+    "last_cmd_ts": 1796995011.8344035
    },
    "positions": [
     {
@@ -1258,8 +1277,8 @@
      "ref_price": 58.95,
      "carried_pnl": -5188,
      "liq": 56.113326,
-     "upnl": -7817,
-     "pct": -78.2,
+     "upnl": -7800,
+     "pct": -78.0,
      "opened_at": 1796867849.7098522,
      "segments": [
       {
@@ -1306,8 +1325,8 @@
      "ref_price": 46743.6,
      "carried_pnl": 0,
      "liq": 44406.42,
-     "upnl": 250,
-     "pct": 2.5,
+     "upnl": 191,
+     "pct": 1.9,
      "opened_at": 1796993743.2118719,
      "segments": [
       {
@@ -1327,8 +1346,8 @@
      "ref_price": 1452.68,
      "carried_pnl": 0,
      "liq": 1380.046,
-     "upnl": 162,
-     "pct": 1.6,
+     "upnl": 83,
+     "pct": 0.8,
      "opened_at": 1796993744.1889532,
      "segments": [
       {
@@ -1338,31 +1357,30 @@
        "started_ts": 1796993744.1889532
       }
      ]
+    },
+    {
+     "position_id": "P000654",
+     "coin": "BNB",
+     "side": "long",
+     "lev": 20,
+     "entry": 441.68,
+     "ref_price": 441.68,
+     "carried_pnl": 0,
+     "liq": 419.596,
+     "upnl": 9,
+     "pct": 0.1,
+     "opened_at": 1796995011.8344035,
+     "segments": [
+      {
+       "ref_price": 441.68,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1796995011.8344035
+      }
+     ]
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1796935275502-f6df3e21-ETH-push.json",
-     "intent": {
-      "action": "push",
-      "coin": "ETH",
-      "side": "short",
-      "lev": 5,
-      "position_id": "P000545"
-     },
-     "command": "!pull short ETH 5x",
-     "result": {
-      "status": "adjusted",
-      "coin": "ETH",
-      "side": "short",
-      "old_lev": 20,
-      "lev": 5,
-      "liq": 1763.51076,
-      "carried_pnl": -90,
-      "position_id": "P000545"
-     },
-     "processed_ts": 1796935275.503818
-    },
     {
      "intent_id": "1796935276106-0ba212a3-ETH-close.json",
      "intent": {
@@ -2340,6 +2358,26 @@
       "position_id": "P000639"
      },
      "processed_ts": 1796994123.5631084
+    },
+    {
+     "intent_id": "1796995011834-d0f650b7-BNB-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "BNB",
+      "side": "long",
+      "lev": 20
+     },
+     "command": "!long BNB 20x",
+     "result": {
+      "status": "opened",
+      "side": "long",
+      "coin": "BNB",
+      "lev": 20,
+      "entry": 441.68,
+      "liq": 419.596,
+      "position_id": "P000654"
+     },
+     "processed_ts": 1796995011.8344035
     }
    ]
   },
@@ -2370,8 +2408,8 @@
      "ref_price": 56.71,
      "carried_pnl": 0,
      "liq": 59.545500000000004,
-     "upnl": -2433,
-     "pct": -24.3,
+     "upnl": -2469,
+     "pct": -24.7,
      "opened_at": 1796979957.3607802,
      "segments": [
       {
@@ -3399,7 +3437,7 @@
     "balance": 58360,
     "busts": 0,
     "streak": 1,
-    "last_cmd_ts": 1796994123.9015012
+    "last_cmd_ts": 1796995012.4675462
    },
    "positions": [
     {
@@ -3411,8 +3449,8 @@
      "ref_price": 58.95,
      "carried_pnl": -5124,
      "liq": 56.075598,
-     "upnl": -7753,
-     "pct": -77.5,
+     "upnl": -7736,
+     "pct": -77.4,
      "opened_at": 1796867851.7152004,
      "segments": [
       {
@@ -3459,8 +3497,8 @@
      "ref_price": 46743.6,
      "carried_pnl": 0,
      "liq": 44406.42,
-     "upnl": 250,
-     "pct": 2.5,
+     "upnl": 191,
+     "pct": 1.9,
      "opened_at": 1796993743.357752,
      "segments": [
       {
@@ -3480,8 +3518,8 @@
      "ref_price": 1452.68,
      "carried_pnl": 0,
      "liq": 1380.046,
-     "upnl": 162,
-     "pct": 1.6,
+     "upnl": 83,
+     "pct": 0.8,
      "opened_at": 1796993744.4125156,
      "segments": [
       {
@@ -3491,31 +3529,30 @@
        "started_ts": 1796993744.4125156
       }
      ]
+    },
+    {
+     "position_id": "P000655",
+     "coin": "BNB",
+     "side": "long",
+     "lev": 20,
+     "entry": 441.6,
+     "ref_price": 441.6,
+     "carried_pnl": 0,
+     "liq": 419.52,
+     "upnl": 45,
+     "pct": 0.5,
+     "opened_at": 1796995012.4675462,
+     "segments": [
+      {
+       "ref_price": 441.6,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1796995012.4675462
+      }
+     ]
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1796959672060-cfdd30b7-ETH-push.json",
-     "intent": {
-      "action": "push",
-      "coin": "ETH",
-      "side": "short",
-      "lev": 50,
-      "position_id": "P000569"
-     },
-     "command": "!pull short ETH 50x",
-     "result": {
-      "status": "adjusted",
-      "coin": "ETH",
-      "side": "short",
-      "old_lev": 20,
-      "lev": 50,
-      "liq": 1485.51472,
-      "carried_pnl": 1400,
-      "position_id": "P000569"
-     },
-     "processed_ts": 1796959672.0609622
-    },
     {
      "intent_id": "1796959673564-9299cb46-ETH-close.json",
      "intent": {
@@ -4493,6 +4530,26 @@
       "position_id": "P000634"
      },
      "processed_ts": 1796994123.9015012
+    },
+    {
+     "intent_id": "1796995012336-af08a902-BNB-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "BNB",
+      "side": "long",
+      "lev": 20
+     },
+     "command": "!long BNB 20x",
+     "result": {
+      "status": "opened",
+      "side": "long",
+      "coin": "BNB",
+      "lev": 20,
+      "entry": 441.6,
+      "liq": 419.52,
+      "position_id": "P000655"
+     },
+     "processed_ts": 1796995012.4675462
     }
    ]
   },
@@ -4511,7 +4568,7 @@
     "balance": 55592,
     "busts": 0,
     "streak": 1,
-    "last_cmd_ts": 1796994122.582631
+    "last_cmd_ts": 1796995010.8305316
    },
    "positions": [
     {
@@ -4523,8 +4580,8 @@
      "ref_price": 58.95,
      "carried_pnl": -5188,
      "liq": 56.113326,
-     "upnl": -7817,
-     "pct": -78.2,
+     "upnl": -7800,
+     "pct": -78.0,
      "opened_at": 1796867845.6965635,
      "segments": [
       {
@@ -4571,8 +4628,8 @@
      "ref_price": 46743.6,
      "carried_pnl": 0,
      "liq": 44406.42,
-     "upnl": 250,
-     "pct": 2.5,
+     "upnl": 191,
+     "pct": 1.9,
      "opened_at": 1796993742.7786756,
      "segments": [
       {
@@ -4592,8 +4649,8 @@
      "ref_price": 1452.68,
      "carried_pnl": 0,
      "liq": 1380.046,
-     "upnl": 162,
-     "pct": 1.6,
+     "upnl": 83,
+     "pct": 0.8,
      "opened_at": 1796993743.6720097,
      "segments": [
       {
@@ -4603,31 +4660,30 @@
        "started_ts": 1796993743.6720097
       }
      ]
+    },
+    {
+     "position_id": "P000652",
+     "coin": "BNB",
+     "side": "long",
+     "lev": 20,
+     "entry": 441.68,
+     "ref_price": 441.68,
+     "carried_pnl": 0,
+     "liq": 419.596,
+     "upnl": 9,
+     "pct": 0.1,
+     "opened_at": 1796995010.8305316,
+     "segments": [
+      {
+       "ref_price": 441.68,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1796995010.8305316
+      }
+     ]
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1796957764759-d9cf7aec-BNB-push.json",
-     "intent": {
-      "action": "push",
-      "coin": "BNB",
-      "side": "short",
-      "lev": 50,
-      "position_id": "P000570"
-     },
-     "command": "!pull short BNB 50x",
-     "result": {
-      "status": "adjusted",
-      "coin": "BNB",
-      "side": "short",
-      "old_lev": 20,
-      "lev": 50,
-      "liq": 450.85921864000005,
-      "carried_pnl": 1271,
-      "position_id": "P000570"
-     },
-     "processed_ts": 1796957764.7591434
-    },
     {
      "intent_id": "1796957765763-eead0af2-BNB-close.json",
      "intent": {
@@ -5605,6 +5661,26 @@
       "position_id": "P000632"
      },
      "processed_ts": 1796994122.582631
+    },
+    {
+     "intent_id": "1796995010830-02af5b78-BNB-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "BNB",
+      "side": "long",
+      "lev": 20
+     },
+     "command": "!long BNB 20x",
+     "result": {
+      "status": "opened",
+      "side": "long",
+      "coin": "BNB",
+      "lev": 20,
+      "entry": 441.68,
+      "liq": 419.596,
+      "position_id": "P000652"
+     },
+     "processed_ts": 1796995010.8305316
     }
    ]
   },
@@ -6644,8 +6720,8 @@
    "ref_price": 58.97,
    "carried_pnl": -5122,
    "liq": 56.0934434,
-   "upnl": -7784,
-   "pct": -77.8,
+   "upnl": -7767,
+   "pct": -77.7,
    "opened_at": 1796867847.7034717,
    "segments": [
     {
@@ -6696,8 +6772,8 @@
    "ref_price": 46743.6,
    "carried_pnl": 0,
    "liq": 44406.42,
-   "upnl": 250,
-   "pct": 2.5,
+   "upnl": 191,
+   "pct": 1.9,
    "opened_at": 1796993743.0741434,
    "segments": [
     {
@@ -6719,8 +6795,8 @@
    "ref_price": 1452.68,
    "carried_pnl": 0,
    "liq": 1380.046,
-   "upnl": 162,
-   "pct": 1.6,
+   "upnl": 83,
+   "pct": 0.8,
    "opened_at": 1796993743.9794128,
    "segments": [
     {
@@ -6728,6 +6804,29 @@
      "lev": 20,
      "carried_pnl": 0,
      "started_ts": 1796993743.9794128
+    }
+   ],
+   "user": "astratrainee",
+   "display": "AstraTrainee"
+  },
+  {
+   "position_id": "P000653",
+   "coin": "BNB",
+   "side": "long",
+   "lev": 20,
+   "entry": 441.68,
+   "ref_price": 441.68,
+   "carried_pnl": 0,
+   "liq": 419.596,
+   "upnl": 9,
+   "pct": 0.1,
+   "opened_at": 1796995011.3326075,
+   "segments": [
+    {
+     "ref_price": 441.68,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1796995011.3326075
     }
    ],
    "user": "astratrainee",
@@ -6742,8 +6841,8 @@
    "ref_price": 58.95,
    "carried_pnl": -5188,
    "liq": 56.113326,
-   "upnl": -7817,
-   "pct": -78.2,
+   "upnl": -7800,
+   "pct": -78.0,
    "opened_at": 1796867849.7098522,
    "segments": [
     {
@@ -6794,8 +6893,8 @@
    "ref_price": 46743.6,
    "carried_pnl": 0,
    "liq": 44406.42,
-   "upnl": 250,
-   "pct": 2.5,
+   "upnl": 191,
+   "pct": 1.9,
    "opened_at": 1796993743.2118719,
    "segments": [
     {
@@ -6817,8 +6916,8 @@
    "ref_price": 1452.68,
    "carried_pnl": 0,
    "liq": 1380.046,
-   "upnl": 162,
-   "pct": 1.6,
+   "upnl": 83,
+   "pct": 0.8,
    "opened_at": 1796993744.1889532,
    "segments": [
     {
@@ -6826,6 +6925,29 @@
      "lev": 20,
      "carried_pnl": 0,
      "started_ts": 1796993744.1889532
+    }
+   ],
+   "user": "cwl_danitrainee",
+   "display": "CWL_DaniTrainee"
+  },
+  {
+   "position_id": "P000654",
+   "coin": "BNB",
+   "side": "long",
+   "lev": 20,
+   "entry": 441.68,
+   "ref_price": 441.68,
+   "carried_pnl": 0,
+   "liq": 419.596,
+   "upnl": 9,
+   "pct": 0.1,
+   "opened_at": 1796995011.8344035,
+   "segments": [
+    {
+     "ref_price": 441.68,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1796995011.8344035
     }
    ],
    "user": "cwl_danitrainee",
@@ -6840,8 +6962,8 @@
    "ref_price": 56.71,
    "carried_pnl": 0,
    "liq": 59.545500000000004,
-   "upnl": -2433,
-   "pct": -24.3,
+   "upnl": -2469,
+   "pct": -24.7,
    "opened_at": 1796979957.3607802,
    "segments": [
     {
@@ -6863,8 +6985,8 @@
    "ref_price": 58.95,
    "carried_pnl": -5124,
    "liq": 56.075598,
-   "upnl": -7753,
-   "pct": -77.5,
+   "upnl": -7736,
+   "pct": -77.4,
    "opened_at": 1796867851.7152004,
    "segments": [
     {
@@ -6915,8 +7037,8 @@
    "ref_price": 46743.6,
    "carried_pnl": 0,
    "liq": 44406.42,
-   "upnl": 250,
-   "pct": 2.5,
+   "upnl": 191,
+   "pct": 1.9,
    "opened_at": 1796993743.357752,
    "segments": [
     {
@@ -6938,8 +7060,8 @@
    "ref_price": 1452.68,
    "carried_pnl": 0,
    "liq": 1380.046,
-   "upnl": 162,
-   "pct": 1.6,
+   "upnl": 83,
+   "pct": 0.8,
    "opened_at": 1796993744.4125156,
    "segments": [
     {
@@ -6947,6 +7069,29 @@
      "lev": 20,
      "carried_pnl": 0,
      "started_ts": 1796993744.4125156
+    }
+   ],
+   "user": "cwl_lexatrainee",
+   "display": "CWL_LexaTrainee"
+  },
+  {
+   "position_id": "P000655",
+   "coin": "BNB",
+   "side": "long",
+   "lev": 20,
+   "entry": 441.6,
+   "ref_price": 441.6,
+   "carried_pnl": 0,
+   "liq": 419.52,
+   "upnl": 45,
+   "pct": 0.5,
+   "opened_at": 1796995012.4675462,
+   "segments": [
+    {
+     "ref_price": 441.6,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1796995012.4675462
     }
    ],
    "user": "cwl_lexatrainee",
@@ -6961,8 +7106,8 @@
    "ref_price": 58.95,
    "carried_pnl": -5188,
    "liq": 56.113326,
-   "upnl": -7817,
-   "pct": -78.2,
+   "upnl": -7800,
+   "pct": -78.0,
    "opened_at": 1796867845.6965635,
    "segments": [
     {
@@ -7013,8 +7158,8 @@
    "ref_price": 46743.6,
    "carried_pnl": 0,
    "liq": 44406.42,
-   "upnl": 250,
-   "pct": 2.5,
+   "upnl": 191,
+   "pct": 1.9,
    "opened_at": 1796993742.7786756,
    "segments": [
     {
@@ -7036,8 +7181,8 @@
    "ref_price": 1452.68,
    "carried_pnl": 0,
    "liq": 1380.046,
-   "upnl": 162,
-   "pct": 1.6,
+   "upnl": 83,
+   "pct": 0.8,
    "opened_at": 1796993743.6720097,
    "segments": [
     {
@@ -7049,9 +7194,32 @@
    ],
    "user": "cwl_lyratrainee",
    "display": "CWL_LyraTrainee"
+  },
+  {
+   "position_id": "P000652",
+   "coin": "BNB",
+   "side": "long",
+   "lev": 20,
+   "entry": 441.68,
+   "ref_price": 441.68,
+   "carried_pnl": 0,
+   "liq": 419.596,
+   "upnl": 9,
+   "pct": 0.1,
+   "opened_at": 1796995010.8305316,
+   "segments": [
+    {
+     "ref_price": 441.68,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1796995010.8305316
+    }
+   ],
+   "user": "cwl_lyratrainee",
+   "display": "CWL_LyraTrainee"
   }
  ],
- "open_positions_total": 17,
+ "open_positions_total": 21,
  "biggest_win": {
   "display": "CWL_JettTrainee",
   "coin": "LTC",
@@ -7095,6 +7263,34 @@
   }
  ],
  "events": [
+  {
+   "ts": 1796995012.4675462,
+   "kind": "opened",
+   "user": "cwl_lexatrainee",
+   "display": "CWL_LexaTrainee",
+   "text": "CWL_LexaTrainee opened LONG BNB 20x @ $441.6"
+  },
+  {
+   "ts": 1796995011.8344035,
+   "kind": "opened",
+   "user": "cwl_danitrainee",
+   "display": "CWL_DaniTrainee",
+   "text": "CWL_DaniTrainee opened LONG BNB 20x @ $441.68"
+  },
+  {
+   "ts": 1796995011.3326075,
+   "kind": "opened",
+   "user": "astratrainee",
+   "display": "AstraTrainee",
+   "text": "AstraTrainee opened LONG BNB 20x @ $441.68"
+  },
+  {
+   "ts": 1796995010.8305316,
+   "kind": "opened",
+   "user": "cwl_lyratrainee",
+   "display": "CWL_LyraTrainee",
+   "text": "CWL_LyraTrainee opened LONG BNB 20x @ $441.68"
+  },
   {
    "ts": 1796994123.9015012,
    "kind": "closed",
@@ -7433,34 +7629,6 @@
    "user": "cwl_lyratrainee",
    "display": "CWL_LyraTrainee",
    "text": "CWL_LyraTrainee pushed SHORT BTC to 5x (carried -886)"
-  },
-  {
-   "ts": 1796983842.740463,
-   "kind": "opened",
-   "user": "cwl_danitrainee",
-   "display": "CWL_DaniTrainee",
-   "text": "CWL_DaniTrainee opened SHORT BNB 20x @ $443.56"
-  },
-  {
-   "ts": 1796983554.5837228,
-   "kind": "opened",
-   "user": "cwl_danitrainee",
-   "display": "CWL_DaniTrainee",
-   "text": "CWL_DaniTrainee opened SHORT ETH 20x @ $1,457.26"
-  },
-  {
-   "ts": 1796982714.8002558,
-   "kind": "opened",
-   "user": "cwl_lexatrainee",
-   "display": "CWL_LexaTrainee",
-   "text": "CWL_LexaTrainee opened LONG SOL 20x @ $57.33"
-  },
-  {
-   "ts": 1796982714.6794858,
-   "kind": "opened",
-   "user": "cwl_lexatrainee",
-   "display": "CWL_LexaTrainee",
-   "text": "CWL_LexaTrainee opened LONG BNB 20x @ $442.58"
   }
  ],
  "desk_calls": {
@@ -8718,6 +8886,6 @@
     "detail": "inside: 1H completed bodies 7.51/5.43/3.89, forming green 13.71 expanding - no slowing at the level, FORMING; velocity: 3M PVC gap -0.25 (-0.02%); live -0.19% from level; fresh extreme beyond prior called 1462.71 this 6H candle, re-call"
    }
   ],
-  "updated": 1796995007.2742302
+  "updated": 1796995041.0060875
  }
 }
