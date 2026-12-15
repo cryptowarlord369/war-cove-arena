@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1797362637.510379,
- "published_ts": 1797362639.5160117,
+ "engine_ts": 1797362945.0560539,
+ "published_ts": 1797362947.1311429,
  "prices": {
-  "LTC": 39.8,
-  "BTC": 45704.01,
-  "ETH": 1414.66,
-  "BNB": 439.32,
-  "SOL": 56.3
+  "LTC": 40.0,
+  "BTC": 45685.91,
+  "ETH": 1414.99,
+  "BNB": 439.52,
+  "SOL": 56.36
  },
  "price_timestamps": {
-  "LTC": 1797362637.510379,
-  "BTC": 1797362637.510379,
-  "ETH": 1797362637.510379,
-  "BNB": 1797362637.510379,
-  "SOL": 1797362637.510379
+  "LTC": 1797362945.0560539,
+  "BTC": 1797362945.0560539,
+  "ETH": 1797362945.0560539,
+  "BNB": 1797362945.0560539,
+  "SOL": 1797362945.0560539
  },
- "price_ts": 1797362637.510379,
+ "price_ts": 1797362945.0560539,
  "coins": [
   "LTC",
   "BTC",
@@ -37,13 +37,13 @@
  "armies": {
   "green": {
    "realized": -247470,
-   "open": 1,
-   "unrealized": -3437
+   "open": 2,
+   "unrealized": -3190
   },
   "red": {
    "realized": -16391,
    "open": 24,
-   "unrealized": -49607
+   "unrealized": -54122
   }
  },
  "leaderboard": [
@@ -136,7 +136,7 @@
     "balance": 119135,
     "busts": 1,
     "streak": 6,
-    "last_cmd_ts": 1797359442.6133847
+    "last_cmd_ts": 1797362827.3327253
    },
    "positions": [
     {
@@ -148,8 +148,8 @@
      "ref_price": 46361.26,
      "carried_pnl": -2552,
      "liq": 53267.2332896,
-     "upnl": -1843,
-     "pct": -18.4,
+     "upnl": -1824,
+     "pct": -18.2,
      "opened_at": 1796998011.8034387,
      "segments": [
       {
@@ -181,8 +181,8 @@
      "ref_price": 433.75,
      "carried_pnl": -2694,
      "liq": 497.12955,
-     "upnl": -3336,
-     "pct": -33.4,
+     "upnl": -3359,
+     "pct": -33.6,
      "opened_at": 1797001170.2166955,
      "segments": [
       {
@@ -214,8 +214,8 @@
      "ref_price": 55.25,
      "carried_pnl": -2593,
      "liq": 63.434734999999996,
-     "upnl": -3543,
-     "pct": -35.4,
+     "upnl": -3598,
+     "pct": -36.0,
      "opened_at": 1797019638.6733274,
      "segments": [
       {
@@ -253,8 +253,8 @@
      "ref_price": 39.43,
      "carried_pnl": -5632,
      "liq": 41.152302399999996,
-     "upnl": -6570,
-     "pct": -65.7,
+     "upnl": -7078,
+     "pct": -70.8,
      "opened_at": 1797051056.63587,
      "segments": [
       {
@@ -280,8 +280,8 @@
      "ref_price": 1416.41,
      "carried_pnl": -5755,
      "liq": 1476.5366045000003,
-     "upnl": -5631,
-     "pct": -56.3,
+     "upnl": -5655,
+     "pct": -56.5,
      "opened_at": 1797347555.593514,
      "segments": [
       {
@@ -297,31 +297,30 @@
        "started_ts": 1797358136.4964848
       }
      ]
+    },
+    {
+     "position_id": "P000960",
+     "coin": "LTC",
+     "side": "long",
+     "lev": 20,
+     "entry": 40.0,
+     "ref_price": 40.0,
+     "carried_pnl": 0,
+     "liq": 38.0,
+     "upnl": 0,
+     "pct": 0.0,
+     "opened_at": 1797362827.3327253,
+     "segments": [
+      {
+       "ref_price": 40.0,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1797362827.3327253
+      }
+     ]
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1797304151100-328d338b-ETH-push.json",
-     "intent": {
-      "action": "push",
-      "coin": "ETH",
-      "side": "short",
-      "lev": 50,
-      "position_id": "P000873"
-     },
-     "command": "!pull short ETH 50x",
-     "result": {
-      "status": "adjusted",
-      "coin": "ETH",
-      "side": "short",
-      "old_lev": 20,
-      "lev": 50,
-      "liq": 1409.8823212799998,
-      "carried_pnl": 324,
-      "position_id": "P000873"
-     },
-     "processed_ts": 1797304151.10063
-    },
     {
      "intent_id": "1797304158120-24560447-ETH-close.json",
      "intent": {
@@ -1303,6 +1302,26 @@
       "position_id": "P000945"
      },
      "processed_ts": 1797359442.6133847
+    },
+    {
+     "intent_id": "1797362827331-1bca38bd-LTC-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "LTC",
+      "side": "long",
+      "lev": 20
+     },
+     "command": "!long LTC 20x",
+     "result": {
+      "status": "opened",
+      "side": "long",
+      "coin": "LTC",
+      "lev": 20,
+      "entry": 40.0,
+      "liq": 38.0,
+      "position_id": "P000960"
+     },
+     "processed_ts": 1797362827.3327253
     }
    ]
   },
@@ -1333,8 +1352,8 @@
      "ref_price": 45606.8,
      "carried_pnl": 0,
      "liq": 47887.14000000001,
-     "upnl": -426,
-     "pct": -4.3,
+     "upnl": -347,
+     "pct": -3.5,
      "opened_at": 1797358414.97691,
      "segments": [
       {
@@ -1354,8 +1373,8 @@
      "ref_price": 1413.13,
      "carried_pnl": 0,
      "liq": 1483.7865000000002,
-     "upnl": -217,
-     "pct": -2.2,
+     "upnl": -263,
+     "pct": -2.6,
      "opened_at": 1797358418.597855,
      "segments": [
       {
@@ -1375,8 +1394,8 @@
      "ref_price": 40.16,
      "carried_pnl": 0,
      "liq": 42.168,
-     "upnl": 1793,
-     "pct": 17.9,
+     "upnl": 797,
+     "pct": 8.0,
      "opened_at": 1797358419.8055606,
      "segments": [
       {
@@ -1396,8 +1415,8 @@
      "ref_price": 437.3,
      "carried_pnl": 0,
      "liq": 459.165,
-     "upnl": -924,
-     "pct": -9.2,
+     "upnl": -1015,
+     "pct": -10.2,
      "opened_at": 1797358421.0125499,
      "segments": [
       {
@@ -1417,8 +1436,8 @@
      "ref_price": 56.43,
      "carried_pnl": 0,
      "liq": 59.2515,
-     "upnl": 461,
-     "pct": 4.6,
+     "upnl": 248,
+     "pct": 2.5,
      "opened_at": 1797358423.4283855,
      "segments": [
       {
@@ -2462,8 +2481,8 @@
      "ref_price": 46391.03,
      "carried_pnl": -2558,
      "liq": 53295.870905200005,
-     "upnl": -1818,
-     "pct": -18.2,
+     "upnl": -1798,
+     "pct": -18.0,
      "opened_at": 1796998049.042747,
      "segments": [
       {
@@ -2495,8 +2514,8 @@
      "ref_price": 434.0,
      "carried_pnl": -2551,
      "liq": 498.65731999999997,
-     "upnl": -3164,
-     "pct": -31.6,
+     "upnl": -3187,
+     "pct": -31.9,
      "opened_at": 1797001143.1616051,
      "segments": [
       {
@@ -2528,8 +2547,8 @@
      "ref_price": 55.32,
      "carried_pnl": -2827,
      "liq": 63.2562072,
-     "upnl": -3713,
-     "pct": -37.1,
+     "upnl": -3767,
+     "pct": -37.7,
      "opened_at": 1797019643.073257,
      "segments": [
       {
@@ -2567,8 +2586,8 @@
      "ref_price": 40.45,
      "carried_pnl": -2634,
      "liq": 34.490906,
-     "upnl": -3437,
-     "pct": -34.4,
+     "upnl": -3190,
+     "pct": -31.9,
      "opened_at": 1797215009.0040221,
      "segments": [
       {
@@ -2600,8 +2619,8 @@
      "ref_price": 1388.71,
      "carried_pnl": -5112,
      "liq": 1456.5901448000002,
-     "upnl": -6981,
-     "pct": -69.8,
+     "upnl": -7004,
+     "pct": -70.0,
      "opened_at": 1797323098.2743824,
      "segments": [
       {
@@ -3669,8 +3688,8 @@
      "ref_price": 39.43,
      "carried_pnl": 0,
      "liq": 41.4015,
-     "upnl": -1877,
-     "pct": -18.8,
+     "upnl": -2891,
+     "pct": -28.9,
      "opened_at": 1797354259.089548,
      "segments": [
       {
@@ -3690,8 +3709,8 @@
      "ref_price": 433.18,
      "carried_pnl": 0,
      "liq": 454.839,
-     "upnl": -2835,
-     "pct": -28.4,
+     "upnl": -2927,
+     "pct": -29.3,
      "opened_at": 1797357403.1115835,
      "segments": [
       {
@@ -3711,8 +3730,8 @@
      "ref_price": 45606.8,
      "carried_pnl": 0,
      "liq": 47887.14000000001,
-     "upnl": -426,
-     "pct": -4.3,
+     "upnl": -347,
+     "pct": -3.5,
      "opened_at": 1797358413.7673452,
      "segments": [
       {
@@ -3732,8 +3751,8 @@
      "ref_price": 1413.13,
      "carried_pnl": 0,
      "liq": 1483.7865000000002,
-     "upnl": -217,
-     "pct": -2.2,
+     "upnl": -263,
+     "pct": -2.6,
      "opened_at": 1797358417.3906097,
      "segments": [
       {
@@ -3753,8 +3772,8 @@
      "ref_price": 56.43,
      "carried_pnl": 0,
      "liq": 59.2515,
-     "upnl": 461,
-     "pct": 4.6,
+     "upnl": 248,
+     "pct": 2.5,
      "opened_at": 1797358422.2203307,
      "segments": [
       {
@@ -4794,8 +4813,8 @@
      "ref_price": 55.32,
      "carried_pnl": 0,
      "liq": 58.086000000000006,
-     "upnl": -3543,
-     "pct": -35.4,
+     "upnl": -3760,
+     "pct": -37.6,
      "opened_at": 1797352461.1634116,
      "segments": [
       {
@@ -4815,8 +4834,8 @@
      "ref_price": 39.43,
      "carried_pnl": 0,
      "liq": 41.4015,
-     "upnl": -1877,
-     "pct": -18.8,
+     "upnl": -2891,
+     "pct": -28.9,
      "opened_at": 1797354257.8853133,
      "segments": [
       {
@@ -4836,8 +4855,8 @@
      "ref_price": 433.18,
      "carried_pnl": 0,
      "liq": 454.839,
-     "upnl": -2835,
-     "pct": -28.4,
+     "upnl": -2927,
+     "pct": -29.3,
      "opened_at": 1797357401.60539,
      "segments": [
       {
@@ -4857,8 +4876,8 @@
      "ref_price": 45606.8,
      "carried_pnl": 0,
      "liq": 47887.14000000001,
-     "upnl": -426,
-     "pct": -4.3,
+     "upnl": -347,
+     "pct": -3.5,
      "opened_at": 1797358412.556846,
      "segments": [
       {
@@ -4878,8 +4897,8 @@
      "ref_price": 1413.81,
      "carried_pnl": 0,
      "liq": 1484.5005,
-     "upnl": -120,
-     "pct": -1.2,
+     "upnl": -167,
+     "pct": -1.7,
      "opened_at": 1797358416.1837132,
      "segments": [
       {
@@ -6928,8 +6947,8 @@
    "ref_price": 46361.26,
    "carried_pnl": -2552,
    "liq": 53267.2332896,
-   "upnl": -1843,
-   "pct": -18.4,
+   "upnl": -1824,
+   "pct": -18.2,
    "opened_at": 1796998011.8034387,
    "segments": [
     {
@@ -6963,8 +6982,8 @@
    "ref_price": 433.75,
    "carried_pnl": -2694,
    "liq": 497.12955,
-   "upnl": -3336,
-   "pct": -33.4,
+   "upnl": -3359,
+   "pct": -33.6,
    "opened_at": 1797001170.2166955,
    "segments": [
     {
@@ -6998,8 +7017,8 @@
    "ref_price": 55.25,
    "carried_pnl": -2593,
    "liq": 63.434734999999996,
-   "upnl": -3543,
-   "pct": -35.4,
+   "upnl": -3598,
+   "pct": -36.0,
    "opened_at": 1797019638.6733274,
    "segments": [
     {
@@ -7039,8 +7058,8 @@
    "ref_price": 39.43,
    "carried_pnl": -5632,
    "liq": 41.152302399999996,
-   "upnl": -6570,
-   "pct": -65.7,
+   "upnl": -7078,
+   "pct": -70.8,
    "opened_at": 1797051056.63587,
    "segments": [
     {
@@ -7068,8 +7087,8 @@
    "ref_price": 1416.41,
    "carried_pnl": -5755,
    "liq": 1476.5366045000003,
-   "upnl": -5631,
-   "pct": -56.3,
+   "upnl": -5655,
+   "pct": -56.5,
    "opened_at": 1797347555.593514,
    "segments": [
     {
@@ -7089,6 +7108,29 @@
    "display": "AstraTrainee"
   },
   {
+   "position_id": "P000960",
+   "coin": "LTC",
+   "side": "long",
+   "lev": 20,
+   "entry": 40.0,
+   "ref_price": 40.0,
+   "carried_pnl": 0,
+   "liq": 38.0,
+   "upnl": 0,
+   "pct": 0.0,
+   "opened_at": 1797362827.3327253,
+   "segments": [
+    {
+     "ref_price": 40.0,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1797362827.3327253
+    }
+   ],
+   "user": "astratrainee",
+   "display": "AstraTrainee"
+  },
+  {
    "position_id": "P000948",
    "coin": "BTC",
    "side": "short",
@@ -7097,8 +7139,8 @@
    "ref_price": 45606.8,
    "carried_pnl": 0,
    "liq": 47887.14000000001,
-   "upnl": -426,
-   "pct": -4.3,
+   "upnl": -347,
+   "pct": -3.5,
    "opened_at": 1797358414.97691,
    "segments": [
     {
@@ -7120,8 +7162,8 @@
    "ref_price": 1413.13,
    "carried_pnl": 0,
    "liq": 1483.7865000000002,
-   "upnl": -217,
-   "pct": -2.2,
+   "upnl": -263,
+   "pct": -2.6,
    "opened_at": 1797358418.597855,
    "segments": [
     {
@@ -7143,8 +7185,8 @@
    "ref_price": 40.16,
    "carried_pnl": 0,
    "liq": 42.168,
-   "upnl": 1793,
-   "pct": 17.9,
+   "upnl": 797,
+   "pct": 8.0,
    "opened_at": 1797358419.8055606,
    "segments": [
     {
@@ -7166,8 +7208,8 @@
    "ref_price": 437.3,
    "carried_pnl": 0,
    "liq": 459.165,
-   "upnl": -924,
-   "pct": -9.2,
+   "upnl": -1015,
+   "pct": -10.2,
    "opened_at": 1797358421.0125499,
    "segments": [
     {
@@ -7189,8 +7231,8 @@
    "ref_price": 56.43,
    "carried_pnl": 0,
    "liq": 59.2515,
-   "upnl": 461,
-   "pct": 4.6,
+   "upnl": 248,
+   "pct": 2.5,
    "opened_at": 1797358423.4283855,
    "segments": [
     {
@@ -7212,8 +7254,8 @@
    "ref_price": 46391.03,
    "carried_pnl": -2558,
    "liq": 53295.870905200005,
-   "upnl": -1818,
-   "pct": -18.2,
+   "upnl": -1798,
+   "pct": -18.0,
    "opened_at": 1796998049.042747,
    "segments": [
     {
@@ -7247,8 +7289,8 @@
    "ref_price": 434.0,
    "carried_pnl": -2551,
    "liq": 498.65731999999997,
-   "upnl": -3164,
-   "pct": -31.6,
+   "upnl": -3187,
+   "pct": -31.9,
    "opened_at": 1797001143.1616051,
    "segments": [
     {
@@ -7282,8 +7324,8 @@
    "ref_price": 55.32,
    "carried_pnl": -2827,
    "liq": 63.2562072,
-   "upnl": -3713,
-   "pct": -37.1,
+   "upnl": -3767,
+   "pct": -37.7,
    "opened_at": 1797019643.073257,
    "segments": [
     {
@@ -7323,8 +7365,8 @@
    "ref_price": 40.45,
    "carried_pnl": -2634,
    "liq": 34.490906,
-   "upnl": -3437,
-   "pct": -34.4,
+   "upnl": -3190,
+   "pct": -31.9,
    "opened_at": 1797215009.0040221,
    "segments": [
     {
@@ -7358,8 +7400,8 @@
    "ref_price": 1388.71,
    "carried_pnl": -5112,
    "liq": 1456.5901448000002,
-   "upnl": -6981,
-   "pct": -69.8,
+   "upnl": -7004,
+   "pct": -70.0,
    "opened_at": 1797323098.2743824,
    "segments": [
     {
@@ -7387,8 +7429,8 @@
    "ref_price": 39.43,
    "carried_pnl": 0,
    "liq": 41.4015,
-   "upnl": -1877,
-   "pct": -18.8,
+   "upnl": -2891,
+   "pct": -28.9,
    "opened_at": 1797354259.089548,
    "segments": [
     {
@@ -7410,8 +7452,8 @@
    "ref_price": 433.18,
    "carried_pnl": 0,
    "liq": 454.839,
-   "upnl": -2835,
-   "pct": -28.4,
+   "upnl": -2927,
+   "pct": -29.3,
    "opened_at": 1797357403.1115835,
    "segments": [
     {
@@ -7433,8 +7475,8 @@
    "ref_price": 45606.8,
    "carried_pnl": 0,
    "liq": 47887.14000000001,
-   "upnl": -426,
-   "pct": -4.3,
+   "upnl": -347,
+   "pct": -3.5,
    "opened_at": 1797358413.7673452,
    "segments": [
     {
@@ -7456,8 +7498,8 @@
    "ref_price": 1413.13,
    "carried_pnl": 0,
    "liq": 1483.7865000000002,
-   "upnl": -217,
-   "pct": -2.2,
+   "upnl": -263,
+   "pct": -2.6,
    "opened_at": 1797358417.3906097,
    "segments": [
     {
@@ -7479,8 +7521,8 @@
    "ref_price": 56.43,
    "carried_pnl": 0,
    "liq": 59.2515,
-   "upnl": 461,
-   "pct": 4.6,
+   "upnl": 248,
+   "pct": 2.5,
    "opened_at": 1797358422.2203307,
    "segments": [
     {
@@ -7502,8 +7544,8 @@
    "ref_price": 55.32,
    "carried_pnl": 0,
    "liq": 58.086000000000006,
-   "upnl": -3543,
-   "pct": -35.4,
+   "upnl": -3760,
+   "pct": -37.6,
    "opened_at": 1797352461.1634116,
    "segments": [
     {
@@ -7525,8 +7567,8 @@
    "ref_price": 39.43,
    "carried_pnl": 0,
    "liq": 41.4015,
-   "upnl": -1877,
-   "pct": -18.8,
+   "upnl": -2891,
+   "pct": -28.9,
    "opened_at": 1797354257.8853133,
    "segments": [
     {
@@ -7548,8 +7590,8 @@
    "ref_price": 433.18,
    "carried_pnl": 0,
    "liq": 454.839,
-   "upnl": -2835,
-   "pct": -28.4,
+   "upnl": -2927,
+   "pct": -29.3,
    "opened_at": 1797357401.60539,
    "segments": [
     {
@@ -7571,8 +7613,8 @@
    "ref_price": 45606.8,
    "carried_pnl": 0,
    "liq": 47887.14000000001,
-   "upnl": -426,
-   "pct": -4.3,
+   "upnl": -347,
+   "pct": -3.5,
    "opened_at": 1797358412.556846,
    "segments": [
     {
@@ -7594,8 +7636,8 @@
    "ref_price": 1413.81,
    "carried_pnl": 0,
    "liq": 1484.5005,
-   "upnl": -120,
-   "pct": -1.2,
+   "upnl": -167,
+   "pct": -1.7,
    "opened_at": 1797358416.1837132,
    "segments": [
     {
@@ -7609,7 +7651,7 @@
    "display": "CWL_LyraTrainee"
   }
  ],
- "open_positions_total": 25,
+ "open_positions_total": 26,
  "biggest_win": {
   "display": "CWL_JettTrainee",
   "coin": "LTC",
@@ -7653,6 +7695,13 @@
   }
  ],
  "events": [
+  {
+   "ts": 1797362827.3327253,
+   "kind": "opened",
+   "user": "astratrainee",
+   "display": "AstraTrainee",
+   "text": "AstraTrainee opened LONG LTC 20x @ $40"
+  },
   {
    "ts": 1797360807.667179,
    "kind": "closed",
@@ -8010,13 +8059,6 @@
    "user": "cwl_lexatrainee",
    "display": "CWL_LexaTrainee",
    "text": "CWL_LexaTrainee opened SHORT LTC 20x @ $39.43"
-  },
-  {
-   "ts": 1797354257.8853133,
-   "kind": "opened",
-   "user": "cwl_lyratrainee",
-   "display": "CWL_LyraTrainee",
-   "text": "CWL_LyraTrainee opened SHORT LTC 20x @ $39.43"
   }
  ],
  "desk_calls": {
@@ -9274,6 +9316,6 @@
     "detail": "temp BOTTOM @ 1385.48, live +0.29% above level, candle 1797336000000, fresh extreme beyond called 1387.07 printed within last hour; inside: 1H greens 11.67/11.91/16.03/11.13 then first red 1.74 forming, no slowing gate - FORMING; velocity: 3M PVC gap +0.41 (+0.03%)"
    }
   ],
-  "updated": 1797362639.5160406
+  "updated": 1797362947.1311748
  }
 }
