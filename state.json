@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1797587330.0914435,
- "published_ts": 1797587330.4032881,
+ "engine_ts": 1797587649.7835753,
+ "published_ts": 1797587650.9007854,
  "prices": {
-  "LTC": 40.45,
-  "BTC": 44489.99,
+  "LTC": 40.39,
+  "BTC": 44479.64,
   "ETH": 1428.88,
-  "BNB": 432.4,
-  "SOL": 55.23
+  "BNB": 432.3,
+  "SOL": 55.15
  },
  "price_timestamps": {
-  "LTC": 1797587330.0914435,
-  "BTC": 1797587330.0914435,
-  "ETH": 1797587330.0914435,
-  "BNB": 1797587330.0914435,
-  "SOL": 1797587330.0914435
+  "LTC": 1797587649.7835753,
+  "BTC": 1797587649.7835753,
+  "ETH": 1797587649.7835753,
+  "BNB": 1797587649.7835753,
+  "SOL": 1797587649.7835753
  },
- "price_ts": 1797587330.0914435,
+ "price_ts": 1797587649.7835753,
  "coins": [
   "LTC",
   "BTC",
@@ -38,12 +38,12 @@
   "green": {
    "realized": -76119,
    "open": 19,
-   "unrealized": -18242
+   "unrealized": -20674
   },
   "red": {
    "realized": 18656,
-   "open": 4,
-   "unrealized": -10663
+   "open": 5,
+   "unrealized": -10870
   }
  },
  "leaderboard": [
@@ -136,7 +136,7 @@
     "balance": 77954,
     "busts": 1,
     "streak": -1,
-    "last_cmd_ts": 1797583875.6812298
+    "last_cmd_ts": 1797587607.6323645
    },
    "positions": [
     {
@@ -148,8 +148,8 @@
      "ref_price": 41.11,
      "carried_pnl": 0,
      "liq": 39.0545,
-     "upnl": -3211,
-     "pct": -32.1,
+     "upnl": -3503,
+     "pct": -35.0,
      "opened_at": 1797553896.535791,
      "segments": [
       {
@@ -190,8 +190,8 @@
      "ref_price": 431.9,
      "carried_pnl": 0,
      "liq": 410.30499999999995,
-     "upnl": 232,
-     "pct": 2.3,
+     "upnl": 185,
+     "pct": 1.9,
      "opened_at": 1797564439.8976169,
      "segments": [
       {
@@ -211,8 +211,8 @@
      "ref_price": 44780.0,
      "carried_pnl": 0,
      "liq": 42541.0,
-     "upnl": -1295,
-     "pct": -12.9,
+     "upnl": -1341,
+     "pct": -13.4,
      "opened_at": 1797567068.4719355,
      "segments": [
       {
@@ -232,8 +232,8 @@
      "ref_price": 55.66,
      "carried_pnl": 0,
      "liq": 52.876999999999995,
-     "upnl": -1545,
-     "pct": -15.4,
+     "upnl": -1833,
+     "pct": -18.3,
      "opened_at": 1797567072.0882323,
      "segments": [
       {
@@ -243,27 +243,30 @@
        "started_ts": 1797567072.0882323
       }
      ]
+    },
+    {
+     "position_id": "P001146",
+     "coin": "BTC",
+     "side": "short",
+     "lev": 20,
+     "entry": 44412.34,
+     "ref_price": 44412.34,
+     "carried_pnl": 0,
+     "liq": 46632.956999999995,
+     "upnl": -303,
+     "pct": -3.0,
+     "opened_at": 1797587607.6323645,
+     "segments": [
+      {
+       "ref_price": 44412.34,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1797587607.6323645
+      }
+     ]
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1797514335877-87093596-LTC-close.json",
-     "intent": {
-      "action": "close",
-      "coin": "LTC",
-      "side": "short",
-      "position_id": "P001087"
-     },
-     "command": "!close short LTC",
-     "result": {
-      "status": "closed",
-      "pnl": -4340,
-      "coin": "LTC",
-      "side": "short",
-      "position_id": "P001087"
-     },
-     "processed_ts": 1797514335.8777978
-    },
     {
      "intent_id": "1797516224899-38a9eb73-LTC-push.json",
      "intent": {
@@ -1242,6 +1245,26 @@
       "position_id": "P001145"
      },
      "processed_ts": 1797583875.6812298
+    },
+    {
+     "intent_id": "1797587607632-d0ad1f99-BTC-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "BTC",
+      "side": "short",
+      "lev": 20
+     },
+     "command": "!short BTC 20x",
+     "result": {
+      "status": "opened",
+      "side": "short",
+      "coin": "BTC",
+      "lev": 20,
+      "entry": 44412.34,
+      "liq": 46632.956999999995,
+      "position_id": "P001146"
+     },
+     "processed_ts": 1797587607.6323645
     }
    ]
   },
@@ -1272,8 +1295,8 @@
      "ref_price": 41.11,
      "carried_pnl": 0,
      "liq": 39.0545,
-     "upnl": -3211,
-     "pct": -32.1,
+     "upnl": -3503,
+     "pct": -35.0,
      "opened_at": 1797553896.6394308,
      "segments": [
       {
@@ -1314,8 +1337,8 @@
      "ref_price": 431.9,
      "carried_pnl": 0,
      "liq": 410.30499999999995,
-     "upnl": 232,
-     "pct": 2.3,
+     "upnl": 185,
+     "pct": 1.9,
      "opened_at": 1797564440.9019172,
      "segments": [
       {
@@ -2367,8 +2390,8 @@
      "ref_price": 46391.03,
      "carried_pnl": -2558,
      "liq": 53295.870905200005,
-     "upnl": -509,
-     "pct": -5.1,
+     "upnl": -498,
+     "pct": -5.0,
      "opened_at": 1796998049.042747,
      "segments": [
       {
@@ -2400,8 +2423,8 @@
      "ref_price": 434.0,
      "carried_pnl": -2551,
      "liq": 498.65731999999997,
-     "upnl": -2367,
-     "pct": -23.7,
+     "upnl": -2355,
+     "pct": -23.6,
      "opened_at": 1797001143.1616051,
      "segments": [
       {
@@ -2433,8 +2456,8 @@
      "ref_price": 55.32,
      "carried_pnl": -2827,
      "liq": 63.2562072,
-     "upnl": -2746,
-     "pct": -27.5,
+     "upnl": -2673,
+     "pct": -26.7,
      "opened_at": 1797019643.073257,
      "segments": [
       {
@@ -2472,8 +2495,8 @@
      "ref_price": 40.45,
      "carried_pnl": -2634,
      "liq": 34.490906,
-     "upnl": -2634,
-     "pct": -26.3,
+     "upnl": -2708,
+     "pct": -27.1,
      "opened_at": 1797215009.0040221,
      "segments": [
       {
@@ -3580,8 +3603,8 @@
      "ref_price": 41.11,
      "carried_pnl": 0,
      "liq": 39.0545,
-     "upnl": -3211,
-     "pct": -32.1,
+     "upnl": -3503,
+     "pct": -35.0,
      "opened_at": 1797553896.744931,
      "segments": [
       {
@@ -3622,8 +3645,8 @@
      "ref_price": 431.9,
      "carried_pnl": 0,
      "liq": 410.30499999999995,
-     "upnl": 232,
-     "pct": 2.3,
+     "upnl": 185,
+     "pct": 1.9,
      "opened_at": 1797564441.9049218,
      "segments": [
       {
@@ -3643,8 +3666,8 @@
      "ref_price": 44780.0,
      "carried_pnl": 0,
      "liq": 42541.0,
-     "upnl": -1295,
-     "pct": -12.9,
+     "upnl": -1341,
+     "pct": -13.4,
      "opened_at": 1797567069.6772041,
      "segments": [
       {
@@ -3664,8 +3687,8 @@
      "ref_price": 55.66,
      "carried_pnl": 0,
      "liq": 52.876999999999995,
-     "upnl": -1545,
-     "pct": -15.4,
+     "upnl": -1833,
+     "pct": -18.3,
      "opened_at": 1797567073.2947853,
      "segments": [
       {
@@ -4711,8 +4734,8 @@
      "ref_price": 41.11,
      "carried_pnl": 0,
      "liq": 39.0545,
-     "upnl": -3211,
-     "pct": -32.1,
+     "upnl": -3503,
+     "pct": -35.0,
      "opened_at": 1797553896.4121196,
      "segments": [
       {
@@ -4753,8 +4776,8 @@
      "ref_price": 431.9,
      "carried_pnl": 0,
      "liq": 410.30499999999995,
-     "upnl": 232,
-     "pct": 2.3,
+     "upnl": 185,
+     "pct": 1.9,
      "opened_at": 1797564438.8938868,
      "segments": [
       {
@@ -4774,8 +4797,8 @@
      "ref_price": 44780.0,
      "carried_pnl": 0,
      "liq": 42541.0,
-     "upnl": -1295,
-     "pct": -12.9,
+     "upnl": -1341,
+     "pct": -13.4,
      "opened_at": 1797567067.2659497,
      "segments": [
       {
@@ -4795,8 +4818,8 @@
      "ref_price": 55.66,
      "carried_pnl": 0,
      "liq": 52.876999999999995,
-     "upnl": -1545,
-     "pct": -15.4,
+     "upnl": -1833,
+     "pct": -18.3,
      "opened_at": 1797567070.8818169,
      "segments": [
       {
@@ -6845,8 +6868,8 @@
    "ref_price": 41.11,
    "carried_pnl": 0,
    "liq": 39.0545,
-   "upnl": -3211,
-   "pct": -32.1,
+   "upnl": -3503,
+   "pct": -35.0,
    "opened_at": 1797553896.535791,
    "segments": [
     {
@@ -6891,8 +6914,8 @@
    "ref_price": 431.9,
    "carried_pnl": 0,
    "liq": 410.30499999999995,
-   "upnl": 232,
-   "pct": 2.3,
+   "upnl": 185,
+   "pct": 1.9,
    "opened_at": 1797564439.8976169,
    "segments": [
     {
@@ -6914,8 +6937,8 @@
    "ref_price": 44780.0,
    "carried_pnl": 0,
    "liq": 42541.0,
-   "upnl": -1295,
-   "pct": -12.9,
+   "upnl": -1341,
+   "pct": -13.4,
    "opened_at": 1797567068.4719355,
    "segments": [
     {
@@ -6937,8 +6960,8 @@
    "ref_price": 55.66,
    "carried_pnl": 0,
    "liq": 52.876999999999995,
-   "upnl": -1545,
-   "pct": -15.4,
+   "upnl": -1833,
+   "pct": -18.3,
    "opened_at": 1797567072.0882323,
    "segments": [
     {
@@ -6946,6 +6969,29 @@
      "lev": 20,
      "carried_pnl": 0,
      "started_ts": 1797567072.0882323
+    }
+   ],
+   "user": "astratrainee",
+   "display": "AstraTrainee"
+  },
+  {
+   "position_id": "P001146",
+   "coin": "BTC",
+   "side": "short",
+   "lev": 20,
+   "entry": 44412.34,
+   "ref_price": 44412.34,
+   "carried_pnl": 0,
+   "liq": 46632.956999999995,
+   "upnl": -303,
+   "pct": -3.0,
+   "opened_at": 1797587607.6323645,
+   "segments": [
+    {
+     "ref_price": 44412.34,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1797587607.6323645
     }
    ],
    "user": "astratrainee",
@@ -6960,8 +7006,8 @@
    "ref_price": 41.11,
    "carried_pnl": 0,
    "liq": 39.0545,
-   "upnl": -3211,
-   "pct": -32.1,
+   "upnl": -3503,
+   "pct": -35.0,
    "opened_at": 1797553896.6394308,
    "segments": [
     {
@@ -7006,8 +7052,8 @@
    "ref_price": 431.9,
    "carried_pnl": 0,
    "liq": 410.30499999999995,
-   "upnl": 232,
-   "pct": 2.3,
+   "upnl": 185,
+   "pct": 1.9,
    "opened_at": 1797564440.9019172,
    "segments": [
     {
@@ -7029,8 +7075,8 @@
    "ref_price": 46391.03,
    "carried_pnl": -2558,
    "liq": 53295.870905200005,
-   "upnl": -509,
-   "pct": -5.1,
+   "upnl": -498,
+   "pct": -5.0,
    "opened_at": 1796998049.042747,
    "segments": [
     {
@@ -7064,8 +7110,8 @@
    "ref_price": 434.0,
    "carried_pnl": -2551,
    "liq": 498.65731999999997,
-   "upnl": -2367,
-   "pct": -23.7,
+   "upnl": -2355,
+   "pct": -23.6,
    "opened_at": 1797001143.1616051,
    "segments": [
     {
@@ -7099,8 +7145,8 @@
    "ref_price": 55.32,
    "carried_pnl": -2827,
    "liq": 63.2562072,
-   "upnl": -2746,
-   "pct": -27.5,
+   "upnl": -2673,
+   "pct": -26.7,
    "opened_at": 1797019643.073257,
    "segments": [
     {
@@ -7140,8 +7186,8 @@
    "ref_price": 40.45,
    "carried_pnl": -2634,
    "liq": 34.490906,
-   "upnl": -2634,
-   "pct": -26.3,
+   "upnl": -2708,
+   "pct": -27.1,
    "opened_at": 1797215009.0040221,
    "segments": [
     {
@@ -7210,8 +7256,8 @@
    "ref_price": 41.11,
    "carried_pnl": 0,
    "liq": 39.0545,
-   "upnl": -3211,
-   "pct": -32.1,
+   "upnl": -3503,
+   "pct": -35.0,
    "opened_at": 1797553896.744931,
    "segments": [
     {
@@ -7256,8 +7302,8 @@
    "ref_price": 431.9,
    "carried_pnl": 0,
    "liq": 410.30499999999995,
-   "upnl": 232,
-   "pct": 2.3,
+   "upnl": 185,
+   "pct": 1.9,
    "opened_at": 1797564441.9049218,
    "segments": [
     {
@@ -7279,8 +7325,8 @@
    "ref_price": 44780.0,
    "carried_pnl": 0,
    "liq": 42541.0,
-   "upnl": -1295,
-   "pct": -12.9,
+   "upnl": -1341,
+   "pct": -13.4,
    "opened_at": 1797567069.6772041,
    "segments": [
     {
@@ -7302,8 +7348,8 @@
    "ref_price": 55.66,
    "carried_pnl": 0,
    "liq": 52.876999999999995,
-   "upnl": -1545,
-   "pct": -15.4,
+   "upnl": -1833,
+   "pct": -18.3,
    "opened_at": 1797567073.2947853,
    "segments": [
     {
@@ -7325,8 +7371,8 @@
    "ref_price": 41.11,
    "carried_pnl": 0,
    "liq": 39.0545,
-   "upnl": -3211,
-   "pct": -32.1,
+   "upnl": -3503,
+   "pct": -35.0,
    "opened_at": 1797553896.4121196,
    "segments": [
     {
@@ -7371,8 +7417,8 @@
    "ref_price": 431.9,
    "carried_pnl": 0,
    "liq": 410.30499999999995,
-   "upnl": 232,
-   "pct": 2.3,
+   "upnl": 185,
+   "pct": 1.9,
    "opened_at": 1797564438.8938868,
    "segments": [
     {
@@ -7394,8 +7440,8 @@
    "ref_price": 44780.0,
    "carried_pnl": 0,
    "liq": 42541.0,
-   "upnl": -1295,
-   "pct": -12.9,
+   "upnl": -1341,
+   "pct": -13.4,
    "opened_at": 1797567067.2659497,
    "segments": [
     {
@@ -7417,8 +7463,8 @@
    "ref_price": 55.66,
    "carried_pnl": 0,
    "liq": 52.876999999999995,
-   "upnl": -1545,
-   "pct": -15.4,
+   "upnl": -1833,
+   "pct": -18.3,
    "opened_at": 1797567070.8818169,
    "segments": [
     {
@@ -7432,7 +7478,7 @@
    "display": "CWL_LyraTrainee"
   }
  ],
- "open_positions_total": 23,
+ "open_positions_total": 24,
  "biggest_win": {
   "display": "CWL_LexaTrainee",
   "coin": "LTC",
@@ -7476,6 +7522,13 @@
   }
  ],
  "events": [
+  {
+   "ts": 1797587607.6323645,
+   "kind": "opened",
+   "user": "astratrainee",
+   "display": "AstraTrainee",
+   "text": "AstraTrainee opened SHORT BTC 20x @ $44,412.34"
+  },
   {
    "ts": 1797583875.6812298,
    "kind": "closed",
@@ -7832,18 +7885,70 @@
    "user": "astratrainee",
    "display": "AstraTrainee",
    "text": "AstraTrainee pushed LONG BTC to 50x (carried +2459)"
-  },
-  {
-   "ts": 1797553605.2658048,
-   "kind": "closed",
-   "user": "cwl_lyratrainee",
-   "display": "CWL_LyraTrainee",
-   "text": "CWL_LyraTrainee closed LONG BTC",
-   "pnl": 2459
   }
  ],
  "desk_calls": {
   "dani": [
+   {
+    "ts_utc": "2026-12-18T09:50:23Z",
+    "ts_mst": "2026-12-18 02:50 MST",
+    "agent": "dani",
+    "coin": "LTC",
+    "frame": "DAY",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "level": 40.16,
+    "live": 40.4,
+    "detail": "inside: 6H bodies not slowing, no rejection yet; velocity: 3M PVC gap -0.04; DAY+6H stacked bottom, fresh beyond 40.19"
+   },
+   {
+    "ts_utc": "2026-12-18T09:50:23Z",
+    "ts_mst": "2026-12-18 02:50 MST",
+    "agent": "dani",
+    "coin": "LTC",
+    "frame": "6H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "level": 40.16,
+    "live": 40.4,
+    "detail": "inside: 1H bodies not slowing, no rejection yet; velocity: 3M PVC gap -0.04; DAY+6H stacked bottom, fresh beyond 40.19"
+   },
+   {
+    "ts_utc": "2026-12-18T09:50:23Z",
+    "ts_mst": "2026-12-18 02:50 MST",
+    "agent": "dani",
+    "coin": "BTC",
+    "frame": "6H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "level": 44468.49,
+    "live": 44508.18,
+    "detail": "inside: 1H bodies not slowing, no rejection yet; velocity: 3M PVC gap -2.32; fresh beyond 44542.75, BTC market reference"
+   },
+   {
+    "ts_utc": "2026-12-18T09:50:23Z",
+    "ts_mst": "2026-12-18 02:50 MST",
+    "agent": "dani",
+    "coin": "BNB",
+    "frame": "6H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "level": 430.5,
+    "live": 432.6,
+    "detail": "inside: 1H bodies not slowing, state REJECTING->FORMING; velocity: 3M PVC gap +0.00; DAY+6H stacked bottom"
+   },
+   {
+    "ts_utc": "2026-12-18T09:50:23Z",
+    "ts_mst": "2026-12-18 02:50 MST",
+    "agent": "dani",
+    "coin": "SOL",
+    "frame": "6H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "level": 55.15,
+    "live": 55.18,
+    "detail": "inside: 1H bodies not slowing, no rejection yet; velocity: 3M PVC gap -0.01; DAY+6H stacked bottom, fresh beyond 55.20"
+   },
    {
     "ts_utc": "2026-12-18T09:20:10Z",
     "ts_mst": "2026-12-18 02:20 MST",
@@ -8383,69 +8488,126 @@
     "level": 432.3,
     "live": 433.8,
     "detail": "inside 1H bodies shrinking, last incomplete, no slowing confirmed; 3M PVC gap -0.05"
+   }
+  ],
+  "lexa": [
+   {
+    "ts_utc": "2026-12-18T09:52:20Z",
+    "ts_mst": "2026-12-18 02:52 MST",
+    "agent": "lexa",
+    "coin": "BTC",
+    "frame": "6H",
+    "kind": "spread",
+    "state": "GOOD CYCLE",
+    "origin": "late-move exhaustion",
+    "level": 44698.92,
+    "live": 44430.67,
+    "detail": "-0.60% DOWN, exhaustion flag not ignition - WEEK already ran down -8.62% \u00b7 3M PVC gap -0.09% \u00b7 disposition: stood down (exhaustion)"
    },
    {
-    "ts_utc": "2026-12-18T06:20:54Z",
-    "ts_mst": "2026-12-17 23:20 MST",
-    "agent": "dani",
+    "ts_utc": "2026-12-18T09:52:20Z",
+    "ts_mst": "2026-12-18 02:52 MST",
+    "agent": "lexa",
+    "coin": "SOL",
+    "frame": "4H",
+    "kind": "spread",
+    "state": "GOOD CYCLE",
+    "origin": "late-move exhaustion",
+    "level": 55.37,
+    "live": 55.06,
+    "detail": "-0.56% DOWN, exhaustion flag not ignition - WEEK already ran down -8.09% \u00b7 3M PVC gap -0.15% \u00b7 disposition: stood down (exhaustion)"
+   },
+   {
+    "ts_utc": "2026-12-18T09:52:20Z",
+    "ts_mst": "2026-12-18 02:52 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "6H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "origin": "extremes",
+    "level": 40.16,
+    "live": 40.35,
+    "detail": "temp BOTTOM @40.16 FORMING live 40.35 +0.47% from level, fresh extreme beyond called 40.26 in last hour \u00b7 inside: 1H bodies [0.0155, 0.0028, 0.1586, 0.2218], not slowing \u00b7 velocity: 3M PVC gap -0.06% \u00b7 candle 1797573600000"
+   },
+   {
+    "ts_utc": "2026-12-18T09:52:20Z",
+    "ts_mst": "2026-12-18 02:52 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "4H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "origin": "extremes",
+    "level": 40.16,
+    "live": 40.35,
+    "detail": "temp BOTTOM @40.16 FORMING live 40.35 +0.47% from level, fresh extreme beyond called 40.26 in last hour \u00b7 inside: 1H bodies [0.0155, 0.0028, 0.1586, 0.2218], not slowing \u00b7 velocity: 3M PVC gap -0.06% \u00b7 candle 1797580800000"
+   },
+   {
+    "ts_utc": "2026-12-18T09:52:20Z",
+    "ts_mst": "2026-12-18 02:52 MST",
+    "agent": "lexa",
+    "coin": "BTC",
+    "frame": "6H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "origin": "extremes",
+    "level": 44428.57,
+    "live": 44430.67,
+    "detail": "temp BOTTOM @44428.57 FORMING live 44430.67 +0.00% from level, fresh extreme beyond called 44549.86 in last hour \u00b7 inside: 1H bodies [134.8977, 28.0788, 66.0606, 209.8828], not slowing \u00b7 velocity: 3M PVC gap -0.09% \u00b7 candle 1797573600000"
+   },
+   {
+    "ts_utc": "2026-12-18T09:52:20Z",
+    "ts_mst": "2026-12-18 02:52 MST",
+    "agent": "lexa",
+    "coin": "BTC",
+    "frame": "4H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "origin": "extremes",
+    "level": 44425.73,
+    "live": 44430.67,
+    "detail": "temp BOTTOM @44425.73 FORMING live 44430.67 +0.01% from level, fresh extreme beyond called 44549.86 in last hour \u00b7 inside: 1H bodies [134.8977, 28.0788, 66.0606, 209.8828], not slowing \u00b7 velocity: 3M PVC gap -0.09% \u00b7 candle 1797580800000"
+   },
+   {
+    "ts_utc": "2026-12-18T09:52:20Z",
+    "ts_mst": "2026-12-18 02:52 MST",
+    "agent": "lexa",
+    "coin": "BNB",
+    "frame": "4H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "origin": "extremes",
+    "level": 431.4,
+    "live": 432.0,
+    "detail": "temp BOTTOM @431.40 FORMING live 432.00 +0.14% from level, fresh extreme beyond called 431.90 in last hour \u00b7 inside: 1H bodies [1.2987, 0.7743, 0.1378, 0.1439], not slowing \u00b7 velocity: 3M PVC gap -0.05% \u00b7 candle 1797580800000"
+   },
+   {
+    "ts_utc": "2026-12-18T09:52:20Z",
+    "ts_mst": "2026-12-18 02:52 MST",
+    "agent": "lexa",
     "coin": "SOL",
     "frame": "6H",
     "kind": "temp_bottom",
     "state": "FORMING",
-    "level": 55.61,
-    "live": 55.79,
-    "detail": "inside 1H bodies shrinking, last incomplete, no slowing confirmed; 3M PVC gap +0.01"
+    "origin": "extremes",
+    "level": 55.05,
+    "live": 55.06,
+    "detail": "temp BOTTOM @55.05 FORMING live 55.06 +0.02% from level, fresh extreme beyond called 55.21 in last hour \u00b7 inside: 1H bodies [0.1215, 0.0233, 0.2034, 0.3592], not slowing \u00b7 velocity: 3M PVC gap -0.15% \u00b7 candle 1797573600000"
    },
    {
-    "ts_utc": "2026-12-18T05:51:27Z",
-    "ts_mst": "2026-12-17 22:51 MST",
-    "agent": "dani",
-    "coin": "LTC",
-    "frame": "DAY",
-    "kind": "temp_bottom",
-    "state": "REJECTING",
-    "level": 40.33,
-    "live": 40.53,
-    "detail": "inside: 6H bodies 0.07/0.62/0.52/0.21 slowing, no fresh ground; velocity: 3M PVC gap +0.00; DAY+6H stacked bottom"
-   },
-   {
-    "ts_utc": "2026-12-18T05:21:17Z",
-    "ts_mst": "2026-12-17 22:21 MST",
-    "agent": "dani",
-    "coin": "LTC",
-    "frame": "DAY",
+    "ts_utc": "2026-12-18T09:52:20Z",
+    "ts_mst": "2026-12-18 02:52 MST",
+    "agent": "lexa",
+    "coin": "SOL",
+    "frame": "4H",
     "kind": "temp_bottom",
     "state": "FORMING",
-    "level": 40.33,
-    "live": 40.4,
-    "detail": "inside 6H bodies 0.62/0.52/0.25 last, fresh ground to 40.33, no slowing confirmed; velocity: 3M PVC gap +0.03; DAY+6H stacked bottom, fresh beyond 40.38, all coins at DAY/6H bottoms"
+    "origin": "extremes",
+    "level": 55.05,
+    "live": 55.06,
+    "detail": "temp BOTTOM @55.05 FORMING live 55.06 +0.02% from level, fresh extreme beyond called 55.21 in last hour \u00b7 inside: 1H bodies [0.1215, 0.0233, 0.2034, 0.3592], not slowing \u00b7 velocity: 3M PVC gap -0.15% \u00b7 candle 1797580800000"
    },
-   {
-    "ts_utc": "2026-12-18T05:21:17Z",
-    "ts_mst": "2026-12-17 22:21 MST",
-    "agent": "dani",
-    "coin": "LTC",
-    "frame": "6H",
-    "kind": "temp_bottom",
-    "state": "FORMING",
-    "level": 40.33,
-    "live": 40.4,
-    "detail": "inside 1H bodies 0.25/0.29/0.39 expanding, fresh ground to 40.33, no slowing; velocity: 3M PVC gap +0.03; DAY+6H stacked bottom, fresh beyond 40.38"
-   },
-   {
-    "ts_utc": "2026-12-18T04:21:08Z",
-    "ts_mst": "2026-12-17 21:19 MST",
-    "agent": "dani",
-    "coin": "LTC",
-    "frame": "6H",
-    "kind": "temp_bottom",
-    "state": "REJECTING",
-    "level": 40.38,
-    "live": 40.63,
-    "detail": "inside 1H bodies 0.184/0.342/0.246/0.176 slowing, no fresh ground; velocity 3M PVC gap -0.02; DAY+6H stacked bottom"
-   }
-  ],
-  "lexa": [
    {
     "ts_utc": "2026-12-18T09:20:13Z",
     "ts_mst": "2026-12-18 02:20 MST",
@@ -8978,125 +9140,8 @@
     "level": 44743.94,
     "live": 44947.08,
     "detail": "temp BOTTOM @ 44743.94 REJECTING live 44947.08 +0.45% from level \u00b7 inside: 1H reds littler 467.37->443.21->180.33->47.25 then green forming 155.80, slowing; lit REJECTED 44740.91 06:43Z no pierce \u00b7 velocity: 3M PVC gap -0.00% \u00b7 candle 1797573600000 \u00b7 fresh extreme beyond called 44820.12"
-   },
-   {
-    "ts_utc": "2026-12-18T06:50:51Z",
-    "ts_mst": "2026-12-17 23:50 MST",
-    "agent": "lexa",
-    "coin": "ETH",
-    "frame": "6H",
-    "kind": "temp_bottom",
-    "state": "REJECTING",
-    "origin": "extremes",
-    "level": 1426.72,
-    "live": 1431.49,
-    "detail": "temp BOTTOM @ 1426.72 REJECTING live 1431.49 +0.33% from level \u00b7 inside: 1H reds littler 20.66->20.59->7.35->1.39 then green forming 1.66, slowing; lit REJECTED 1426.38 06:37Z no pierce \u00b7 velocity: 3M PVC gap +0.00% \u00b7 candle 1797573600000 \u00b7 fresh extreme beyond called 1431.00"
-   },
-   {
-    "ts_utc": "2026-12-18T06:50:51Z",
-    "ts_mst": "2026-12-17 23:50 MST",
-    "agent": "lexa",
-    "coin": "BNB",
-    "frame": "6H",
-    "kind": "temp_bottom",
-    "state": "REJECTING",
-    "origin": "extremes",
-    "level": 431.3,
-    "live": 431.6,
-    "detail": "temp BOTTOM @ 431.3 REJECTING live 431.6 +0.07% from level \u00b7 inside: 1H reds littler 4.58->4.38->1.99->1.24 then 1.32, broadly slowing; lit REJECTED 430.5 06:50Z no pierce \u00b7 velocity: 3M PVC gap +0.07% \u00b7 candle 1797573600000 \u00b7 fresh extreme beyond called 432.50"
-   },
-   {
-    "ts_utc": "2026-12-18T06:50:51Z",
-    "ts_mst": "2026-12-17 23:50 MST",
-    "agent": "lexa",
-    "coin": "BNB",
-    "frame": "4H",
-    "kind": "temp_bottom",
-    "state": "REJECTING",
-    "origin": "extremes",
-    "level": 431.3,
-    "live": 431.6,
-    "detail": "temp BOTTOM @ 431.3 REJECTING live 431.6 +0.07% from level \u00b7 inside: 1H reds littler 4.58->4.38->1.99->1.24 then 1.32, broadly slowing; lit REJECTED 430.5 06:50Z no pierce \u00b7 velocity: 3M PVC gap +0.07% \u00b7 candle 1797566400000 \u00b7 state change to REJECTING, level per compute HA (called 431.20)"
-   },
-   {
-    "ts_utc": "2026-12-18T06:50:51Z",
-    "ts_mst": "2026-12-17 23:50 MST",
-    "agent": "lexa",
-    "coin": "SOL",
-    "frame": "6H",
-    "kind": "temp_bottom",
-    "state": "REJECTING",
-    "origin": "extremes",
-    "level": 55.62,
-    "live": 55.75,
-    "detail": "temp BOTTOM @ 55.62 REJECTING live 55.75 +0.23% from level \u00b7 inside: 1H reds littler 0.86->0.69->0.28->0.10 then green forming 0.13, slowing; lit REJECTED 55.61 06:50Z no pierce \u00b7 velocity: 3M PVC gap -0.03% \u00b7 candle 1797573600000 \u00b7 state change FORMING->REJECTING"
-   },
-   {
-    "ts_utc": "2026-12-18T06:20:16Z",
-    "ts_mst": "2026-12-17 23:19 MST",
-    "agent": "lexa",
-    "coin": "LTC",
-    "frame": "6H",
-    "kind": "spread",
-    "state": "FAKE",
-    "origin": "late-move exhaustion",
-    "level": 40.62,
-    "live": 40.71,
-    "detail": "+0.21% UP"
-   },
-   {
-    "ts_utc": "2026-12-18T06:20:16Z",
-    "ts_mst": "2026-12-17 23:19 MST",
-    "agent": "lexa",
-    "coin": "BTC",
-    "frame": "6H",
-    "kind": "spread",
-    "state": "FAKE",
-    "origin": "flat land",
-    "level": 44940.59,
-    "live": 45029.81,
-    "detail": "+0.20% UP"
-   },
-   {
-    "ts_utc": "2026-12-18T06:20:16Z",
-    "ts_mst": "2026-12-17 23:19 MST",
-    "agent": "lexa",
-    "coin": "ETH",
-    "frame": "6H",
-    "kind": "spread",
-    "state": "FAKE",
-    "origin": "late-move exhaustion",
-    "level": 1433.95,
-    "live": 1434.65,
-    "detail": "+0.05% UP"
-   },
-   {
-    "ts_utc": "2026-12-18T06:20:16Z",
-    "ts_mst": "2026-12-17 23:19 MST",
-    "agent": "lexa",
-    "coin": "BNB",
-    "frame": "6H",
-    "kind": "spread",
-    "state": "FAKE",
-    "origin": "flat land",
-    "level": 433.1,
-    "live": 433.9,
-    "detail": "+0.18% UP"
-   },
-   {
-    "ts_utc": "2026-12-18T06:20:16Z",
-    "ts_mst": "2026-12-17 23:19 MST",
-    "agent": "lexa",
-    "coin": "SOL",
-    "frame": "6H",
-    "kind": "spread",
-    "state": "FAKE",
-    "origin": "flat land",
-    "level": 55.75,
-    "live": 55.8,
-    "detail": "+0.09% UP"
    }
   ],
-  "updated": 1797587330.4033163
+  "updated": 1797587650.9008286
  }
 }
