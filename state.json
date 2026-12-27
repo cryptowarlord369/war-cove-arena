@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1798387092.7457283,
- "published_ts": 1798387094.8599026,
+ "engine_ts": 1798387399.7862318,
+ "published_ts": 1798387399.7923226,
  "prices": {
   "LTC": 42.73,
-  "BTC": 49925.09,
-  "ETH": 1599.08,
-  "BNB": 469.8,
-  "SOL": 60.73
+  "BTC": 49969.79,
+  "ETH": 1601.38,
+  "BNB": 470.3,
+  "SOL": 60.86
  },
  "price_timestamps": {
-  "LTC": 1798387092.7457283,
-  "BTC": 1798387092.7457283,
-  "ETH": 1798387092.7457283,
-  "BNB": 1798387092.7457283,
-  "SOL": 1798387092.7457283
+  "LTC": 1798387399.7862318,
+  "BTC": 1798387399.7862318,
+  "ETH": 1798387399.7862318,
+  "BNB": 1798387399.7862318,
+  "SOL": 1798387399.7862318
  },
- "price_ts": 1798387092.7457283,
+ "price_ts": 1798387399.7862318,
  "coins": [
   "LTC",
   "BTC",
@@ -43,7 +43,7 @@
   "red": {
    "realized": 7077,
    "open": 4,
-   "unrealized": -4140
+   "unrealized": -4046
   }
  },
  "leaderboard": [
@@ -148,8 +148,8 @@
      "ref_price": 42.51,
      "carried_pnl": 0,
      "liq": 44.6355,
-     "upnl": -1035,
-     "pct": -10.3,
+     "upnl": -941,
+     "pct": -9.4,
      "opened_at": 1798368738.39826,
      "segments": [
       {
@@ -1145,8 +1145,8 @@
    "ref_price": 42.51,
    "carried_pnl": 0,
    "liq": 44.6355,
-   "upnl": -1035,
-   "pct": -10.3,
+   "upnl": -941,
+   "pct": -9.4,
    "opened_at": 1798368738.39826,
    "segments": [
     {
@@ -2472,6 +2472,47 @@
   ],
   "lexa": [
    {
+    "ts_utc": "2026-12-27T16:02:14Z",
+    "ts_mst": "2026-12-27 09:02 MST",
+    "agent": "lexa",
+    "coin": "BTC",
+    "frame": "4H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "origin": "extremes",
+    "level": 49729.66,
+    "live": 49943.89,
+    "detail": "proximity_forming verified own-math: forming 4H HA low 49729.66 = candle birth/open (green candle, HA open 49729.66), never lit/touched this candle (litwatch clear, dist 0.43%), live rising away at top of candle; no rejection, no slowing at level - FORMING only, not REJECTING; 3M PVC gap +1.12 (+0.002%) velocity up/away; DAY green + 6H green = LONG day (s22), WEEK red background; spreads BTC 6H/4H FAKE (+0.216%/+0.023% own-read at wake) - no ignition",
+    "qstate": {
+     "agent": "lexa",
+     "subject": "BTC temp bottom, 4H frame, $49729.66",
+     "setup": "forming-extreme-long-watch",
+     "probabilities": {
+      "long": 0.52,
+      "short": 0.48
+     },
+     "proposed_side": "long",
+     "phase_deg": 70,
+     "evidence": [
+      "Binance verified: forming 4H HA low 49729.66 (candle open 1798387200000) equals HA open - the green candle's birth point; live is +0.48-0.49% above it and at the candle high, level never lit (litwatch BTC 4H bottom clear, hits 0)",
+      "no rejection proof: price never touched the level this candle, no inside slowing AT the level - state FORMING only per Audit #8 rejecting discipline",
+      "velocity away from level: 3M PVC gap positive and 3M body expanding green - price leaving the bottom, not testing it",
+      "direction drill-down s22: DAY green + 6H green = LONG for the day (bottom is the with-direction side if it ever tests and rejects); WEEK red is background only",
+      "spreads all FAKE own-read (BTC 6H +0.216%, 4H +0.023%; LTC 6H +0.164%, 4H 0.000%) - no spread ignition entangled with this call",
+      "Four Points 4H (green): level = P1/birth at 49729.66 (HA open = HA low); live rides at the upper body toward P3/P4 side - the bottom point is untested"
+     ],
+     "entangled_with": [
+      "BTC 6H bottom 49258.09 REJECTED earlier candle (closed BTC long P000015 +2511)",
+      "LTC<->BTC pair state (LTC live 42.72, FAKE spreads)",
+      "her open LTC short P000004 @42.51 (extremes-origin, separate coin)"
+     ],
+     "collapse_trigger": "4H level lit then REJECTED or pierced (pierce below 49704.79), else 4H candle close 2026-12-27T20:00:00Z",
+     "issued_at": "2026-12-27T09:02:14.640149-07:00",
+     "ttl_seconds": 1800,
+     "weight": 1.0
+    }
+   },
+   {
     "ts_utc": "2026-12-27T13:40:47Z",
     "ts_mst": "2026-12-27 06:40 MST",
     "agent": "lexa",
@@ -3347,21 +3388,8 @@
     "level": 1507.6,
     "live": 1532.98,
     "detail": "+1.68% UP"
-   },
-   {
-    "ts_utc": "2026-12-22T21:21:20Z",
-    "ts_mst": "2026-12-22 14:21 MST",
-    "agent": "lexa",
-    "coin": "BNB",
-    "frame": "6H",
-    "kind": "spread",
-    "state": "BIG MOVE",
-    "origin": "late-move exhaustion",
-    "level": 449.4,
-    "live": 457.8,
-    "detail": "+1.87% UP"
    }
   ],
-  "updated": 1798387094.859913
+  "updated": 1798387399.7923365
  }
 }
