@@ -352,7 +352,9 @@ function drawCandle(x, c, cd, ox, oy, w, h, forming){
   x.strokeStyle = colBody + '.95)'; x.lineWidth = 1.4;
   x.beginPath(); x.moveTo(midX, Y(ha.high)); x.lineTo(midX, Y(ha.low)); x.stroke();
   const bwBody = Math.max(10, w*0.30);
-  x.strokeRect(midX-bwBody/2, Y(Math.max(ha.open,ha.close)), bwBody, Math.max(2, Math.abs(Y(ha.open)-Y(ha.close))));
+  const bodyTop = Y(Math.max(ha.open,ha.close)), bodyH = Math.max(2, Math.abs(Y(ha.open)-Y(ha.close)));
+  x.fillStyle = colBody + '.16)'; x.fillRect(midX-bwBody/2, bodyTop, bwBody, bodyH);
+  x.strokeRect(midX-bwBody/2, bodyTop, bwBody, bodyH);
   // POC outline
   if(cd.poc != null && cd.bands[cd.poc]){
     const b = cd.bands[cd.poc];
@@ -403,6 +405,7 @@ function drawCandle(x, c, cd, ox, oy, w, h, forming){
     }
   }
 }
+if(new URLSearchParams(location.search).get('coin') === 'BTC') setCoin('BTC');
 load(); setInterval(load, 5000);
 setInterval(() => { if(STATE) render(); }, 30000);
 window.addEventListener('resize', () => { if(STATE) render(); });
