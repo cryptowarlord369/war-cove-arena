@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1798404543.0955408,
- "published_ts": 1798404544.6257384,
+ "engine_ts": 1798404847.3736475,
+ "published_ts": 1798404848.2540863,
  "prices": {
-  "LTC": 42.2,
-  "BTC": 49908.0,
-  "ETH": 1596.48,
-  "BNB": 469.2,
-  "SOL": 60.66
+  "LTC": 42.16,
+  "BTC": 49824.56,
+  "ETH": 1594.2,
+  "BNB": 468.8,
+  "SOL": 60.53
  },
  "price_timestamps": {
-  "LTC": 1798404543.0955408,
-  "BTC": 1798404543.0955408,
-  "ETH": 1798404543.0955408,
-  "BNB": 1798404543.0955408,
-  "SOL": 1798404543.0955408
+  "LTC": 1798404847.3736475,
+  "BTC": 1798404847.3736475,
+  "ETH": 1798404847.3736475,
+  "BNB": 1798404847.3736475,
+  "SOL": 1798404847.3736475
  },
- "price_ts": 1798404543.0955408,
+ "price_ts": 1798404847.3736475,
  "coins": [
   "LTC",
   "BTC",
@@ -38,7 +38,7 @@
   "green": {
    "realized": 1574,
    "open": 3,
-   "unrealized": -4095
+   "unrealized": -4659
   },
   "red": {
    "realized": 10196,
@@ -148,8 +148,8 @@
      "ref_price": 42.49,
      "carried_pnl": 0,
      "liq": 40.3655,
-     "upnl": -1365,
-     "pct": -13.7,
+     "upnl": -1553,
+     "pct": -15.5,
      "opened_at": 1798403499.004338,
      "segments": [
       {
@@ -1273,8 +1273,8 @@
      "ref_price": 42.49,
      "carried_pnl": 0,
      "liq": 40.3655,
-     "upnl": -1365,
-     "pct": -13.7,
+     "upnl": -1553,
+     "pct": -15.5,
      "opened_at": 1798403497.800401,
      "segments": [
       {
@@ -1636,8 +1636,8 @@
      "ref_price": 42.49,
      "carried_pnl": 0,
      "liq": 40.3655,
-     "upnl": -1365,
-     "pct": -13.7,
+     "upnl": -1553,
+     "pct": -15.5,
      "opened_at": 1798403496.5982134,
      "segments": [
       {
@@ -2003,8 +2003,8 @@
    "ref_price": 42.49,
    "carried_pnl": 0,
    "liq": 40.3655,
-   "upnl": -1365,
-   "pct": -13.7,
+   "upnl": -1553,
+   "pct": -15.5,
    "opened_at": 1798403499.004338,
    "segments": [
     {
@@ -2026,8 +2026,8 @@
    "ref_price": 42.49,
    "carried_pnl": 0,
    "liq": 40.3655,
-   "upnl": -1365,
-   "pct": -13.7,
+   "upnl": -1553,
+   "pct": -15.5,
    "opened_at": 1798403497.800401,
    "segments": [
     {
@@ -2049,8 +2049,8 @@
    "ref_price": 42.49,
    "carried_pnl": 0,
    "liq": 40.3655,
-   "upnl": -1365,
-   "pct": -13.7,
+   "upnl": -1553,
+   "pct": -15.5,
    "opened_at": 1798403496.5982134,
    "segments": [
     {
@@ -3610,6 +3610,171 @@
   ],
   "lexa": [
    {
+    "ts_utc": "2026-12-27T20:52:10Z",
+    "ts_mst": "2026-12-27 13:52 MST",
+    "agent": "lexa",
+    "coin": "BTC",
+    "frame": "4H",
+    "kind": "temp_bottom",
+    "state": "REJECTING",
+    "origin": "extremes",
+    "level": 49796.53,
+    "live": 49899.6,
+    "detail": "REJECTING (state change from FORMING@49914.06 this candle; detector rejecting 20:50:39Z); live +0.207% above level, no pierce; inside: 3M reds shrinking 163->136->88, 3M PVC gap +12.26 (+0.025%); DAY green + 6H green = LONG day, with-direction; 4H points P1 49914.06/P2 49983.59, live just under P1; spreads FAKE 6H -0.302%/4H -0.307%. Q-state: P(long)=0.58/P(short)=0.42 phase 55deg TTL 1800s",
+    "qstate": {
+     "agent": "lexa",
+     "subject": "BTC temp bottom, 4H frame, $49796.53",
+     "setup": "rejecting-extreme-long",
+     "probabilities": {
+      "long": 0.58,
+      "short": 0.42
+     },
+     "proposed_side": "long",
+     "phase_deg": 55,
+     "evidence": [
+      "detector REJECTING event 2026-12-27T20:50:39Z at level 49796.53; own Binance math: forming 4H HA low = 49796.53 exactly, live 49899.6 is +0.207% above it - outside the 0.15% lit band, back inside, no pierce (pierce below 49771.64)",
+      "inside read: 3M red bodies shrinking 163.12 -> 136.19 -> 87.82 forming, 3M PVC gap +12.26 (+0.025%) - downward velocity spent at the level; 1H completed greens slowed 214.39 -> 117.79 before the drop leg",
+      "direction drill-down s22: DAY green + 6H green = LONG for the day - bottom is the with-direction side; WEEK forming red is background only, not a veto",
+      "Four Points 4H green: P1 49914.06 / P2 49983.59 / P3 50053.12; level 49796.53 is the lower tail tip below P1, live 49899.6 sitting just under P1 - counter-BEAR-call management applies, long off a 4H bottom is quick/in-and-out per s20",
+      "spreads BTC FAKE own-math (6H -0.302%, 4H -0.307%) - no spread ignition entangled; LTC 6H GOOD CYCLE down-spread is exhaustion-classed, cross-coin selling pressure priced into phase"
+     ],
+     "entangled_with": [
+      "BTC 4H candle close / pierce of 49796.53",
+      "LTC<->BTC pair state (LTC 6H GOOD CYCLE -0.618% DOWN, exhaustion)",
+      "open Lexa position P000029 LTC long @42.49 (cross-coin)"
+     ],
+     "collapse_trigger": "pierce below 49771.64 on the 4H candle, else 4H candle close 2026-12-28T00:00:00Z, or the resulting trade's close record",
+     "issued_at": "2026-12-27T13:52:10-07:00",
+     "ttl_seconds": 1800,
+     "weight": 1.0
+    }
+   },
+   {
+    "ts_utc": "2026-12-27T20:52:10Z",
+    "ts_mst": "2026-12-27 13:52 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "6H",
+    "kind": "spread",
+    "state": "GOOD CYCLE",
+    "origin": "late-move exhaustion",
+    "level": 42.4725,
+    "live": 42.21,
+    "detail": "STILL GOOD CYCLE -0.618% DOWN, deduped (same candle 1798394400000, same class as 13:44 flag) - no re-alert, exhaustion disposition stands, no ignition fire; 3M WATCH: live 42.21 within 0.047% of forming 3M HA low 42.19 on a coin with GOOD 6H spread, 3M PVC gap +0.024% (velocity stalling); exits checked: P000029 LTC long extremes-origin, not Lexa spread-exit scope - no exit call. Q-state: P(short)=0.55/P(long)=0.45 phase 80deg TTL 900s",
+    "qstate": {
+     "agent": "lexa",
+     "subject": "LTC 6H spread -0.618% DOWN, GOOD CYCLE, candle open 1798394400000",
+     "setup": "spread-exhaustion-flag",
+     "probabilities": {
+      "short": 0.55,
+      "long": 0.45
+     },
+     "proposed_side": "short",
+     "phase_deg": 80,
+     "evidence": [
+      "own Binance math: LTC live 42.21 vs forming 6H HA close 42.4725 = -0.618% GOOD CYCLE (detector -0.618% confirmed exactly); same candle/class as 13:44 MST flag - deduped, no re-alert, no class upgrade",
+      "origin unchanged late-move exhaustion: prior 6H bodies 0.031/0.093/0.046 then 0.227 then 0.526 green - up run before, not flat land; DAY forming green, WEEK forming green - bigger frames have not run down",
+      "direction s22: DAY green + 6H green = LONG day - down spread is counter-direction",
+      "velocity: 3M PVC gap +0.01 (+0.024%) - down velocity stalling at the lows this minute; 3M live 42.21 within 0.047% of forming 3M HA low 42.19 (3M WATCH noted, new 3M candle 1798404660000)",
+      "cross-coin: BTC spreads FAKE (6H -0.302%, 4H -0.307%) - no BTC ignition confirming",
+      "book exposure: open Lexa LTC long P000029 @42.49 extremes-origin (not a spread position, not Lexa's to exit per draft scope) - no exit call"
+     ],
+     "entangled_with": [
+      "LTC<->BTC pair state (BTC spreads FAKE, no ignition)",
+      "open Lexa position P000029 LTC long @42.49",
+      "LTC 6H candle close / spread normalization",
+      "BTC 4H temp bottom REJECTING call this round"
+     ],
+     "collapse_trigger": "6H candle close 2026-12-28T00:00:00Z, or LTC 6H spread normalizing back through FAKE (>-0.41%), or upgrading to BIG MOVE (>=1.65% down)",
+     "issued_at": "2026-12-27T13:52:10-07:00",
+     "ttl_seconds": 900,
+     "weight": 1.0
+    }
+   },
+   {
+    "ts_utc": "2026-12-27T20:52:01Z",
+    "ts_mst": "2026-12-27 13:52 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "4H",
+    "kind": "spread",
+    "state": "GOOD CYCLE",
+    "origin": "late-move exhaustion",
+    "level": 42.3625,
+    "live": 42.14,
+    "detail": "EXHAUSTION FLAG / SAME-EVENT twin, stood down - no ignition fire: own-math spread -0.525% DOWN (live 42.14 vs 4H HA close 42.3625), detector confirmed exactly; 6H same move -0.736% GOOD (HA close 42.4525), already exhaustion-flagged 13:44 this 6H candle - one event, 6H governs, twin logged not fired; origin NOT flat land: prior 4H bodies ran up +0.342/+0.534/+0.224 green, DAY green/WEEK green +2.015 ran up not down; DAY+6H green = LONG day, down spread counter-direction; 3M PVC gap -0.0375 (-0.089%), live at 3M HA low 42.13; BTC FAKE 6H -0.380%/4H -0.385%; exits checked: P000029 LTC long extremes-origin, not spread-exit scope - no exit call. Q-state: P(short)=0.55/P(long)=0.45 phase 80deg TTL 900s",
+    "qstate": {
+     "agent": "lexa",
+     "subject": "LTC 4H spread -0.525% DOWN, GOOD CYCLE, candle open 1798401600000",
+     "setup": "spread-exhaustion-flag",
+     "probabilities": {
+      "short": 0.55,
+      "long": 0.45
+     },
+     "proposed_side": "short",
+     "phase_deg": 80,
+     "evidence": [
+      "own Binance math matches detector exactly: LTC live 42.14 vs forming 4H HA close 42.3625 = -0.525% GOOD CYCLE; 6H live 42.14 vs HA close 42.4525 = -0.736% GOOD CYCLE (deepened from -0.618% at 13:52 earlier read, same class, same 6H candle 1798394400000 - deduped)",
+      "origin not flat land: prior 4H HA bodies -0.065/-0.140 then +0.342/+0.534/+0.224 green - an up run before, not tight/flat; prior 6H bodies 0.031/0.093/-0.046 then 0.227 then 0.526 green",
+      "bigger frames: DAY forming green body +0.044 (completed bodies small), WEEK forming green +2.015 - bigger frames ran UP, have not run down; down spread is a reversal off the up move, not a flat-land birth",
+      "direction drill-down s22: DAY green + 6H green = LONG for the day - a DOWN ignition would be counter-direction",
+      "same-event rule s21: 4H and 6H down spreads on LTC are one move - 6H already exhaustion-flagged 13:44 MST this candle; 4H is the SAME-EVENT twin, logged, not fired",
+      "velocity down but stalling at lows: 3M PVC gap -0.0375 (-0.089%), live 42.14 within +0.024% of forming 3M HA low 42.13",
+      "cross-coin: BTC spreads FAKE own-math (6H -0.380%, 4H -0.385% at live 49847.5) - no BTC ignition confirming",
+      "book exposure: open Lexa LTC long P000029 @42.49 extremes-origin, uPnL -1506 at check - not a spread-origin position, not Lexa spread-exit scope, no exit call"
+     ],
+     "entangled_with": [
+      "LTC<->BTC pair state (BTC spreads FAKE, no ignition)",
+      "LTC 6H spread state (GOOD CYCLE -0.736%, same event, exhaustion-flagged 13:44)",
+      "open Lexa position P000029 LTC long @42.49"
+     ],
+     "collapse_trigger": "4H candle close 2026-12-28T00:00:00Z, or LTC 4H spread normalizing back through FAKE (>-0.41%), or upgrading to BIG MOVE (>=1.65% down)",
+     "issued_at": "2026-12-27T13:52:01-07:00",
+     "ttl_seconds": 900,
+     "weight": 1.0
+    }
+   },
+   {
+    "ts_utc": "2026-12-27T20:52:01Z",
+    "ts_mst": "2026-12-27 13:52 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "4H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "origin": "extremes",
+    "level": 42.13,
+    "live": 42.14,
+    "detail": "FORMING (fresh extreme beyond called 42.36, state change from REJECTING): live +0.024% above forming 4H HA low 42.13 (6H HA low same 42.13), no rejection - live still at level, 3M red body 0.1035, 3M PVC gap -0.0375 (-0.089%); DAY green + 6H green = LONG day background. Q-state: P(long)=0.40/P(short)=0.60 phase 120deg TTL 900s",
+    "qstate": {
+     "agent": "lexa",
+     "subject": "LTC temp bottom, 4H frame, $42.13",
+     "setup": "forming-extreme-long",
+     "probabilities": {
+      "long": 0.4,
+      "short": 0.6
+     },
+     "proposed_side": "long",
+     "phase_deg": 120,
+     "evidence": [
+      "fresh extreme beyond called level: forming 4H HA low 42.13 (6H HA low also 42.13) vs previously called 4H bottom 42.36 this candle - re-call on fresh level per dedupe law",
+      "not rejecting: live 42.14 is only +0.024% above the low, still at the level; 3M PVC gap -0.0375 (-0.089%) - downward velocity not spent, no slowing proof",
+      "3M forming red body 0.1035 at the low - no littler-candle slowing inside yet",
+      "direction drill-down s22: DAY green + 6H green = LONG for the day - bottom side is with-direction background, priced in, but FORMING state carries no entry authority without rejection"
+     ],
+     "entangled_with": [
+      "LTC<->BTC pair state",
+      "level<->pressure at 42.13",
+      "open Lexa position P000029 LTC long @42.49",
+      "LTC 4H/6H down-spread exhaustion state this round"
+     ],
+     "collapse_trigger": "REJECTED (lit->unlit, no pierce) at 42.13, or pierce below 42.13, or 4H candle close 2026-12-28T00:00:00Z",
+     "issued_at": "2026-12-27T13:52:01-07:00",
+     "ttl_seconds": 900,
+     "weight": 1.0
+    }
+   },
+   {
     "ts_utc": "2026-12-27T20:44:54Z",
     "ts_mst": "2026-12-27 13:44 MST",
     "agent": "lexa",
@@ -4620,60 +4785,8 @@
     "level": 62.49,
     "live": 61.62,
     "detail": "inside: 1H bodies 0.42/1.42/2.31/2.16, no slowing (fresh ground made); velocity: 3M PVC gap +0.11%"
-   },
-   {
-    "ts_utc": "2026-12-22T22:50:11Z",
-    "ts_mst": "2026-12-22 15:50 MST",
-    "agent": "lexa",
-    "coin": "SOL",
-    "frame": "4H",
-    "kind": "temp_top",
-    "state": "FORMING",
-    "origin": "extremes",
-    "level": 62.49,
-    "live": 61.62,
-    "detail": "inside: 1H bodies 0.42/1.42/2.31/2.16, no slowing (fresh ground made); velocity: 3M PVC gap +0.11%"
-   },
-   {
-    "ts_utc": "2026-12-22T22:19:51Z",
-    "ts_mst": "2026-12-22 15:19 MST",
-    "agent": "lexa",
-    "coin": "BTC",
-    "frame": "6H",
-    "kind": "temp_top",
-    "state": "FORMING",
-    "origin": "extremes",
-    "level": 48985.3,
-    "live": 48954.37,
-    "detail": "inside: 1H bodies expanding 132.26/942.55/1771.08, no slowing; velocity: 3M PVC gap +0.21%"
-   },
-   {
-    "ts_utc": "2026-12-22T22:19:51Z",
-    "ts_mst": "2026-12-22 15:19 MST",
-    "agent": "lexa",
-    "coin": "BTC",
-    "frame": "4H",
-    "kind": "temp_top",
-    "state": "FORMING",
-    "origin": "extremes",
-    "level": 48985.3,
-    "live": 48954.37,
-    "detail": "inside: 1H bodies expanding 132.26/942.55/1771.08, no slowing; velocity: 3M PVC gap +0.21%"
-   },
-   {
-    "ts_utc": "2026-12-22T22:19:51Z",
-    "ts_mst": "2026-12-22 15:19 MST",
-    "agent": "lexa",
-    "coin": "ETH",
-    "frame": "6H",
-    "kind": "temp_top",
-    "state": "FORMING",
-    "origin": "extremes",
-    "level": 1573.12,
-    "live": 1572.25,
-    "detail": "inside: 1H bodies expanding 11.67/28.88/49.21, no slowing; velocity: 3M PVC gap +0.20%"
    }
   ],
-  "updated": 1798404544.6257522
+  "updated": 1798404848.2541003
  }
 }
