@@ -348,14 +348,16 @@ function drawCandle(x, c, cd, ox, oy, w, h, forming){
     if(b.bid > 0){ x.fillStyle = 'rgba(255,84,112,.78)'; const bw = b.bid/maxV*halfBar; x.fillRect(midX-bw, y1, bw, Math.max(1, y2-y1-0.5)); }
     if(b.ask > 0){ x.fillStyle = 'rgba(45,245,166,.78)'; const bw = b.ask/maxV*halfBar; x.fillRect(midX, y1, bw, Math.max(1, y2-y1-0.5)); }
   }
-  // wick + body outline
-  x.strokeStyle = colBody + '.95)'; x.lineWidth = 1.4;
+  // HA candle: thin centered wick, then a WIDE SOLID body over the flow
+  // bands (translucent fill so the bands show through, full-strength
+  // outline) — bodies chain: each HA open sits at the prior body's midpoint.
+  x.strokeStyle = colBody + '.95)'; x.lineWidth = 1.6;
   x.beginPath(); x.moveTo(midX, Y(ha.high)); x.lineTo(midX, Y(ha.low)); x.stroke();
-  const bwBody = Math.max(10, w*0.30);
-  const bodyTop = Y(Math.max(ha.open,ha.close)), bodyH = Math.max(2, Math.abs(Y(ha.open)-Y(ha.close)));
-  x.fillStyle = colBody + '.16)'; x.fillRect(midX-bwBody/2, bodyTop, bwBody, bodyH);
-  x.strokeRect(midX-bwBody/2, bodyTop, bwBody, bodyH);
-  // POC outline
+  const bwBody = Math.max(26, w*0.60);
+  const bodyTop = Y(Math.max(ha.open,ha.close)), bodyH = Math.max(3, Math.abs(Y(ha.open)-Y(ha.close)));
+  x.fillStyle = colBody + '.42)'; x.fillRect(midX-bwBody/2, bodyTop, bwBody, bodyH);
+  x.lineWidth = 2; x.strokeRect(midX-bwBody/2, bodyTop, bwBody, bodyH);
+  // POC outline (after the body, so the gold band stays visible across it)
   if(cd.poc != null && cd.bands[cd.poc]){
     const b = cd.bands[cd.poc];
     x.strokeStyle = '#f5c451'; x.lineWidth = 1.6;
