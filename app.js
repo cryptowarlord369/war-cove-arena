@@ -370,6 +370,24 @@
     npEl.textContent = fmtSats(net) + ' sats';
     npEl.className = pnlClass(net);
 
+    // thesis groups — the combined exposure line (Entangled War Cove
+    // Piece 1, 2026-12-27): one line per group from state.thesis_groups
+    // (desk-exposure.json via the publisher). Read-only display.
+    var th = [];
+    (state.thesis_groups || []).forEach(function (g) {
+      var books = (g.legs || []).map(function (l) {
+        return l.owner ? '<span class="king">👑 ' + esc(l.display) + '</span>' : esc(l.display);
+      }).join(' · ');
+      var w = g.worst_leg || {};
+      th.push('<div class="thesis-line">🔗 <b>DESK ' + esc(g.coin) + ' ' + esc((g.side || '').toUpperCase()) + '</b>' +
+        ' ×' + g.leg_count + ' leg' + (g.leg_count === 1 ? '' : 's') + ' · ' + books +
+        ' · combined <b class="' + pnlClass(g.combined_upnl) + '">' + fmtSats(g.combined_upnl) + ' sats</b>' +
+        ' · margin ' + fmtPlain(g.combined_margin_sats) +
+        ' · worst leg ' + esc(w.display || '') + ' <span class="' + pnlClass(w.upnl || 0) + '">' +
+        ((w.pct > 0 ? '+' : '') + Number(w.pct || 0).toFixed(1) + '%') + '</span></div>');
+    });
+    $('thesis').innerHTML = th.join('');
+
     // desk calls (Dani + Lexa, from state.desk_calls)
     function callLine(c) {
       var what;
