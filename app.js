@@ -388,6 +388,47 @@
     });
     $('thesis').innerHTML = th.join('');
 
+    // Longshot daily calls (2026-12-28) — DISPLAY + AWARENESS ONLY:
+    // Longshot's daily predicted top/bottom for LTC + BTC, pulled once a
+    // day by the longshot_daily collector into state.longshot_daily.
+    // Never a desk input. The call date is always labeled so a stale
+    // pull can never masquerade as fresh; our own independent grades
+    // (Binance actuals, NYC day) ride alongside his marks.
+    (function () {
+      var ld = state.longshot_daily || {};
+      var el = $('longshot');
+      if (!el) return;
+      var lines = [];
+      var coins = ['LTC', 'BTC'];
+      var any = false;
+      coins.forEach(function (coin) {
+        var c = (ld.calls || {})[coin];
+        if (!c) return;
+        any = true;
+        var his = coin === 'LTC'
+          ? ('his marks: top ' + (c.his_top_mark || '—') + ' · bottom ' + (c.his_bottom_mark || '—'))
+          : ('his mark: ' + (c.his_mark || '—'));
+        lines.push('<div class="longshot-line">📡 <b>' + coin + '</b> · call for <b>' +
+          esc(ld.banner_date_text || ld.call_date || '—') + '</b>' +
+          ' · TOP <b>$' + fmtPrice(c.top) + '</b> · BOTTOM <b>$' + fmtPrice(c.bottom) + '</b>' +
+          ' · ' + esc(his) + '</div>');
+        var g = (ld.grades || {})[coin];
+        if (g) {
+          lines.push('<div class="longshot-line">↳ our grade · ' + esc(g.call_date) +
+            ' · top <b>' + (g.top_hit ? 'HIT' : 'MISS') + '</b> · bottom <b>' +
+            (g.bottom_hit ? 'HIT' : 'MISS') + '</b>' +
+            ' · Binance actual ' + fmtPrice(g.actual_high) + ' / ' + fmtPrice(g.actual_low) + '</div>');
+        }
+      });
+      if (!any) {
+        el.innerHTML = '<div class="longshot-line">No daily call pulled yet.</div>';
+        return;
+      }
+      lines.push('<div class="longshot-line" style="border-left-color:var(--line)">Awareness only — never a gate, trigger, direction or sizing input on this desk. As of the last daily pull' +
+        (ld.pulled_at_utc ? ' · ' + esc(String(ld.pulled_at_utc).slice(0, 16).replace('T', ' ')) + ' UTC' : '') + '.</div>');
+      el.innerHTML = lines.join('');
+    })();
+
     // desk calls (Dani + Lexa, from state.desk_calls)
     function callLine(c) {
       var what;
