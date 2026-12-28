@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1798422848.4048243,
- "published_ts": 1798422849.7617857,
+ "engine_ts": 1798423150.8529956,
+ "published_ts": 1798423153.6631005,
  "prices": {
-  "LTC": 41.58,
-  "BTC": 48844.59,
-  "ETH": 1565.26,
-  "BNB": 462.3,
-  "SOL": 59.4
+  "LTC": 41.63,
+  "BTC": 48839.4,
+  "ETH": 1565.64,
+  "BNB": 462.2,
+  "SOL": 59.42
  },
  "price_timestamps": {
-  "LTC": 1798422848.4048243,
-  "BTC": 1798422848.4048243,
-  "ETH": 1798422848.4048243,
-  "BNB": 1798422848.4048243,
-  "SOL": 1798422848.4048243
+  "LTC": 1798423150.8529956,
+  "BTC": 1798423150.8529956,
+  "ETH": 1798423150.8529956,
+  "BNB": 1798423150.8529956,
+  "SOL": 1798423150.8529956
  },
- "price_ts": 1798422848.4048243,
+ "price_ts": 1798423150.8529956,
  "coins": [
   "LTC",
   "BTC",
@@ -38,7 +38,7 @@
   "green": {
    "realized": -10632,
    "open": 4,
-   "unrealized": -14139
+   "unrealized": -13195
   },
   "red": {
    "realized": 10196,
@@ -148,8 +148,8 @@
      "ref_price": 42.49,
      "carried_pnl": 0,
      "liq": 40.3655,
-     "upnl": -4283,
-     "pct": -42.8,
+     "upnl": -4048,
+     "pct": -40.5,
      "opened_at": 1798403499.004338,
      "segments": [
       {
@@ -811,8 +811,8 @@
      "ref_price": 41.85,
      "carried_pnl": 0,
      "liq": 39.7575,
-     "upnl": -1290,
-     "pct": -12.9,
+     "upnl": -1051,
+     "pct": -10.5,
      "opened_at": 1798417006.1778162,
      "segments": [
       {
@@ -1555,8 +1555,8 @@
      "ref_price": 42.49,
      "carried_pnl": 0,
      "liq": 40.3655,
-     "upnl": -4283,
-     "pct": -42.8,
+     "upnl": -4048,
+     "pct": -40.5,
      "opened_at": 1798403497.800401,
      "segments": [
       {
@@ -2038,8 +2038,8 @@
      "ref_price": 42.49,
      "carried_pnl": 0,
      "liq": 40.3655,
-     "upnl": -4283,
-     "pct": -42.8,
+     "upnl": -4048,
+     "pct": -40.5,
      "opened_at": 1798403496.5982134,
      "segments": [
       {
@@ -2525,8 +2525,8 @@
    "ref_price": 42.49,
    "carried_pnl": 0,
    "liq": 40.3655,
-   "upnl": -4283,
-   "pct": -42.8,
+   "upnl": -4048,
+   "pct": -40.5,
    "opened_at": 1798403499.004338,
    "segments": [
     {
@@ -2548,8 +2548,8 @@
    "ref_price": 41.85,
    "carried_pnl": 0,
    "liq": 39.7575,
-   "upnl": -1290,
-   "pct": -12.9,
+   "upnl": -1051,
+   "pct": -10.5,
    "opened_at": 1798417006.1778162,
    "segments": [
     {
@@ -2571,8 +2571,8 @@
    "ref_price": 42.49,
    "carried_pnl": 0,
    "liq": 40.3655,
-   "upnl": -4283,
-   "pct": -42.8,
+   "upnl": -4048,
+   "pct": -40.5,
    "opened_at": 1798403497.800401,
    "segments": [
     {
@@ -2594,8 +2594,8 @@
    "ref_price": 42.49,
    "carried_pnl": 0,
    "liq": 40.3655,
-   "upnl": -4283,
-   "pct": -42.8,
+   "upnl": -4048,
+   "pct": -40.5,
    "opened_at": 1798403496.5982134,
    "segments": [
     {
@@ -3025,6 +3025,48 @@
  ],
  "desk_calls": {
   "dani": [
+   {
+    "ts_utc": "2026-12-28T01:56:49Z",
+    "ts_mst": "2026-12-27 18:56 MST",
+    "agent": "dani",
+    "coin": "LTC",
+    "frame": "WEEK",
+    "kind": "temp_bottom",
+    "state": "REJECTING",
+    "level": 41.48,
+    "live": 41.6,
+    "detail": "inside: 3M flipped green tiny 0.01 after reds, no fresh low, live back inside +0.12; velocity: 3M PVC gap +0.01; WEEK+DAY+6H stacked bottom 41.48; DAY+6H red/red SHORT day - counter-direction long, quick vs points; BTC above its DAY/6H low, no BTC WEEK rejection. Q-state: P(long)=0.62/P(short)=0.38 phase 55deg TTL 1800s",
+    "qstate": {
+     "agent": "dani",
+     "subject": "LTC WEEK temp bottom 41.48, candle open 1798416000000",
+     "setup": "rejected-extreme-long",
+     "probabilities": {
+      "long": 0.62,
+      "short": 0.38
+     },
+     "proposed_side": "long",
+     "phase_deg": 55,
+     "evidence": [
+      "WEEK HA low 41.48 matches detector level; detector REJECTED (rejecting) event, live 41.60 back inside (+0.12 above level)",
+      "singularity: WEEK+DAY+6H all share HA low 41.48 (own Binance HA chains, 100 klines)",
+      "big-frame class E1: 0 pierces first in 3,268 extremes >=6H (DOCTRINE s28)",
+      "direction drill-down s22: MONTH red, WEEK forming green (HA 41.49->41.70), DAY red + 6H red = SHORT day - long is counter-direction, managed quick against points",
+      "inside/velocity: 3M PVC gap +0.01 (no downward velocity), latest 3M flipped green body 0.01 after reds, no fresh low beyond 41.48",
+      "wick grade SMALL: directional lower wick 3.05% of 0.41 range (detector, s28 E5 - grade only, never a trigger); fight-building FLAT (directional, detector)",
+      "maturity s28 E3: 6H and DAY flags false, count 0 - no mature-run flag",
+      "cross-coin: BTC live 48830.80 above its DAY/6H low 48750.00, WEEK low 48647.94 not at its WEEK bottom - no BTC WEEK rejection confirming"
+     ],
+     "entangled_with": [
+      "LTC<->BTC market-reference state",
+      "LTC WEEK level 41.48 <-> pressure at that level",
+      "call <-> any open position on CWL_DaniTrainee at that level"
+     ],
+     "collapse_trigger": "WEEK candle close, level pierced (>0.05% through 41.48), or REJECTED confirmed / close record on any fired trade",
+     "issued_at": "2026-12-27T18:56:49-07:00",
+     "ttl_seconds": 1800,
+     "weight": 1.0
+    }
+   },
    {
     "ts_utc": "2026-12-28T00:21:57Z",
     "ts_mst": "2026-12-27 17:21 MST",
@@ -4837,18 +4879,6 @@
     "level": 49944.57,
     "live": 49824.53,
     "detail": "inside: 1H greens stacking, last body 82.52 littler but still green, no rejection; velocity: 3M PVC gap +2.98; DAY+6H stacked top singularity; LTC also forming DAY+6H top"
-   },
-   {
-    "ts_utc": "2026-12-27T10:33:35.161632Z",
-    "ts_mst": "2026-12-27 03:33 MST",
-    "agent": "dani",
-    "coin": "BTC",
-    "frame": "6H",
-    "kind": "temp_top",
-    "state": "FORMING",
-    "level": 49944.57,
-    "live": 49824.53,
-    "detail": "inside: 1H greens stacking, last body 82.52 littler but still green, no rejection; velocity: 3M PVC gap +2.98; DAY+6H stacked top singularity; LTC also forming DAY+6H top"
    }
   ],
   "lexa": [
@@ -6061,7 +6091,7 @@
     }
    }
   ],
-  "updated": 1798422849.761801
+  "updated": 1798423153.663115
  },
  "thesis_groups": [
   {
@@ -6079,8 +6109,8 @@
      "side": "long",
      "entry": 42.49,
      "lev": 20,
-     "upnl": -4283,
-     "pct": -42.8,
+     "upnl": -4048,
+     "pct": -40.5,
      "carried_pnl": 0,
      "owner": false
     },
@@ -6092,8 +6122,8 @@
      "side": "long",
      "entry": 42.49,
      "lev": 20,
-     "upnl": -4283,
-     "pct": -42.8,
+     "upnl": -4048,
+     "pct": -40.5,
      "carried_pnl": 0,
      "owner": false
     },
@@ -6105,8 +6135,8 @@
      "side": "long",
      "entry": 41.85,
      "lev": 20,
-     "upnl": -1290,
-     "pct": -12.9,
+     "upnl": -1051,
+     "pct": -10.5,
      "carried_pnl": 0,
      "owner": false
     },
@@ -6118,8 +6148,8 @@
      "side": "long",
      "entry": 42.49,
      "lev": 20,
-     "upnl": -4283,
-     "pct": -42.8,
+     "upnl": -4048,
+     "pct": -40.5,
      "carried_pnl": 0,
      "owner": false
     }
@@ -6132,17 +6162,17 @@
    ],
    "leg_count": 4,
    "book_count": 4,
-   "combined_upnl": -14139,
+   "combined_upnl": -13195,
    "combined_margin_sats": 40000,
    "worst_leg": {
     "player": "AstraTrainee",
     "display": "AstraTrainee",
     "position_id": "P000030",
-    "pct": -42.8,
-    "upnl": -4283
+    "pct": -40.5,
+    "upnl": -4048
    },
    "has_owner_leg": false
   }
  ],
- "exposure_ts": 1798422845.6296165
+ "exposure_ts": 1798423146.2067225
 }
