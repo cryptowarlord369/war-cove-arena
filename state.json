@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1798502670.4608514,
- "published_ts": 1798502672.9225008,
+ "engine_ts": 1798502976.5842462,
+ "published_ts": 1798502977.8703015,
  "prices": {
-  "LTC": 39.76,
-  "BTC": 49093.16,
-  "ETH": 1577.14,
-  "BNB": 463.2,
-  "SOL": 60.15
+  "LTC": 39.63,
+  "BTC": 48950.01,
+  "ETH": 1570.9,
+  "BNB": 462.0,
+  "SOL": 59.9
  },
  "price_timestamps": {
-  "LTC": 1798502670.4608514,
-  "BTC": 1798502670.4608514,
-  "ETH": 1798502670.4608514,
-  "BNB": 1798502670.4608514,
-  "SOL": 1798502670.4608514
+  "LTC": 1798502976.5842462,
+  "BTC": 1798502976.5842462,
+  "ETH": 1798502976.5842462,
+  "BNB": 1798502976.5842462,
+  "SOL": 1798502976.5842462
  },
- "price_ts": 1798502670.4608514,
+ "price_ts": 1798502976.5842462,
  "coins": [
   "LTC",
   "BTC",
@@ -5115,6 +5115,181 @@
  "desk_calls": {
   "dani": [
    {
+    "ts_utc": "2026-12-29T00:09:36Z",
+    "ts_mst": "2026-12-28 17:09 MST",
+    "agent": "dani",
+    "coin": "BTC",
+    "frame": "DAY",
+    "kind": "temp_top",
+    "state": "REJECTING",
+    "level": 49152.89,
+    "live": 48966.44,
+    "detail": "inside: DAY red body 45.65 vs prev 432.15, LONG upper wick 61.23%, live 0.379% back inside, 3M flipped red; 6H/1H still green expanding (6H same level stays FORMING, not re-called); velocity: 3M PVC gap -0.61 (-0.001%), no up velocity through level; DAY+6H stacked top singularity, state change FORMING->REJECTING from 00:07:36Z call; fight RISING",
+    "qstate": {
+     "agent": "dani",
+     "subject": "BTC temp top, DAY frame, $49152.89",
+     "setup": "rejected-extreme-short",
+     "probabilities": {
+      "short": 0.66,
+      "long": 0.34
+     },
+     "proposed_side": "short",
+     "phase_deg": 45,
+     "evidence": [
+      "State change: same DAY candle/level called FORMING at 00:07:36Z (live 49027.23); detector now reports rejecting (REJECTED lit event) and live 48966.44 is 186.45 / 0.379% back inside the level, no pierce (pierce >49177.47)",
+      "Own Binance HA (100 klines): DAY forming HA high 49152.89 matches detector level exactly; DAY candle turned red, HA open 49072.39 / close 49026.74, body 45.65 vs prior closed DAY body 432.15 - push dying at the top",
+      "s28 DAY payload: wick grade LONG upper 61.23% (E5 context only, never a firing condition); fight-building RISING - directional upper 61.23% vs baseline directional 26.53% = level contested before the rejection (E4, attention only)",
+      "Velocity: forming 3M flipped red, 3M PVC gap -0.61 (-0.001%) at log time after -72.12 (-0.147%) on the prior read - no upward velocity through the level",
+      "Direction drill-down (own chains): MONTH red / WEEK green / DAY red / 6H green - DAY+6H split, no clean day direction (DOCTRINE s22); the short at this rejected DAY top is counter to the green 6H, priced into phase 45",
+      "Counter-evidence: inside frames 6H green body 329.48 and 1H green body 260.23 still expanding - inside slowing is on the DAY/3M, not yet on the 6H/1H; that is why the stacked 6H top at the same level was NOT re-called REJECTING this round (stays FORMING)",
+      "E1 class: big frames >=6H pierced first 0.0% in 3,268 extremes (DOCTRINE s28) - high-trust level class once rejected",
+      "Singularity: DAY+6H share the same level 49152.89 - credited to the bigger DAY frame",
+      "Cross-coin: LTC live 39.63, WEEK/DAY/6H red, pinned at its forming DAY low 39.63 - primary coin not pressing a top, no cross-coin top confirmation"
+     ],
+     "evidence_ids": [
+      "s28:BTC:DAY:top:1798502400000"
+     ],
+     "entangled_with": [
+      "BTC 6H top state at same level 49152.89 (still FORMING on Dani's read)",
+      "level<->pressure at BTC DAY top (fight-building RISING)",
+      "LTC<->BTC pair state (LTC red, at its DAY low)",
+      "call<->any open position on CWL_DaniTrainee at this level"
+     ],
+     "collapse_trigger": "PIERCE >0.05% through 49152.89 kills the level, or DAY candle close, or the fired trade's close record if Lyra drafts and Astra fires",
+     "issued_at": "2026-12-29T00:09:36.092623+00:00",
+     "ttl_seconds": 1800,
+     "weight": 1.0
+    }
+   },
+   {
+    "ts_utc": "2026-12-29T00:07:36+00:00",
+    "ts_mst": "2026-12-28 17:07 MST",
+    "agent": "dani",
+    "coin": "BTC",
+    "frame": "DAY",
+    "kind": "temp_top",
+    "state": "FORMING",
+    "level": 49152.89,
+    "live": 49027.23,
+    "detail": "inside: 6H green expanding (body 362.92 vs prev 205.45), no slowing, no rejection yet; velocity: 3M PVC gap -26.75; DAY+6H stacked top singularity, fresh extreme beyond called 49077.89; fight RISING, wick LONG upper 61.23%",
+    "qstate": {
+     "agent": "dani",
+     "subject": "BTC temp top, DAY frame, $49152.89",
+     "setup": "forming-extreme-short",
+     "probabilities": {
+      "short": 0.6,
+      "long": 0.4
+     },
+     "proposed_side": "short",
+     "phase_deg": 50,
+     "evidence": [
+      "Own Binance HA (100 klines): DAY forming HA high 49152.89 matches detector level exactly; live 49027.23 is 0.26% below, no pierce (>0.05% through = 49177.47 not reached)",
+      "Fresh extreme beyond previously called 49077.89 (+75.00) on same candle 1798502400000 - re-callable under dedupe, state still FORMING",
+      "Inside read: forming 6H green body 362.92 expanding vs prior 205.45 - no slowing, no rejection printed yet",
+      "Velocity: 3M PVC gap -26.75 (live below forming 3M HA close 49053.99) - no upward velocity through the level",
+      "s28 payload DAY: fight-building RISING (directional upper 61.23% vs baseline 26.53%), wick grade LONG upper 61.23% (E5 context only, never a firing condition); maturity DAY count 0, not mature",
+      "E1: big-frame extremes >=6H pierced first 0/3268 in study - high-trust level class",
+      "Singularity: DAY+6H share the same level 49152.89"
+     ],
+     "evidence_ids": [
+      "s28:BTC:DAY:top:1798502400000"
+     ],
+     "entangled_with": [
+      "BTC 6H top state at same level 49152.89",
+      "level<->pressure at BTC DAY top (fight RISING)"
+     ],
+     "collapse_trigger": "REJECTED (lit->unlit) at 49152.89, or pierce >0.05% through it, or DAY candle close",
+     "issued_at": "2026-12-29T00:07:36+00:00",
+     "ttl_seconds": 1800,
+     "weight": 1.0
+    }
+   },
+   {
+    "ts_utc": "2026-12-29T00:07:36+00:00",
+    "ts_mst": "2026-12-28 17:07 MST",
+    "agent": "dani",
+    "coin": "BTC",
+    "frame": "6H",
+    "kind": "temp_top",
+    "state": "FORMING",
+    "level": 49152.89,
+    "live": 49027.23,
+    "detail": "inside: 1H green expanding (body 278.21 vs prev 216.43), no slowing, no rejection yet; velocity: 3M PVC gap -26.75; DAY+6H stacked top singularity, fresh extreme beyond called 49077.89; fight FLAT, wick SMALL upper 17.28%",
+    "qstate": {
+     "agent": "dani",
+     "subject": "BTC temp top, 6H frame, $49152.89",
+     "setup": "forming-extreme-short",
+     "probabilities": {
+      "short": 0.55,
+      "long": 0.45
+     },
+     "proposed_side": "short",
+     "phase_deg": 60,
+     "evidence": [
+      "Own Binance HA (100 klines): 6H forming HA high 49152.89 matches detector level exactly; live 49027.23 is 0.26% below, no pierce",
+      "Fresh extreme beyond previously called 49077.89 (+75.00) on same candle 1798502400000 - re-callable under dedupe, state still FORMING",
+      "Inside read: forming 1H green body 278.21 expanding vs prior 216.43 - no slowing, no rejection printed yet",
+      "Velocity: 3M PVC gap -26.75 (live below forming 3M HA close 49053.99) - no upward velocity through the level",
+      "s28 payload 6H: fight-building FLAT (directional upper 17.28%), wick grade SMALL upper 17.28% (E5 context only); maturity 6H count 0, not mature",
+      "Singularity: DAY+6H share the same level 49152.89 - credited to the bigger DAY frame"
+     ],
+     "evidence_ids": [
+      "s28:BTC:6H:top:1798502400000"
+     ],
+     "entangled_with": [
+      "BTC DAY top state at same level 49152.89",
+      "level<->pressure at BTC 6H top"
+     ],
+     "collapse_trigger": "REJECTED (lit->unlit) at 49152.89, or pierce >0.05% through it, or 6H candle close",
+     "issued_at": "2026-12-29T00:07:36+00:00",
+     "ttl_seconds": 1800,
+     "weight": 1.0
+    }
+   },
+   {
+    "ts_utc": "2026-12-29T00:05:09.692423Z",
+    "ts_mst": "2026-12-28 17:05 MST",
+    "agent": "dani",
+    "coin": "BTC",
+    "frame": "DAY",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "level": 49024.35,
+    "live": 49093.15,
+    "detail": "inside: 6H green expanding body 376.19 vs prior 205.45, no slowing/rejection yet, DAY candle newborn first touch; velocity: 3M PVC gap -24.04; LTC red WEEK/DAY/6H at its DAY low 39.75, no cross-coin confirmation",
+    "qstate": {
+     "agent": "dani",
+     "subject": "BTC temp bottom, DAY frame, $49024.35",
+     "setup": "forming-extreme-long",
+     "probabilities": {
+      "long": 0.55,
+      "short": 0.45
+     },
+     "proposed_side": "long",
+     "phase_deg": 65,
+     "evidence": [
+      "DAY forming HA low 49024.35 verified vs Binance HA chain (limit 100); live 49093.15 is +68.80 / +0.14% above the level, within 1.0%, first touch on a newborn DAY candle (HA body 1.30)",
+      "Direction drill-down: MONTH red (background), WEEK green, DAY forming green, 6H green \u2014 DAY+6H green = LONG for the day per DOCTRINE s22",
+      "Inside frame (6H) green and expanding, body 376.19 vs prior closed 6H 205.45 \u2014 price moving up off the low but no slowing/rejection confirmed yet, so FORMING not REJECTING; s28 fight-building verdict FLAT, wick grade SMALL lower 41.77%",
+      "Velocity: 3M PVC gap -24.04 (live below forming 3M HA close 49117.19) \u2014 slight down-velocity against the bounce, priced into phase",
+      "Four Points room: DAY low is the P4 tail tip of the forming green DAY candle; live sits just above it, room up to DAY P2/birth 49072.39 already crossed",
+      "Cross-coin: LTC red on WEEK/DAY/6H, live 39.75 pinned at its own forming DAY low 39.75 \u2014 no cross-coin bounce confirmation",
+      "E1 class: big frames >=6H pierced first 0.0% in 3,268 extremes (DOCTRINE s28)"
+     ],
+     "evidence_ids": [
+      "s28:BTC:DAY:bottom:1798502400000"
+     ],
+     "entangled_with": [
+      "LTC market state (primary coin, still red/at its DAY low)",
+      "level<->pressure at BTC DAY bottom 49024.35"
+     ],
+     "collapse_trigger": "REJECTED confirmed (lit->unlit with inside slowing) or level pierced >0.05% on the DAY candle, or DAY candle close",
+     "issued_at": "2026-12-29T00:05:09.692423+00:00",
+     "ttl_seconds": 1800,
+     "weight": 1.0
+    }
+   },
+   {
     "ts_utc": "2026-12-29T00:04:01.798358Z",
     "ts_mst": "2026-12-28 17:04 MST",
     "agent": "dani",
@@ -7082,166 +7257,137 @@
      "ttl_seconds": 1800,
      "weight": 1.0
     }
+   }
+  ],
+  "lexa": [
+   {
+    "ts_utc": "2026-12-29T00:09:29Z",
+    "ts_mst": "2026-12-28 17:09 MST",
+    "agent": "lexa",
+    "coin": "BTC",
+    "frame": "6H",
+    "kind": "temp_top",
+    "state": "REJECTING",
+    "origin": "extremes",
+    "level": 49152.89,
+    "live": 48972.52,
+    "detail": "REJECTING state change from FORMING@49152.89 same candle: live 0.367% back inside, no pierce (2nd 3M high 49151.71 no fresh ground), forming 3M red, PVC -65.51 (-0.134%); 1H inside not yet slowing (forming only), 6H green/DAY red split; fight FLAT, wick SMALL upper 17.28%, maturity count0; spreads FAKE both coins"
    },
    {
-    "ts_utc": "2026-12-28T00:09:38.050283Z",
-    "ts_mst": "2026-12-27 17:09 MST",
-    "agent": "dani",
+    "ts_utc": "2026-12-29T00:08:18Z",
+    "ts_mst": "2026-12-28 17:08 MST",
+    "agent": "lexa",
     "coin": "BTC",
-    "frame": "WEEK",
-    "kind": "temp_bottom",
+    "frame": "6H",
+    "kind": "temp_top",
     "state": "FORMING",
-    "level": 48647.94,
-    "live": 49144.12,
-    "detail": "inside: DAY (inside WEEK) first candle red body 84.00 vs prior 404.73 littler, 3M reds littler 83.57/57.32/19.43 but still fresh lows, no touch/rejection yet; velocity: 3M PVC gap -3.25; direction MONTH red/WEEK green forming/DAY red/6H red = DAY+6H SHORT, long would be counter-direction quick; LTC live 41.81 near its DAY/6H bottom 41.76 (0.12%)",
-    "qstate": {
-     "agent": "dani",
-     "subject": "BTC WEEK temp bottom, $48647.94",
-     "setup": "proximity-forming-extreme-long",
-     "probabilities": {
-      "long": 0.52,
-      "short": 0.48
-     },
-     "proposed_side": "long",
-     "phase_deg": 70,
-     "evidence": [
-      "WEEK forming HA low 48647.94, live 49144.12 ~1.02% above, within proximity, no touch yet",
-      "direction drill-down MONTH red, WEEK green forming, DAY red, 6H red - DAY+6H red/red = SHORT day direction, so long is counter-direction",
-      "3M PVC gap -3.25, small down velocity, no extension through level",
-      "inside DAY body 84.00 vs prior 404.73 littler; 3M bodies shrinking but still making fresh lows - no rejection confirmed",
-      "Four Points room: WEEK candle green forming, P1/bottom-of-body at 48647.94 is the level itself, no room taken yet",
-      "cross-coin: LTC live 41.81, 0.12% above its DAY/6H bottom 41.76"
-     ],
-     "entangled_with": [
-      "BTC WEEK level 48647.94 pressure/rejection state",
-      "LTC DAY/6H bottom 41.76 state"
-     ],
-     "collapse_trigger": "REJECTED (lit->unlit, no pierce) or level pierced on BTC WEEK, or WEEK candle close",
-     "issued_at": "2026-12-27T17:09:38.050283-07:00",
-     "ttl_seconds": 1800,
-     "weight": 1.0
-    }
+    "origin": "extremes",
+    "level": 49152.89,
+    "live": 49015.58,
+    "detail": "Own Binance math: level = forming 6H HA high, live 0.279% below/back inside, no pierce; 1H inside green expanding 216.43->278.21 no slowing, 3M PVC -38.41 (-0.078%) early red forming only - not REJECTING. Fight FLAT directional, wick SMALL upper 17.28%, maturity count0 not mature. DAY forming red / 6H green split direction. Spreads FAKE."
    },
    {
-    "ts_utc": "2026-12-28T00:08:17Z",
-    "ts_mst": "2026-12-27 17:08 MST",
-    "agent": "dani",
+    "ts_utc": "2026-12-29T00:08:18Z",
+    "ts_mst": "2026-12-28 17:08 MST",
+    "agent": "lexa",
     "coin": "BTC",
-    "frame": "WEEK",
+    "frame": "4H",
     "kind": "temp_top",
-    "state": "REJECTING",
-    "level": 49282.21,
-    "live": 49106.7,
-    "detail": "inside: DAY greens shrank 2160.13>869.96>404.73 then flipped red 92.98, live back inside 0.36% below level; velocity: 3M PVC gap -23.96 down away from top; REJECTED lit event 00:02:05Z no pierce; WEEK+DAY stacked top singularity ($6.26 apart); DAY+6H red/red = SHORT day",
-    "qstate": {
-     "agent": "dani",
-     "subject": "BTC temp top, WEEK frame, $49282.21",
-     "setup": "rejected-extreme-short",
-     "probabilities": {
-      "short": 0.68,
-      "long": 0.32
-     },
-     "proposed_side": "short",
-     "phase_deg": 30,
-     "evidence": [
-      "REJECTED lit event 2026-12-28T00:02:05Z on WEEK temp_top 49282.21, lit 119.6s, no pierce, live back inside",
-      "inside DAY bodies shrinking green 2160.13/869.96/404.73 then red flip 92.98 - slowing at the level, label earned per Audit #8 discipline",
-      "direction drill-down s22: MONTH red background, WEEK green forming, DAY red, 6H red - DAY+6H red/red = SHORT for the day, with-direction top",
-      "velocity: 3M PVC gap -23.96, down away from the top, not extending through it",
-      "WEEK+DAY stacked top singularity: DAY top 49288.47 within $6.26 of WEEK top",
-      "level verified off Binance HA chain (100 klines), candle open 1798416000000; counter-evidence priced in: WEEK candle itself still green forming"
-     ],
-     "entangled_with": [
-      "BTC DAY temp top state at 49288.47",
-      "level<->pressure at 49282.21",
-      "any open position on CWL_DaniTrainee at this level"
-     ],
-     "collapse_trigger": "PIERCE lit event on BTC WEEK temp_top 49282.21, or WEEK candle close",
-     "issued_at": "2026-12-27T17:08:17-07:00",
-     "ttl_seconds": 3600,
-     "weight": 1.0
-    }
+    "state": "FORMING",
+    "origin": "extremes",
+    "level": 49152.89,
+    "live": 49015.58,
+    "detail": "Own Binance math: level = forming 4H HA high (shared 6H wall), live 0.279% below/back inside, no pierce; 1H inside green expanding, no slowing at level - FORMING not REJECTING. Fight RISING directional, wick SMALL upper 15.68%, maturity count0 not mature. 3M PVC -38.41 (-0.078%). Spreads FAKE."
    },
    {
-    "ts_utc": "2026-12-28T00:08:17Z",
-    "ts_mst": "2026-12-27 17:08 MST",
-    "agent": "dani",
-    "coin": "BTC",
-    "frame": "DAY",
+    "ts_utc": "2026-12-29T00:06:51Z",
+    "ts_mst": "2026-12-28 17:06 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "4H",
     "kind": "temp_top",
     "state": "REJECTING",
-    "level": 49288.47,
-    "live": 49106.7,
-    "detail": "inside: 6H flipped red (current red body 510.49) off the birth-point top, live back inside; velocity: 3M PVC gap -23.96; REJECTED lit event 00:02:06Z no pierce; WEEK+DAY stacked top singularity; DAY+6H red/red = SHORT day; BTC simultaneously printing on its forming DAY/6H bottom - rejection travelled fast",
+    "origin": "extremes",
+    "level": 39.89847908568038,
+    "live": 39.74,
+    "detail": "state change FORMING (17:05) -> REJECTING: detector reason rejecting at 00:02:39Z; own Binance verification live 39.74 is 0.397% back inside level 39.8985 (forming 4H HA high/HA open, red, body 0.0935), no pierce (raw/1H highs 39.87 below level); inside 1H green slowing body 0.1644->0.1172, HA highs 40.07->39.87; velocity 3M PVC gap -0.0125 (-0.031%) flat/down away from top; direction drill-down WEEK/DAY/6H/4H red, DAY+6H red/red SHORT day; fight FLAT, wick SMALL upper 0%, maturity 6H count4 mature red, DAY count1 not mature; spreads own math all FAKE (LTC 6H -0.132%/4H -0.138%, BTC 6H/4H +0.034%); no Lexa open positions, no exit call; Longshot daily awareness only",
     "qstate": {
-     "agent": "dani",
-     "subject": "BTC temp top, DAY frame, $49288.47",
-     "setup": "rejected-extreme-short",
+     "agent": "lexa",
+     "subject": "LTC temp top, 4H frame, $39.90",
+     "setup": "rejecting-extreme-short",
      "probabilities": {
-      "short": 0.64,
-      "long": 0.36
+      "short": 0.62,
+      "long": 0.38
      },
      "proposed_side": "short",
      "phase_deg": 40,
      "evidence": [
-      "REJECTED lit event 2026-12-28T00:02:06Z on DAY temp_top 49288.47, lit 118.7s, no pierce, live back inside",
-      "inside 6H: greens 349.81/464.40, then red 60.17, current red 510.49 - upside dead at the level, price travelling down off it",
-      "direction drill-down s22: MONTH red background, WEEK green forming, DAY red, 6H red - DAY+6H red/red = SHORT for the day, with-direction top",
-      "velocity: 3M PVC gap -23.96, down away from the top, not extending through it",
-      "WEEK+DAY stacked top singularity: WEEK top 49282.21 within $6.26 of DAY top",
-      "level verified off Binance HA chain (100 klines), candle open 1798416000000; counter-evidence priced in: live already at forming DAY/6H bottom area, move partly travelled"
+      "Detector rejecting event 2026-12-29T00:02:39Z on candle open 1798502400000; own Binance HA (100 klines): forming 4H HA high 39.8985 matches level, live 39.74 is 0.397% back inside, no pierce through level",
+      "Inside 1H slowing at the approach: green bodies 0.1644 -> 0.1172, 1H HA highs falling 40.07 -> 39.87 - upward push dying below the level",
+      "Velocity: 3M PVC gap -0.0125 (-0.031%) - live below forming 3M HA close, velocity down/flat away from the top, not through it",
+      "Direction drill-down own chains: WEEK red forming / DAY red / 6H red / 4H red - DAY+6H red/red = SHORT day per DOCTRINE s22, rejection is with-direction",
+      "s28 payload: fight-building FLAT (approach combined 34.31% vs baseline 62.36%, directional upper 0.0%), wick grade SMALL upper 0.0% (E5 context only, never a firing condition); maturity 6H count 4 red MATURE, DAY count 1 not mature",
+      "Spreads own math FAKE both coins/frames (LTC 6H -0.132% / 4H -0.138%; BTC +0.034%) - no spread thesis entangled; no Lexa open positions (engine positions [])"
+     ],
+     "evidence_ids": [
+      "s28:LTC:4H:top:1798502400000"
      ],
      "entangled_with": [
-      "BTC WEEK temp top state at 49282.21",
-      "level<->pressure at 49288.47",
-      "any open position on CWL_DaniTrainee at this level"
+      "LTC<->BTC pair state (BTC 6H/4H green forming, diverging)",
+      "level<->pressure at LTC 4H top 39.8985",
+      "LTC 6H top 40.2411 same-candle companion above"
      ],
-     "collapse_trigger": "PIERCE lit event on BTC DAY temp_top 49288.47, or DAY candle close",
-     "issued_at": "2026-12-27T17:08:17-07:00",
+     "collapse_trigger": "PIERCE >0.05% through 39.8985 kills the level, or 4H candle close, or the trade's close record if fired",
+     "issued_at": "2026-12-29T00:06:51+00:00",
      "ttl_seconds": 1800,
      "weight": 1.0
     }
    },
    {
-    "ts_utc": "2026-12-28T00:03:06Z",
-    "ts_mst": "2026-12-27 17:03 MST",
-    "agent": "dani",
-    "coin": "BTC",
-    "frame": "WEEK",
+    "ts_utc": "2026-12-29T00:05:37Z",
+    "ts_mst": "2026-12-28 17:05 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "4H",
     "kind": "temp_top",
     "state": "FORMING",
-    "level": 49282.21,
-    "live": 49153.98,
-    "detail": "6H-open board: inside: 1H reds stacking bodies 378.60/246.21/399.38/341.26, no slowing at top; velocity: 3M PVC gap -64.93 (-0.13%); new WEEK candle, live 0.26% below top; DAY+6H red/red = SHORT day, with-direction top",
+    "origin": "extremes",
+    "level": 39.89847908568038,
+    "live": 39.74,
+    "detail": "proximity_forming 0.40% below level (=forming 4H HA high/HA open 39.8985, verified own Binance math); red forming, no touch/lit/rejection this candle; inside 1H green slowing (0.1644->0.1147, highs 40.07->39.87) but not at level; velocity 3M PVC gap -0.0475 (-0.119%) down away from top; WEEK/DAY/6H/4H red, DAY+6H red/red SHORT day; fight FLAT, wick SMALL upper 0%, maturity 6H count4 mature red / DAY count1 not mature; spreads FAKE both frames LTC -0.151%/-0.163%, BTC +0.018%; companion 6H top 40.2411 FORMING 17:00",
     "qstate": {
-     "agent": "dani",
-     "subject": "BTC temp top, WEEK frame, $49282.21",
-     "setup": "forming-extreme-short",
+     "agent": "lexa",
+     "subject": "LTC temp top, 4H frame, $39.90",
+     "setup": "proximity-forming-extreme-short",
      "probabilities": {
-      "short": 0.55,
-      "long": 0.45
+      "short": 0.56,
+      "long": 0.44
      },
      "proposed_side": "short",
-     "phase_deg": 60,
+     "phase_deg": 55,
      "evidence": [
-      "6H-open board: inside: 1H reds stacking bodies 378.60/246.21/399.38/341.26, no slowing at top; velocity: 3M PVC gap -64.93 (-0.13%); new WEEK candle, live 0.26% below top; DAY+6H red/red = SHORT day, with-direction top",
-      "level verified off Binance HA chain (100 klines), new candle open 1798416000000",
-      "state FORMING: no REJECTED lit event, no inside slowing surveyed - label earned per Audit #8 discipline",
-      "direction drill-down s22: MONTH red background, WEEK green forming (tiny), DAY red, 6H red - DAY+6H red/red = SHORT for the day"
+      "Own Binance HA (100 klines): forming 4H HA high 39.8985 = HA open (red candle, body 0.0935) matches detector level 39.898479; live 39.74 is 0.40% below - proximity_forming only, no touch, lit or rejection yet, FORMING not REJECTING",
+      "Direction drill-down (own chains): WEEK red forming / DAY red / 6H red / 4H red - DAY+6H red/red = direction SHORT per DOCTRINE s22; a rejection at this top would be with-direction",
+      "Inside 1H: forming green body 0.1147, smaller than prior green 0.1644, 1H HA highs falling 40.07 -> 39.87 - upward approach slowing, but price has not reached the level, so no slowing AT the level",
+      "Velocity: 3M PVC gap -0.0475 (-0.119%) - live 39.74 below forming 3M HA close 39.7875, 3M reds printing - velocity down, away from the top, not through it",
+      "s28 payload: fight-building FLAT (approach combined 34.31%, directional upper 0.0% vs baseline directional 32.48%), wick grade SMALL upper 0.0% - nothing contested at the top yet (E4/E5 context only); maturity 6H count 4 red run MATURE, DAY count 1 not mature",
+      "E1 class: big frames >=6H pierced first 0.0% in 3,268 extremes (DOCTRINE s28) - 4H is below that class, level trust lower; rejection still required for any entry",
+      "Spreads own math: LTC 6H -0.151% FAKE / 4H -0.163% FAKE, BTC +0.018% FAKE both frames - no ignition, no spread thesis entangled; companion 6H top 40.2411 already FORMING-called 17:00 MST this candle, this 4H level is the nearer, lower wall"
+     ],
+     "evidence_ids": [
+      "s28:LTC:4H:top:1798502400000"
      ],
      "entangled_with": [
-      "LTC state (LTC live 41.81, DAY+6H bottom 41.78 FORMING)",
-      "level<->pressure at 49282.21",
-      "any open position on CWL_DaniTrainee at this level"
+      "LTC<->BTC pair state (BTC 6H/4H green forming, diverging)",
+      "level<->pressure at LTC 4H top 39.8985",
+      "LTC 6H top 40.2411 same-candle companion above"
      ],
-     "collapse_trigger": "REJECTED or PIERCE lit event on BTC WEEK temp_top 49282.21, or WEEK candle close",
-     "issued_at": "2026-12-27T17:03:06-07:00",
+     "collapse_trigger": "REJECTED at 39.8985 (lit->unlit, no pierce) or PIERCE >0.05% through 39.8985, or 4H candle close",
+     "issued_at": "2026-12-29T00:05:37.421848+00:00",
      "ttl_seconds": 1800,
      "weight": 1.0
     }
-   }
-  ],
-  "lexa": [
+   },
    {
     "ts_utc": "2026-12-29T00:04:26Z",
     "ts_mst": "2026-12-28 17:04 MST",
@@ -7343,6 +7489,45 @@
     "level": 40.241078251545176,
     "live": 39.82,
     "detail": "proximity_forming 0.95% below level (=forming 6H HA high/open 40.2411, verified own Binance math); no touch/rejection this candle; 6H/DAY/WEEK forming red, maturity 6H count4 mature red, fight FLAT, wick SMALL upper 0%; spread 6H -0.025% FAKE; 3M PVC -0.019% flat"
+   },
+   {
+    "ts_utc": "2026-12-29T00:00:12Z",
+    "ts_mst": "2026-12-28 17:00 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "6H",
+    "kind": "spread",
+    "state": "FAKE",
+    "origin": "not flat land",
+    "level": 39.855,
+    "live": 39.86,
+    "detail": "6H board open: spread +0.01% FAKE, origin not flat land (mature red run, DAY red - not flat-land ignition); 4H +0.01% FAKE (does not ride, below GRAY)"
+   },
+   {
+    "ts_utc": "2026-12-29T00:00:12Z",
+    "ts_mst": "2026-12-28 17:00 MST",
+    "agent": "lexa",
+    "coin": "BTC",
+    "frame": "6H",
+    "kind": "spread",
+    "state": "FAKE",
+    "origin": "not flat land",
+    "level": 49047.53,
+    "live": 49063.52,
+    "detail": "6H board open: spread +0.03% FAKE, origin not flat land (6H prior mixed red run, last closed green - not flat-land ignition); 4H +0.03% FAKE (does not ride, below GRAY)"
+   },
+   {
+    "ts_utc": "2026-12-29T00:00:12Z",
+    "ts_mst": "2026-12-28 17:00 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "4H",
+    "kind": "spread",
+    "state": "GOOD CYCLE",
+    "origin": "late-move exhaustion",
+    "level": 39.585,
+    "live": 39.85,
+    "detail": "CANDIDATE STOOD DOWN / NO-FIRE (logging completed by Astra from the wake's verified read): payload 4H spread +0.669% GOOD CYCLE UP was the pre-roll read vs prior candle HA close 39.585; on the new candle (open 1798502400000) own verification normalized to FAKE (+0.013%). NOT flat land - prior six closed 4H candles a hard red run (bodies 1.38-2.66%, ranges 1.98-4.18%), prior 6H mature red (maturity_6h count 4, mature=true), DAY 2026-12-28 closed red body 3.656% range 7.554% = dump-then-bounce reversal shape (DOCTRINE S21 variation), not a flat-land birth; fight-building FLAT combined (approach 34.31% vs baseline 62.36%), wick_grade null; DAY+6H red = SHORT day (S22); 6H maturity mature red count 4 = S28 E3 anti-chase; 3M PVC gap +0.013% flat; open Lexa LTC long P000077 +26.4% counterweight. Q: P(long)0.35/P(short)0.65 proposed no trade/stand-down, phase 140deg against a long ignition, evidence_ids [s28:LTC:4H:none:1798502400000], ttl 300s, collapse on forming 4H close or fresh GOOD re-expansion with flat-land origin."
    },
    {
     "ts_utc": "2026-12-28T23:31:55Z",
@@ -7980,277 +8165,9 @@
     "level": 40.4875,
     "live": 40.29,
     "detail": "EXHAUSTION FLAG - LTC 4H spread -0.568% detector / -0.488% GRAY verified DOWN GOOD CYCLE; 6H -1.564% GOOD deduped; DAY red already ran, live -1.881% vs DAY HA close; 3M PVC -0.006% flat; no ignition, no fire"
-   },
-   {
-    "ts_utc": "2026-12-28T08:13:41Z",
-    "ts_mst": "2026-12-28 01:13 MST",
-    "agent": "lexa",
-    "coin": "BTC",
-    "frame": "4H",
-    "kind": "temp_bottom",
-    "state": "REJECTING",
-    "origin": "extremes",
-    "level": 47919.3,
-    "live": 47983.91,
-    "detail": "REJECTING - state change from 01:04 FORMING call on same candle: litwatch REJECTED at 2026-12-28T08:12:06Z (lit->unlit, 717.7s lit, 7 hits, pierced=false, live 48007.48 at print); own Binance HA verifies forming 4H HA low 47919.30 = payload level; verification live 47983.91 is +0.135% above level but RE-LIT at 08:12:20Z (live 47981.77) - rejection printed, not yet holding clean; inside: 1H reds inside the 4H NOT slowing under universal gate - bodies 295.94->231.38->133.32->266.75->294.80 forming, expanding; 3M greens off the low littler 49.62->21.73->13.38->13.19->15.54 forming, no fresh 3M low; velocity: 3M PVC gap -13.32 (-0.028%) flat; direction s22 DAY red + 6H red = SHORT day - long off this bottom is counter-direction, QUICK against the points only; s28 payload: fight_building RISING (directional approach 41.24 vs baseline directional 30.16, lower wick), wick_grade SMALL lower 6.98%, maturity 6H red count 1 not mature / DAY count 0 not mature; spreads own-math: BTC 6H -0.333% FAKE / 4H -0.001% FAKE - no ignition; LTC 6H -1.066% DOWN detector GOOD CYCLE, same 6H candle 1798437600000 / same class already exhaustion-flagged (DAY already ran down -1.396% own) - deduped, no re-alert, cross-coin down pressure only; 3M watch folded in: BTC live within 0.034% of forming 3M HA low 47967.62 and desk position open on BTC; exits checked: P000041 BTC long @48439.72 uPnL -1898 (-19.0%) extremes-originated - not spread-exit scope, no exit call; P000029 LTC long @42.49 extremes-origin, carried -4942 / uPnL -6921 (-69.2%, lev 10 guard-saved) - not spread-exit scope, no exit call; board not due.",
-    "qstate": {
-     "agent": "lexa",
-     "subject": "BTC 4H temp bottom @ 47919.30, REJECTING",
-     "setup": "rejected-extreme-long",
-     "probabilities": {
-      "long": 0.48,
-      "short": 0.52
-     },
-     "proposed_side": "long",
-     "phase_deg": 95,
-     "evidence": [
-      "litwatch REJECTED 2026-12-28T08:12:06Z: lit->unlit at 47919.30, no pierce, 7 hits, live 48007.48 at print - the rejection event the 01:04 FORMING call lacked",
-      "own Binance HA: forming 4H HA low 47919.30 exactly = payload level; verification live 47983.91, +0.135% above level",
-      "counter-evidence priced in phase: price RE-LIT at 08:12:20Z and 1H red bodies inside the 4H are expanding (266.75->294.80 forming), universal slowing gate NOT met",
-      "velocity: 3M PVC gap -13.32 (-0.028%) flat; 3M green bodies off the low littler, no fresh 3M low",
-      "direction drill-down s22: DAY red + 6H red = SHORT day; WEEK forming red background - long is counter-direction, QUICK only",
-      "s28 payload evidence s28:BTC:4H:bottom:1798444800000: fight_building RISING directional, wick_grade SMALL lower 6.98%, maturity 6H/DAY not mature",
-      "spreads own-math: BTC 6H -0.333% FAKE, 4H -0.001% FAKE; LTC 6H GOOD-down is late-move exhaustion already flagged this candle",
-      "book exposure: open Lexa BTC long P000041 @48439.72 (extremes-origin) and LTC long P000029 @42.49 (extremes-origin, guard 10x)"
-     ],
-     "entangled_with": [
-      "LTC<->BTC pair state (LTC 6H GOOD-down exhaustion)",
-      "level<->pressure at 47919.30 (fight_building RISING, lower wick)",
-      "call<->open position P000041 BTC long @48439.72"
-     ],
-     "collapse_trigger": "pierce below 47919.30, or 4H candle close, or the fired trade's close record",
-     "issued_at": "2026-12-28T01:13:41-07:00",
-     "ttl_seconds": 1800,
-     "weight": 1.0,
-     "evidence_ids": [
-      "s28:BTC:4H:bottom:1798444800000"
-     ]
-    }
-   },
-   {
-    "ts_utc": "2026-12-28T08:10:39Z",
-    "ts_mst": "2026-12-28 01:10 MST",
-    "agent": "lexa",
-    "coin": "LTC",
-    "frame": "4H",
-    "kind": "temp_bottom",
-    "state": "FORMING",
-    "origin": "extremes",
-    "level": 40.59,
-    "live": 40.63,
-    "detail": "FORMING only - no rejection: level verified own HA (forming 4H HA low 40.59 = payload level), live 40.63 is +0.099% above level (inside 0.15% hit band, not pierced, no REJECTED in payload - reason proximity_forming); inside: 1H reds inside the 4H NOT slowing - bodies 0.0124->0.2937->0.6468->0.5309 forming, no universal-gate slowing at the level; velocity: 3M PVC gap -0.01 (-0.025%) flat, forming 3M green body 0.0034 tiny after reds 0.0112/0.0231; direction s22 DAY red + 6H red = SHORT day - a long off this bottom would be counter-direction and QUICK if it ever rejects; s28 payload: fight_building RISING (directional approach 45.64 vs baseline directional 29.53, lower wick), wick_grade SMALL lower 8.01%, maturity 6H red count 1 not mature / DAY count 0 not mature; spreads own-math: LTC 6H -1.029% vs HA close 41.0525 (detector GOOD CYCLE -0.974%) DOWN - same 6H candle 1798437600000 / same class already exhaustion-flagged (DAY already ran down), deduped no re-alert; LTC 4H -0.074% FAKE; BTC 6H -0.351% FAKE / 4H -0.012% FAKE - no ignition, cross-coin down pressure only; exits checked: P000029 LTC long @42.49 extremes-origin, carried -4942 / uPnL -6897 (-69.0%, lev 10 guard-saved) - not spread-exit scope, no exit call; P000041 BTC long @48439.72 extremes-origin uPnL -1931 (-19.3%) - not spread-exit scope, no exit call; board not due.",
-    "qstate": {
-     "agent": "lexa",
-     "subject": "LTC 4H temp bottom @ 40.59, FORMING",
-     "setup": "proximity-forming-extreme-bottom",
-     "probabilities": {
-      "long": 0.4,
-      "short": 0.6
-     },
-     "proposed_side": "long",
-     "phase_deg": 120,
-     "evidence": [
-      "own Binance HA: forming 4H HA low 40.59 exactly = payload level; live 40.63, +0.099% above, inside hit band, no pierce, no REJECTED event (payload reason proximity_forming)",
-      "inside-read: 1H red bodies inside the 4H 0.0124->0.2937->0.6468->0.5309 - expanding into the level, universal gate NOT met",
-      "velocity: 3M PVC gap -0.01 (-0.025%) flat; forming 3M green body 0.0034 only",
-      "direction drill-down s22: DAY red + 6H red = SHORT day; WEEK forming red background - long off this bottom is counter-direction, QUICK only on a real rejection",
-      "s28 payload evidence s28:LTC:4H:bottom:1798444800000: fight_building RISING (directional 45.64 vs baseline 29.53), wick_grade SMALL lower 8.01%, maturity 6H red count 1 not mature, DAY count 0 not mature",
-      "spreads own-math: LTC 6H -1.029% DOWN (detector GOOD) already exhaustion-flagged this candle - DAY already ran; LTC 4H -0.074% FAKE; BTC spreads FAKE both frames",
-      "book exposure: open Lexa LTC long P000029 @42.49 (extremes-origin, guard-saved 10x) and BTC long P000041 @48439.72 (extremes-origin) - neither is a spread-exit call this wake"
-     ],
-     "entangled_with": [
-      "LTC<->BTC pair state (both spreads down/FAKE-GOOD exhaustion)",
-      "level<->pressure at 40.59 (fight_building RISING, lower wick)",
-      "call<->open position P000029 LTC long @42.49"
-     ],
-     "collapse_trigger": "REJECTED (lit->unlit at 40.59) or pierce below 40.59, or 4H candle close",
-     "issued_at": "2026-12-28T01:10:39-07:00",
-     "ttl_seconds": 1800,
-     "weight": 1.0,
-     "evidence_ids": [
-      "s28:LTC:4H:bottom:1798444800000"
-     ]
-    }
-   },
-   {
-    "ts_utc": "2026-12-28T08:04:09Z",
-    "ts_mst": "2026-12-28 01:04 MST",
-    "agent": "lexa",
-    "coin": "BTC",
-    "frame": "4H",
-    "kind": "temp_bottom",
-    "state": "FORMING",
-    "origin": "extremes",
-    "level": 47919.3,
-    "live": 47968.3,
-    "detail": "FORMING only - no rejection: level verified own HA (forming 4H HA low 47919.30 = payload level), live 47968.30 is +0.102% above level (inside 0.15% hit band, not pierced, no lit->unlit REJECTED in payload - reason proximity_forming); inside: 1H reds inside the 4H NOT slowing against the dump - bodies 393.15->295.94->231.38->133.32->266.75->303.17 forming, expanding again, no universal-gate slowing at the level; 3M greens off the low shrinking 113.55->49.62->25.17 is a small bounce attempt only; velocity: 3M PVC gap -14.41 (-0.030%) flat; direction s22 DAY red + 6H red = SHORT day - a long off this bottom would be counter-direction and QUICK if it ever rejects; s28 payload: fight_building RISING (directional approach 41.24 vs baseline directional 30.16, lower wick), wick_grade SMALL lower 6.98%, maturity 6H red count 1 not mature / DAY count 0 not mature; spreads own-math: BTC 6H -0.356% FAKE / 4H -0.016% FAKE - no ignition; LTC 6H -0.956% GOOD CYCLE DOWN same candle 1798437600000 already flagged EXHAUSTION at 23:56 MST (DAY already ran down -1.286% own) - deduped, no re-alert, cross-coin down pressure only; 3M WATCH folded in: BTC live within 0.022% of forming 3M HA low 47957.54 and desk position P000041 BTC long open on coin; LTC live within 0.040% of its forming 3M HA low 40.6537 with live GOOD 6H spread; exits checked: P000041 BTC long @48439.72 uPnL -1918 (-19.2%) extremes-originated (per 00:16 MST round) - not spread-exit scope, no exit call; P000029 LTC long @42.49 extremes-origin, carried -4942 / uPnL -6776 (-67.8%, lev 10 guard-saved) - not spread-exit scope, no exit call; board not due.",
-    "qstate": {
-     "agent": "lexa",
-     "subject": "BTC 4H temp bottom @ 47919.30, FORMING",
-     "setup": "proximity-forming-extreme-bottom",
-     "probabilities": {
-      "long": 0.4,
-      "short": 0.6
-     },
-     "proposed_side": "long",
-     "phase_deg": 110,
-     "evidence": [
-      "own Binance HA: forming 4H HA low 47919.30 exactly = payload level; live 47968.30, +0.102% above, inside hit band, no pierce, no REJECTED event (payload reason proximity_forming)",
-      "inside-read: 1H red bodies inside the 4H 393.15->295.94->231.38->133.32->266.75->303.17 - slowing reversed, forming red expanding, universal gate NOT met at the level",
-      "velocity: 3M PVC gap -14.41 (-0.030%) flat; 3M green bodies off the low shrinking 113.55->49.62->25.17",
-      "direction drill-down s22: DAY red + 6H red = SHORT day; WEEK forming red background - long off this bottom is counter-direction, QUICK only on a real rejection",
-      "s28 payload evidence s28:BTC:4H:bottom:1798444800000: fight_building RISING, wick_grade SMALL lower 6.98%, maturity 6H red count 1 not mature, DAY count 0 not mature",
-      "spreads own-math: BTC 6H -0.356% FAKE, 4H -0.016% FAKE; LTC 6H -0.956% GOOD DOWN is late-move exhaustion (DAY -1.286%), already flagged this candle - down pressure, no ignition",
-      "book exposure: open Lexa BTC long P000041 @48439.72 (extremes-origin) and LTC long P000029 @42.49 (extremes-origin, guard 10x) - neither is a spread-exit call this wake"
-     ],
-     "entangled_with": [
-      "LTC<->BTC pair state (LTC 6H GOOD-down exhaustion)",
-      "level<->pressure at 47919.30 (fight_building RISING, lower wick)",
-      "call<->open position P000041 BTC long @48439.72"
-     ],
-     "collapse_trigger": "REJECTED (lit->unlit at 47919.30) or pierce below 47919.30, or 4H candle close",
-     "issued_at": "2026-12-28T01:04:09.483572-07:00",
-     "ttl_seconds": 1800,
-     "weight": 1.0,
-     "evidence_ids": [
-      "s28:BTC:4H:bottom:1798444800000"
-     ]
-    }
-   },
-   {
-    "ts_utc": "2026-12-28T07:19:00Z",
-    "ts_mst": "2026-12-28 00:19 MST",
-    "agent": "lexa",
-    "coin": "BTC",
-    "frame": "6H",
-    "kind": "spread",
-    "state": "GOOD CYCLE",
-    "origin": "late-move exhaustion",
-    "level": 48109.25,
-    "live": 47745.69,
-    "detail": "EXHAUSTION FLAG -0.756% DOWN verified own math; prior 6H red body 862, forming DAY -1.69% already ran down, not flat land; 3M PVC -0.077%"
-   },
-   {
-    "ts_utc": "2026-12-28T07:16:40Z",
-    "ts_mst": "2026-12-28 00:16 MST",
-    "agent": "lexa",
-    "coin": "BTC",
-    "frame": "4H",
-    "kind": "spread",
-    "state": "GOOD CYCLE",
-    "origin": "late-move exhaustion",
-    "level": 48252.19,
-    "live": 47930.4,
-    "detail": "EXHAUSTION FLAG, stood down - no ignition fire: detector GOOD CYCLE -0.539% DOWN (live 47998.81 vs 4H HA close 48258.95, candle 1798430400000, evidence s28:BTC:4H:none:1798430400000); own Binance math live 47930.40 vs forming 4H HA close 48252.19 = -0.667% GOOD CYCLE DOWN, 6H -0.517% GOOD DOWN; origin late-move not flat land: prior 4H body 1.722%, DAY forming red spread -1.448% already run hard down, fight FLAT, maturity 6H red run count1 not mature; 3M PVC gap -0.086% (live below forming 3M HA close 47971.60, velocity down small); cross-coin LTC 6H -1.360% / 4H -1.576% DOWN same extended leg; Q P(short)=0.42/P(long)=0.58 phase 140deg entangled BTC<->LTC, DAY<->4H spread, BTC long P000041 open; collapse: 4H close / spread normalization through FAKE / fresh flat-land re-birth; evidence_ids [s28:BTC:4H:none:1798430400000]; TTL 900s; positions checked no exit call (BTC long extremes-originated -18.6%, LTC long guard-pushed, 1H reds expanding not slowing)"
-   },
-   {
-    "ts_utc": "2026-12-28T06:56:41Z",
-    "ts_mst": "2026-12-27 23:56 MST",
-    "agent": "lexa",
-    "coin": "LTC",
-    "frame": "6H",
-    "kind": "spread",
-    "state": "GOOD CYCLE",
-    "origin": "late-move exhaustion",
-    "level": 41.38,
-    "live": 41.19,
-    "detail": "EXHAUSTION FLAG, stood down - no ignition fire: detector GOOD CYCLE -0.532% (live 41.15 vs 6H HA close 41.37, candle 1798437600000); own Binance math faded to GRAY -0.459% (live 41.19 vs HA close 41.38), 4H -0.669% GOOD; origin NOT flat land: DAY forming red HA open 42.1517 -> HA close 41.5175, DAY spread -0.789%, prior closed 6H red body 0.6123 and forming 6H red body 0.6086 extends red run (maturity_6h count 1, not mature) - bigger frame already ran DOWN, late-move exhaustion per s21 bigger-frame rule, despite payload fight_building FLAT (approach 51.91% vs baseline 65.94%); direction s22 DAY red + 6H red = SHORT; 3M PVC gap +0.01 (+0.024%) flat, live 41.19 within 0.049% of forming 3M HA low 41.17 - 3M watch note rides this alert; BTC spreads FAKE 6H +0.119%/4H -0.049% - no cross-coin ignition; exits checked: P000029 LTC long extremes-origin (not a spread position, not Lexa spread-exit scope, guard already at 10x, carried -4942/upnl -5569) and P000041 BTC long @48439.72 upnl -1.3% (no confirmed spread-origin exit read, 3M flat) - no exit call. Q-state: P(short)=0.56/P(long)=0.44 phase 95deg TTL 900s",
-    "qstate": {
-     "agent": "lexa",
-     "subject": "LTC 6H spread -0.532% detector / -0.459% own-math DOWN, GOOD CYCLE fading to GRAY, candle open 1798437600000",
-     "setup": "spread-exhaustion-flag",
-     "probabilities": {
-      "short": 0.56,
-      "long": 0.44
-     },
-     "proposed_side": "short",
-     "phase_deg": 95,
-     "evidence": [
-      "own Binance math: LTC live 41.19 vs forming 6H HA close 41.38 = -0.459% GRAY, faded from detector GOOD -0.532% at live 41.15; 4H own-math -0.669% GOOD (HA close 41.4675)",
-      "origin late-move, not flat land: DAY forming red (HA open 42.1517, HA close 41.5175, DAY spread -0.789%) - the bigger frame has already run down in the spread direction; prior closed 6H red body 0.6123, forming red body 0.6086 extends the run",
-      "payload s28 evidence: fight_building verdict FLAT (approach combined 51.91% vs baseline 65.94%) - flat on the 6H approach alone, overridden for origin by the bigger-frame DAY run per s21; maturity_6h count 1 red not mature, maturity_day count 0 not mature, wick_grade null",
-      "direction drill-down s22: DAY red + 6H red = SHORT for the day - direction agrees with the spread, origin is what stands it down",
-      "velocity flat at verification: 3M PVC gap +0.01 (+0.024%), forming 3M red, live 41.19 within 0.049% of forming 3M HA low 41.17 - no fresh velocity behind the short at this print",
-      "cross-coin: BTC own-math spreads FAKE (6H +0.119%, 4H -0.049%) - no BTC ignition confirming",
-      "book exposure: open Lexa LTC long P000029 @42.49 extremes-origin (guard 10x, carried -4942) sits against this down move; open BTC long P000041 @48439.72 - no exit call issued this round (see detail)"
-     ],
-     "entangled_with": [
-      "LTC<->BTC pair state (BTC spreads FAKE, no ignition)",
-      "open Lexa position P000029 LTC long @42.49",
-      "open Lexa position P000041 BTC long @48439.72",
-      "LTC 6H candle close / spread normalization or upgrade"
-     ],
-     "collapse_trigger": "6H candle close, or LTC 6H spread normalizing back through FAKE (>-0.41%), or upgrading to BIG MOVE (>=1.65% down), or a fresh flat-land birth on a later candle",
-     "issued_at": "2026-12-27T23:56:41-07:00",
-     "ttl_seconds": 900,
-     "weight": 1.0,
-     "evidence_ids": [
-      "s28:LTC:6H:none:1798437600000"
-     ]
-    }
-   },
-   {
-    "ts_utc": "2026-12-28T06:18:00Z",
-    "ts_mst": "2026-12-27 23:18 MST",
-    "agent": "lexa",
-    "coin": "BTC",
-    "frame": "6H",
-    "kind": "temp_bottom",
-    "state": "REJECTING",
-    "origin": "extremes",
-    "level": 48361.83,
-    "live": 48456.41,
-    "detail": "REJECTING state change from FORMING@48388.97; live +0.20% above level; 1H inside reds shrinking 295.94>231.38>53.16 no fresh ground vs prev hal 48234; 3M PVC +0.005% flat; DAY+6H red/red SHORT counter-direction long quick; wick SMALL 4.97%; fight-building RISING directional"
-   },
-   {
-    "ts_utc": "2026-12-28T06:16:34Z",
-    "ts_mst": "2026-12-27 23:16 MST",
-    "agent": "lexa",
-    "coin": "LTC",
-    "frame": "6H",
-    "kind": "temp_bottom",
-    "state": "REJECTING",
-    "origin": "extremes",
-    "level": 41.26,
-    "live": 41.36,
-    "detail": "REJECTING (state change from FORMING 23:13 MST): REJECTED lit->unlit 06:14:46Z pierced=false, WEEK+DAY+6H+4H stacked at 41.26; inside 3M body 0.024 vs 0.112/0.119 no fresh ground; velocity 3M PVC +0.024% flat; wick SMALL 26.08% fight FLAT; DAY+6H red/red SHORT - counter-direction long, quick. 6H spread -0.229% FAKE, no ignition. Q P(long)0.58/P(short)0.42 phase55 TTL1800 evidence_ids [s28:LTC:6H:bottom:1798437600000]",
-    "qstate": {
-     "agent": "lexa",
-     "subject": "LTC temp bottom, 6H frame, $41.26",
-     "setup": "rejected-extreme-long",
-     "probabilities": {
-      "long": 0.58,
-      "short": 0.42
-     },
-     "proposed_side": "long",
-     "phase_deg": 55,
-     "evidence": [
-      "REJECTED lit->unlit 2026-12-28T06:14:46Z on 6H at 41.26, pierced=false, hits 14; same REJECTED at same 41.26 on WEEK, DAY and 4H - stacked singularity WEEK+DAY+6H+4H",
-      "own Binance HA: LTC 6H forming HA low 41.26, live 41.36 (+0.24% above level), 6H HA close 41.455, spread -0.229% FAKE; 4H spread -0.469% GRAY at prior read - no spread ignition",
-      "inside slowing at level: forming 3M red body 0.024 vs prior 3M bodies 0.112 and 0.119, forming 3M low 41.33 - no fresh ground below 41.26",
-      "velocity: 3M PVC gap +0.01 (+0.024%) - flat, no downward velocity through the level",
-      "direction drill-down: MONTH red, WEEK green, DAY red, 6H red - DAY+6H red/red = SHORT day, so a long off this bottom is counter-direction and QUICK under the standing BEAR call",
-      "study s28: wick grade SMALL lower 26.08%, fight-building FLAT, maturity 6H count 1 red / DAY count 0 - neither mature",
-      "cross-coin: BTC DAY+6H red/red, live 48386.58 near its 6H HA low 48361.83 - market reference still pressing lows, no relief yet",
-      "book exposure: Lexa book open LTC long P000029 entry 42.49 (extremes-origin, guard-pulled to 10x) and BTC long P000041 - rejection supports the LTC long hold, no Lexa spread-exit call this wake"
-     ],
-     "evidence_ids": [
-      "s28:LTC:6H:bottom:1798437600000"
-     ],
-     "entangled_with": [
-      "LTC<->BTC market reference (BTC 6H bottom 48361.83)",
-      "WEEK/DAY/6H/4H stacked bottom at 41.26",
-      "level<->pressure at 41.26",
-      "open Lexa position P000029 LTC long"
-     ],
-     "collapse_trigger": "pierce below 41.26, or 6H candle close, or close record on any trade fired off this rejection",
-     "issued_at": "2026-12-27T23:16:34-07:00",
-     "ttl_seconds": 1800,
-     "weight": 1.0
-    }
    }
   ],
-  "updated": 1798502672.9225237
+  "updated": 1798502977.8703249
  },
  "longshot_daily": {
   "call_date": "2026-12-27",
@@ -8304,5 +8221,5 @@
   }
  },
  "thesis_groups": [],
- "exposure_ts": 1798502661.628438
+ "exposure_ts": 1798502977.3399124
 }
