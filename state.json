@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1798517029.7456446,
- "published_ts": 1798517030.8473806,
+ "engine_ts": 1798517334.938656,
+ "published_ts": 1798517336.3349977,
  "prices": {
-  "LTC": 40.01,
-  "BTC": 49196.34,
-  "ETH": 1583.0,
-  "BNB": 463.9,
-  "SOL": 60.23
+  "LTC": 40.0,
+  "BTC": 49179.95,
+  "ETH": 1581.77,
+  "BNB": 464.0,
+  "SOL": 60.21
  },
  "price_timestamps": {
-  "LTC": 1798517029.7456446,
-  "BTC": 1798517029.7456446,
-  "ETH": 1798517029.7456446,
-  "BNB": 1798517029.7456446,
-  "SOL": 1798517029.7456446
+  "LTC": 1798517334.938656,
+  "BTC": 1798517334.938656,
+  "ETH": 1798517334.938656,
+  "BNB": 1798517334.938656,
+  "SOL": 1798517334.938656
  },
- "price_ts": 1798517029.7456446,
+ "price_ts": 1798517334.938656,
  "coins": [
   "LTC",
   "BTC",
@@ -43,7 +43,7 @@
   "red": {
    "realized": 21270,
    "open": 2,
-   "unrealized": -3632
+   "unrealized": -3530
   }
  },
  "leaderboard": [
@@ -148,8 +148,8 @@
      "ref_price": 39.65,
      "carried_pnl": 0,
      "liq": 41.6325,
-     "upnl": -1816,
-     "pct": -18.2,
+     "upnl": -1765,
+     "pct": -17.6,
      "opened_at": 1798509882.5253322,
      "segments": [
       {
@@ -1956,8 +1956,8 @@
      "ref_price": 39.65,
      "carried_pnl": 0,
      "liq": 41.6325,
-     "upnl": -1816,
-     "pct": -18.2,
+     "upnl": -1765,
+     "pct": -17.6,
      "opened_at": 1798509885.6923497,
      "segments": [
       {
@@ -4892,8 +4892,8 @@
    "ref_price": 39.65,
    "carried_pnl": 0,
    "liq": 41.6325,
-   "upnl": -1816,
-   "pct": -18.2,
+   "upnl": -1765,
+   "pct": -17.6,
    "opened_at": 1798509882.5253322,
    "segments": [
     {
@@ -4915,8 +4915,8 @@
    "ref_price": 39.65,
    "carried_pnl": 0,
    "liq": 41.6325,
-   "upnl": -1816,
-   "pct": -18.2,
+   "upnl": -1765,
+   "pct": -17.6,
    "opened_at": 1798509885.6923497,
    "segments": [
     {
@@ -7510,6 +7510,51 @@
   ],
   "lexa": [
    {
+    "ts_utc": "2026-12-29T04:04:37Z",
+    "ts_mst": "2026-12-28 21:04 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "4H",
+    "kind": "temp_top",
+    "state": "FORMING",
+    "origin": "extremes",
+    "level": 40.02,
+    "live": 40.0,
+    "detail": "proximity_forming verified own Binance math: level 40.02 = forming 4H HA high (candle opened 1798516800000, green forming HA close 39.9925), live 40.00 is -0.050% below / back inside, raw high touched 40.02 exactly (lit touch, no pierce >0.05% through), no REJECTED print; inside 1H forming green body 0.1067 (prior 1H green 0.1784, single forming candle - no confirmed slowing gate at the level), 3M red bodies shrinking 0.0504->0.0277->0.0088 on the pullback = down-leg slowing, not top rejection - FORMING not REJECTING; velocity 3M PVC gap +0.0075 (+0.019%) flat; spreads own math all FAKE (LTC 6H +0.301% / 4H +0.044%, BTC 6H +0.298% / 4H +0.074%) - no ignition/exhaustion; fight FLAT (payload, directional upper 33.46% vs baseline 32.02%), wick SMALL upper 33.46% (E5 context only); maturity 6H count4 mature red, DAY count1 not mature; drill-down DAY red + 6H red = SHORT day, WEEK red - a short at this top runs WITH the day direction, the 4H/1H green bounce is the counter-leg into it; no Lexa open positions - no exit call; no board due",
+    "qstate": {
+     "agent": "lexa",
+     "subject": "LTC temp top, 4H frame, $40.02",
+     "setup": "forming-extreme-short",
+     "probabilities": {
+      "long": 0.45,
+      "short": 0.55
+     },
+     "proposed_side": "short",
+     "phase_deg": 75,
+     "evidence": [
+      "Own Binance HA (100 klines): 4H forming HA high 40.02 matches detector level 40.02 exactly; live 40.00 is -0.050% below, raw high touched 40.02, no pierce, no REJECTED event",
+      "Inside read: 1H forming green body 0.1067 after prior 1H green 0.1784 - one forming candle only, universal slowing gate (both following littler + no fresh ground) NOT met at the level; 3M red pullback bodies shrinking 0.0504->0.0277->0.0088 = down-leg tiring, not a top rejection",
+      "Velocity: 3M PVC gap +0.0075 (+0.019%, live 40.00 vs forming 3M HA close 39.9925) - flat, no velocity through the top",
+      "Direction drill-down (own chains): WEEK red / DAY red / 6H red = SHORT day (DOCTRINE s22); forming 4H green is the bounce into the top, counter to the day",
+      "s28 payload: fight-building FLAT (approach directional upper 33.46% vs baseline directional 32.02%), wick grade SMALL upper 33.46% (E5 context only, never a firing condition); maturity 6H count 4 mature red, DAY count 1 not mature (E3)",
+      "Spreads all FAKE on own math: LTC 6H +0.301%, LTC 4H +0.044%, BTC 6H +0.298%, BTC 4H +0.074% - no ignition, no exhaustion flag, no cross-coin GOOD confirmation",
+      "No open positions on CWL_LexaTrainee (engine positions []) - no exit call due; board_due empty"
+     ],
+     "evidence_ids": [
+      "s28:LTC:4H:top:1798516800000"
+     ],
+     "entangled_with": [
+      "LTC<->BTC pair state (BTC spreads FAKE, no confirmation)",
+      "level<->pressure at 40.02 (fight-building FLAT)",
+      "call<->LTC 4H bottom 39.893 FORMING same candle (range walls both ends)"
+     ],
+     "collapse_trigger": "REJECTED (lit->unlit) at 40.02, or pierce >0.05% through it, or 4H candle close",
+     "issued_at": "2026-12-29T04:04:37Z",
+     "ttl_seconds": 1800,
+     "weight": 1.0
+    }
+   },
+   {
     "ts_utc": "2026-12-29T04:03:27Z",
     "ts_mst": "2026-12-28 21:03 MST",
     "agent": "lexa",
@@ -8500,22 +8545,9 @@
     "level": 48109.1,
     "live": 48201.98,
     "detail": "FORMING not REJECTING: same level 48109.1 as 6H, live +0.193% above, no pierce; 3M slowing early only, 1H forming red expanding; fight RISING, wick SMALL lower 3.72%; DAY red + 6H red = direction SHORT, counter-direction QUICK; spread FAKE +0.071%; evidence_id s28:BTC:4H:bottom:1798459200000"
-   },
-   {
-    "ts_utc": "2026-12-28T12:06:45Z",
-    "ts_mst": "2026-12-28 05:06 MST",
-    "agent": "lexa",
-    "coin": "LTC",
-    "frame": "6H",
-    "kind": "temp_bottom",
-    "state": "REJECTING",
-    "origin": "extremes",
-    "level": 40.17,
-    "live": 40.31,
-    "detail": "REJECTING re-call (state change from FORMING 05:03): live 40.31 +0.35% above 40.17, no pierce; 3M lows rising 40.17>40.28>40.30, 3M PVC gap 0.000% flat - velocity dying; fight RISING, wick SMALL lower 16.27%, maturity 6H red count2 not mature; DAY+6H red/red = direction SHORT, counter-direction long is QUICK; spreads FAKE -0.210%"
    }
   ],
-  "updated": 1798517030.8474045
+  "updated": 1798517336.3350227
  },
  "longshot_daily": {
   "call_date": "2026-12-28",
@@ -8621,5 +8653,5 @@
    "has_owner_leg": false
   }
  ],
- "exposure_ts": 1798517027.178346
+ "exposure_ts": 1798517327.7578106
 }
