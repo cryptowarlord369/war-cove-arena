@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1798516726.0544834,
- "published_ts": 1798516727.2778265,
+ "engine_ts": 1798517029.7456446,
+ "published_ts": 1798517030.8473806,
  "prices": {
-  "LTC": 39.97,
-  "BTC": 49128.82,
-  "ETH": 1582.66,
-  "BNB": 463.7,
+  "LTC": 40.01,
+  "BTC": 49196.34,
+  "ETH": 1583.0,
+  "BNB": 463.9,
   "SOL": 60.23
  },
  "price_timestamps": {
-  "LTC": 1798516726.0544834,
-  "BTC": 1798516726.0544834,
-  "ETH": 1798516726.0544834,
-  "BNB": 1798516726.0544834,
-  "SOL": 1798516726.0544834
+  "LTC": 1798517029.7456446,
+  "BTC": 1798517029.7456446,
+  "ETH": 1798517029.7456446,
+  "BNB": 1798517029.7456446,
+  "SOL": 1798517029.7456446
  },
- "price_ts": 1798516726.0544834,
+ "price_ts": 1798517029.7456446,
  "coins": [
   "LTC",
   "BTC",
@@ -43,7 +43,7 @@
   "red": {
    "realized": 21270,
    "open": 2,
-   "unrealized": -3228
+   "unrealized": -3632
   }
  },
  "leaderboard": [
@@ -148,8 +148,8 @@
      "ref_price": 39.65,
      "carried_pnl": 0,
      "liq": 41.6325,
-     "upnl": -1614,
-     "pct": -16.1,
+     "upnl": -1816,
+     "pct": -18.2,
      "opened_at": 1798509882.5253322,
      "segments": [
       {
@@ -1956,8 +1956,8 @@
      "ref_price": 39.65,
      "carried_pnl": 0,
      "liq": 41.6325,
-     "upnl": -1614,
-     "pct": -16.1,
+     "upnl": -1816,
+     "pct": -18.2,
      "opened_at": 1798509885.6923497,
      "segments": [
       {
@@ -4892,8 +4892,8 @@
    "ref_price": 39.65,
    "carried_pnl": 0,
    "liq": 41.6325,
-   "upnl": -1614,
-   "pct": -16.1,
+   "upnl": -1816,
+   "pct": -18.2,
    "opened_at": 1798509882.5253322,
    "segments": [
     {
@@ -4915,8 +4915,8 @@
    "ref_price": 39.65,
    "carried_pnl": 0,
    "liq": 41.6325,
-   "upnl": -1614,
-   "pct": -16.1,
+   "upnl": -1816,
+   "pct": -18.2,
    "opened_at": 1798509885.6923497,
    "segments": [
     {
@@ -7510,6 +7510,98 @@
   ],
   "lexa": [
    {
+    "ts_utc": "2026-12-29T04:03:27Z",
+    "ts_mst": "2026-12-28 21:03 MST",
+    "agent": "lexa",
+    "coin": "BTC",
+    "frame": "4H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "origin": "extremes",
+    "level": 48845.60462910361,
+    "live": 49121.15,
+    "detail": "proximity_forming verified own Binance math: level 48845.60 = forming 4H HA low (=HA open, candle opened 1798516800000, green candle, no lower wick yet), live 49121.15 is +0.564% above, outside 0.15% hit band, no lit/touch, no pierce; forming 4H green HA close 49130.14, prior 4H green bodies 336.31->387.98 expanding; inside 1H forming green body 152.93 (prior green 91.85 after red 29.74) - bounce continuing, no slowing at this level - FORMING not REJECTING; velocity 3M PVC gap -9.55 (-0.019%) flat; spreads own math BTC 6H +0.171% FAKE / 4H -0.028% FAKE, LTC 6H +0.219% FAKE / 4H -0.038% FAKE - no ignition/exhaustion; fight-building FLAT (directional lower 16.85% vs baseline 32.07%), wick SMALL lower 0.0% (E5 context only); maturity 6H count0 / DAY count0, not mature; drill-down MONTH red / WEEK green / DAY red / 6H green = DAY+6H split, no clean direction",
+    "qstate": {
+     "agent": "lexa",
+     "subject": "BTC temp bottom, 4H frame, $48845.60",
+     "setup": "forming-extreme-long",
+     "probabilities": {
+      "long": 0.43,
+      "short": 0.57
+     },
+     "proposed_side": "long",
+     "phase_deg": 70,
+     "evidence": [
+      "Own Binance HA (100 klines): 4H forming HA low 48845.6046 matches detector level 48845.60462910361 exactly; live 49121.15 is +0.564% above, outside 0.15% hit band, no lit, no pierce",
+      "New 4H candle (open 1798516800000): HA low = HA open (birth point), wick grade SMALL lower 0.0% - no rejection printed at this level yet, state is FORMING only",
+      "Inside read: 1H forming green body 152.93, prior closed 1H green 91.85 after a small red 29.74; prior 4H green bodies expanding 336.31 -> 387.98 - bounce continuing, no slowing at 48845.60",
+      "Velocity: 3M PVC gap -9.55 (-0.019%, live 49121.15 vs forming 3M HA close 49130.70) - flat, no velocity either way",
+      "Direction drill-down (own chains): MONTH red / WEEK green / DAY red / 6H green - DAY+6H split, no clean direction for the day (DOCTRINE s22)",
+      "s28 payload: fight-building FLAT (approach directional lower 16.85% vs baseline directional 32.07%; combined 59.58% vs 61.17%), wick SMALL lower 0.0% (E5 context only, never a firing condition); maturity 6H count 0 and DAY count 0, not mature (E3)",
+      "Spreads all FAKE on own math: BTC 6H +0.171%, BTC 4H -0.028%, LTC 6H +0.219%, LTC 4H -0.038% - no ignition, no exhaustion flag",
+      "No open positions on CWL_LexaTrainee (engine positions []) - no exit call due; no board due"
+     ],
+     "evidence_ids": [
+      "s28:BTC:4H:bottom:1798516800000"
+     ],
+     "entangled_with": [
+      "LTC<->BTC pair state",
+      "level<->pressure at 48845.60 (fight-building FLAT)",
+      "call<->BTC 6H green / DAY red split direction"
+     ],
+     "collapse_trigger": "REJECTED (lit->unlit) at 48845.60, or pierce >0.05% through it, or 4H candle close",
+     "issued_at": "2026-12-29T04:03:27Z",
+     "ttl_seconds": 1800,
+     "weight": 1.0
+    }
+   },
+   {
+    "ts_utc": "2026-12-29T04:01:44Z",
+    "ts_mst": "2026-12-28 21:01 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "4H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "origin": "extremes",
+    "level": 39.89298954284019,
+    "live": 40.0,
+    "detail": "proximity_forming verified own Binance math: level 39.893 = forming 4H HA low (=HA open 39.8930, candle opened 1798516800000, no lower wick yet), live 40.00 is +0.268% above, no lit/touch, no pierce; forming 4H green body 0.1095; inside 1H greens expanding 0.064->0.092->0.178 off prior-candle 39.58 rejection, no slowing at this level - FORMING not REJECTING; velocity 3M PVC gap -0.0025 (-0.006%) flat; spreads LTC 6H +0.282% FAKE / 4H -0.006% FAKE, BTC FAKE both - no spread alert; fight RISING directional lower 43.45% vs baseline 30.51%, wick SMALL lower 0.0% (E5 context only); maturity 6H count4 mature red, DAY count1 not mature; drill-down MONTH red/WEEK red/DAY red/6H red = SHORT day, counter-direction long would be QUICK",
+    "qstate": {
+     "agent": "lexa",
+     "subject": "LTC temp bottom, 4H frame, $39.893",
+     "setup": "forming-extreme-long",
+     "probabilities": {
+      "long": 0.42,
+      "short": 0.58
+     },
+     "proposed_side": "long",
+     "phase_deg": 65,
+     "evidence": [
+      "Own Binance HA (100 klines): 4H forming HA low 39.8930 matches detector level 39.89298954284019 exactly; live 40.00 is +0.268% above, outside 0.15% hit band, no lit, no pierce",
+      "New 4H candle (open 1798516800000): HA low = HA open (birth point), wick grade SMALL lower 0.0% - no rejection printed at this level yet, state is FORMING only",
+      "Inside read: 1H greens expanding 0.0636 -> 0.0918 -> 0.1784 off the prior candle's rejected 39.58 bottom; forming 1H green 0.1192 - bounce continuing, no slowing at 39.893",
+      "Velocity: 3M PVC gap -0.0025 (-0.006%, live 40.00 vs forming 3M HA close 40.0025) - flat, no velocity either way",
+      "Direction drill-down (own chains): MONTH red / WEEK red / DAY red / 6H red = SHORT day (DOCTRINE s22); a long here is counter-direction and QUICK under standing BEAR management (s4)",
+      "s28 payload: fight-building RISING (directional lower 43.45% vs baseline directional 30.51%), wick SMALL lower 0.0% (E5 context only, never a firing condition); maturity 6H count 4 mature red, DAY count 1 not mature (E3)",
+      "Spreads all FAKE on own math: LTC 6H +0.282%, LTC 4H -0.006%, BTC 6H +0.200%, BTC 4H -0.003% - no ignition, no exhaustion flag",
+      "No open positions on CWL_LexaTrainee (engine positions []) - no exit call due"
+     ],
+     "evidence_ids": [
+      "s28:LTC:4H:bottom:1798516800000"
+     ],
+     "entangled_with": [
+      "LTC<->BTC market reference",
+      "level<->pressure at 39.893 (fight-building RISING)",
+      "call<->prior-candle LTC bottom rejection at 39.58"
+     ],
+     "collapse_trigger": "REJECTED (lit->unlit) at 39.893, or pierce >0.05% through it, or 4H candle close",
+     "issued_at": "2026-12-29T04:01:44Z",
+     "ttl_seconds": 1800,
+     "weight": 1.0
+    }
+   },
+   {
     "ts_utc": "2026-12-29T03:44:24Z",
     "ts_mst": "2026-12-28 20:44 MST",
     "agent": "lexa",
@@ -8421,35 +8513,9 @@
     "level": 40.17,
     "live": 40.31,
     "detail": "REJECTING re-call (state change from FORMING 05:03): live 40.31 +0.35% above 40.17, no pierce; 3M lows rising 40.17>40.28>40.30, 3M PVC gap 0.000% flat - velocity dying; fight RISING, wick SMALL lower 16.27%, maturity 6H red count2 not mature; DAY+6H red/red = direction SHORT, counter-direction long is QUICK; spreads FAKE -0.210%"
-   },
-   {
-    "ts_utc": "2026-12-28T12:06:45Z",
-    "ts_mst": "2026-12-28 05:06 MST",
-    "agent": "lexa",
-    "coin": "LTC",
-    "frame": "4H",
-    "kind": "temp_bottom",
-    "state": "REJECTING",
-    "origin": "extremes",
-    "level": 40.17,
-    "live": 40.31,
-    "detail": "REJECTING re-call (state change from FORMING 05:03): same level 40.17 as 6H, live 40.31 +0.35% above, no pierce; 3M lows rising, PVC gap 0.000% flat; fight RISING, wick SMALL lower 23.63%; DAY+6H red/red counter-direction QUICK; spread FAKE -0.217%"
-   },
-   {
-    "ts_utc": "2026-12-28T12:03:00Z",
-    "ts_mst": "2026-12-28 05:03 MST",
-    "agent": "lexa",
-    "coin": "LTC",
-    "frame": "6H",
-    "kind": "temp_bottom",
-    "state": "FORMING",
-    "origin": "extremes",
-    "level": 40.17,
-    "live": 40.33,
-    "detail": "FORMING not REJECTING: touched 40.17, live +0.398% above, no lit-off rejection/pierce; forming red extends run, wick SMALL, fight RISING, 3M PVC gap +0.05% flat; evidence_id s28:LTC:6H:bottom:1798459200000"
    }
   ],
-  "updated": 1798516727.277853
+  "updated": 1798517030.8474045
  },
  "longshot_daily": {
   "call_date": "2026-12-28",
@@ -8518,8 +8584,8 @@
      "side": "short",
      "entry": 39.65,
      "lev": 20,
-     "upnl": -1614,
-     "pct": -16.1,
+     "upnl": -1765,
+     "pct": -17.6,
      "carried_pnl": 0,
      "owner": false
     },
@@ -8531,8 +8597,8 @@
      "side": "short",
      "entry": 39.65,
      "lev": 20,
-     "upnl": -1614,
-     "pct": -16.1,
+     "upnl": -1765,
+     "pct": -17.6,
      "carried_pnl": 0,
      "owner": false
     }
@@ -8543,17 +8609,17 @@
    ],
    "leg_count": 2,
    "book_count": 2,
-   "combined_upnl": -3228,
+   "combined_upnl": -3530,
    "combined_margin_sats": 20000,
    "worst_leg": {
     "player": "AstraTrainee",
     "display": "AstraTrainee",
     "position_id": "P000087",
-    "pct": -16.1,
-    "upnl": -1614
+    "pct": -17.6,
+    "upnl": -1765
    },
    "has_owner_leg": false
   }
  ],
- "exposure_ts": 1798516726.633269
+ "exposure_ts": 1798517027.178346
 }
