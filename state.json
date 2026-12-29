@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1798515811.389683,
- "published_ts": 1798515811.573705,
+ "engine_ts": 1798516114.0278223,
+ "published_ts": 1798516116.9677823,
  "prices": {
-  "LTC": 40.11,
-  "BTC": 49172.0,
-  "ETH": 1584.74,
-  "BNB": 464.4,
-  "SOL": 60.39
+  "LTC": 40.07,
+  "BTC": 49124.36,
+  "ETH": 1583.58,
+  "BNB": 463.8,
+  "SOL": 60.28
  },
  "price_timestamps": {
-  "LTC": 1798515811.389683,
-  "BTC": 1798515811.389683,
-  "ETH": 1798515811.389683,
-  "BNB": 1798515811.389683,
-  "SOL": 1798515811.389683
+  "LTC": 1798516114.0278223,
+  "BTC": 1798516114.0278223,
+  "ETH": 1798516114.0278223,
+  "BNB": 1798516114.0278223,
+  "SOL": 1798516114.0278223
  },
- "price_ts": 1798515811.389683,
+ "price_ts": 1798516114.0278223,
  "coins": [
   "LTC",
   "BTC",
@@ -43,7 +43,7 @@
   "red": {
    "realized": 21270,
    "open": 2,
-   "unrealized": -4640
+   "unrealized": -4238
   }
  },
  "leaderboard": [
@@ -148,8 +148,8 @@
      "ref_price": 39.65,
      "carried_pnl": 0,
      "liq": 41.6325,
-     "upnl": -2320,
-     "pct": -23.2,
+     "upnl": -2119,
+     "pct": -21.2,
      "opened_at": 1798509882.5253322,
      "segments": [
       {
@@ -1956,8 +1956,8 @@
      "ref_price": 39.65,
      "carried_pnl": 0,
      "liq": 41.6325,
-     "upnl": -2320,
-     "pct": -23.2,
+     "upnl": -2119,
+     "pct": -21.2,
      "opened_at": 1798509885.6923497,
      "segments": [
       {
@@ -4892,8 +4892,8 @@
    "ref_price": 39.65,
    "carried_pnl": 0,
    "liq": 41.6325,
-   "upnl": -2320,
-   "pct": -23.2,
+   "upnl": -2119,
+   "pct": -21.2,
    "opened_at": 1798509882.5253322,
    "segments": [
     {
@@ -4915,8 +4915,8 @@
    "ref_price": 39.65,
    "carried_pnl": 0,
    "liq": 41.6325,
-   "upnl": -2320,
-   "pct": -23.2,
+   "upnl": -2119,
+   "pct": -21.2,
    "opened_at": 1798509885.6923497,
    "segments": [
     {
@@ -7510,6 +7510,52 @@
   ],
   "lexa": [
    {
+    "ts_utc": "2026-12-29T03:44:24Z",
+    "ts_mst": "2026-12-28 20:44 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "6H",
+    "kind": "spread",
+    "state": "GOOD CYCLE",
+    "origin": "late-move exhaustion",
+    "level": 39.9125,
+    "live": 40.12,
+    "detail": "EXHAUSTION FLAG / STOOD DOWN no-fire: own Binance math +0.520% GOOD CYCLE UP (live 40.12 vs forming 6H HA close 39.9125, red forming) - NOT flat land: prior 5 closed 6H red bodies to 1.41, maturity count4 mature red, DAY red body 1.496 dump-then-bounce off rejected bottom 39.58; DAY+6H red/red SHORT day, UP spread counter-direction; 4H twin +0.520% SAME-EVENT (already logged GOOD/exhaustion 17:00); 3M PVC +0.044% small up, greens expanding - bounce alive but late; BTC spreads FAKE +0.30%/+0.29% no confirmation; no Lexa open positions, no exit call. Q P(long)0.40/P(short)0.60 phase 110deg ttl 600s",
+    "qstate": {
+     "agent": "lexa",
+     "subject": "LTC 6H spread GOOD CYCLE UP +0.520%",
+     "setup": "spread-exhaustion-flag-stand-down",
+     "probabilities": {
+      "long": 0.4,
+      "short": 0.6
+     },
+     "proposed_side": "short (no trade / stand-down on the long ignition)",
+     "phase_deg": 110,
+     "evidence": [
+      "Own Binance math: LTC live 40.12 vs forming 6H HA close 39.9125 = +0.520% GOOD CYCLE UP; 4H twin identical HA close/spread = SAME-EVENT, 6H governs",
+      "Origin NOT flat land: prior 5 closed 6H candles red, bodies 0.20/0.61/0.99/1.41/1.09 - a hard dump, not tight/small flat candles; payload maturity_6h count 4, mature=true, run red, forming red extends run",
+      "Bigger frame: DAY forming red, HA body 1.496 (open 41.4084 to close 39.9125) - the day already dumped; an UP spread here is a bounce off the rejected 39.58 bottom (REJECTING 17:14 MST), the DOCTRINE s21 dumping-then-bounce variation, not a flat-land birth; s28 E3 mature-run anti-chase applies",
+      "Direction drill-down s22: DAY red + 6H red = SHORT day - the UP spread runs counter-direction; counter-direction is QUICK only, never a fresh ignition chase",
+      "Velocity: 3M PVC gap +0.0175 (+0.044%) small up, 3M green bodies expanding 0.0123->0.0512->0.0331->0.0765->0.1133 - bounce still alive near-term, which is why P(long) is 0.40 not lower; live is at the raw/3M high 40.12",
+      "Cross-coin: BTC spreads own math +0.298% 6H / +0.294% 4H FAKE - no cross-coin confirmation of a GOOD move",
+      "Book: CWL_LexaTrainee positions [] on engine status check - no open Lexa position entangled, no exit call due",
+      "Fight-building payload: verdict FLAT, approach combined 38.3% vs baseline 65.37% - no fight building into a level (E4 context only)"
+     ],
+     "evidence_ids": [
+      "s28:LTC:6H:none:1798502400000"
+     ],
+     "entangled_with": [
+      "LTC<->BTC pair state (BTC FAKE, diverging)",
+      "LTC 6H bottom 39.58 rejected 17:14 MST - this spread is the bounce off it",
+      "LTC 4H spread twin (SAME-EVENT)"
+     ],
+     "collapse_trigger": "Spread normalization back through FAKE (<=0.41%), or 6H candle close 2026-12-29T06:00Z, or a fresh flat-land re-issue",
+     "issued_at": "2026-12-29T03:44:24.214732+00:00",
+     "ttl_seconds": 600,
+     "weight": 1.0
+    }
+   },
+   {
     "ts_utc": "2026-12-29T00:14:15Z",
     "ts_mst": "2026-12-28 17:14 MST",
     "agent": "lexa",
@@ -8401,22 +8447,9 @@
     "level": 40.17,
     "live": 40.33,
     "detail": "FORMING not REJECTING: touched 40.17, live +0.398% above, no lit-off rejection/pierce; forming red extends run, wick SMALL, fight RISING, 3M PVC gap +0.05% flat; evidence_id s28:LTC:6H:bottom:1798459200000"
-   },
-   {
-    "ts_utc": "2026-12-28T12:03:00Z",
-    "ts_mst": "2026-12-28 05:03 MST",
-    "agent": "lexa",
-    "coin": "LTC",
-    "frame": "4H",
-    "kind": "temp_bottom",
-    "state": "FORMING",
-    "origin": "extremes",
-    "level": 40.17,
-    "live": 40.33,
-    "detail": "FORMING not REJECTING: touched 40.17, live +0.398% above, no lit-off rejection/pierce; forming red extends run, wick SMALL, fight RISING, 3M PVC gap +0.05% flat; evidence_id s28:LTC:4H:bottom:1798459200000"
    }
   ],
-  "updated": 1798515811.5737307
+  "updated": 1798516116.9678073
  },
  "longshot_daily": {
   "call_date": "2026-12-28",
@@ -8485,8 +8518,8 @@
      "side": "short",
      "entry": 39.65,
      "lev": 20,
-     "upnl": -2219,
-     "pct": -22.2,
+     "upnl": -2119,
+     "pct": -21.2,
      "carried_pnl": 0,
      "owner": false
     },
@@ -8498,8 +8531,8 @@
      "side": "short",
      "entry": 39.65,
      "lev": 20,
-     "upnl": -2219,
-     "pct": -22.2,
+     "upnl": -2119,
+     "pct": -21.2,
      "carried_pnl": 0,
      "owner": false
     }
@@ -8510,17 +8543,17 @@
    ],
    "leg_count": 2,
    "book_count": 2,
-   "combined_upnl": -4438,
+   "combined_upnl": -4238,
    "combined_margin_sats": 20000,
    "worst_leg": {
     "player": "AstraTrainee",
     "display": "AstraTrainee",
     "position_id": "P000087",
-    "pct": -22.2,
-    "upnl": -2219
+    "pct": -21.2,
+    "upnl": -2119
    },
    "has_owner_leg": false
   }
  ],
- "exposure_ts": 1798515809.7717297
+ "exposure_ts": 1798516110.4765215
 }
