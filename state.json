@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1798642340.0769653,
- "published_ts": 1798642341.1103766,
+ "engine_ts": 1798642643.872415,
+ "published_ts": 1798642645.701616,
  "prices": {
-  "LTC": 40.18,
-  "BTC": 48968.27,
-  "ETH": 1586.14,
-  "BNB": 460.8,
-  "SOL": 60.53
+  "LTC": 40.17,
+  "BTC": 49186.43,
+  "ETH": 1588.65,
+  "BNB": 461.6,
+  "SOL": 60.6
  },
  "price_timestamps": {
-  "LTC": 1798642340.0769653,
-  "BTC": 1798642340.0769653,
-  "ETH": 1798642340.0769653,
-  "BNB": 1798642340.0769653,
-  "SOL": 1798642340.0769653
+  "LTC": 1798642643.872415,
+  "BTC": 1798642643.872415,
+  "ETH": 1798642643.872415,
+  "BNB": 1798642643.872415,
+  "SOL": 1798642643.872415
  },
- "price_ts": 1798642340.0769653,
+ "price_ts": 1798642643.872415,
  "coins": [
   "LTC",
   "BTC",
@@ -43,7 +43,7 @@
   "red": {
    "realized": 31901,
    "open": 8,
-   "unrealized": -23623
+   "unrealized": -26922
   }
  },
  "leaderboard": [
@@ -136,20 +136,20 @@
     "balance": 102940,
     "busts": 0,
     "streak": 5,
-    "last_cmd_ts": 1798618020.9415276
+    "last_cmd_ts": 1798642492.6143363
    },
    "positions": [
     {
      "position_id": "P000156",
      "coin": "BTC",
      "side": "short",
-     "lev": 20,
+     "lev": 10,
      "entry": 47928.25,
-     "ref_price": 47928.25,
-     "carried_pnl": 0,
-     "liq": 50324.6625,
-     "upnl": -4340,
-     "pct": -43.4,
+     "ref_price": 49167.14,
+     "carried_pnl": -5170,
+     "liq": 51541.912862,
+     "upnl": -5209,
+     "pct": -52.1,
      "opened_at": 1798605025.951473,
      "segments": [
       {
@@ -157,6 +157,12 @@
        "lev": 20,
        "carried_pnl": 0,
        "started_ts": 1798605025.951473
+      },
+      {
+       "ref_price": 49167.14,
+       "lev": 10,
+       "carried_pnl": -5170,
+       "started_ts": 1798642492.6143363
       }
      ]
     },
@@ -169,8 +175,8 @@
      "ref_price": 39.64,
      "carried_pnl": 0,
      "liq": 41.622,
-     "upnl": -2725,
-     "pct": -27.2,
+     "upnl": -2674,
+     "pct": -26.7,
      "opened_at": 1798618020.9415276,
      "segments": [
       {
@@ -183,24 +189,6 @@
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1798568274890-74a6162a-BTC-close.json",
-     "intent": {
-      "action": "close",
-      "coin": "BTC",
-      "side": "short",
-      "position_id": "P000112"
-     },
-     "command": "!close short BTC",
-     "result": {
-      "status": "closed",
-      "pnl": 86,
-      "coin": "BTC",
-      "side": "short",
-      "position_id": "P000112"
-     },
-     "processed_ts": 1798568274.8919642
-    },
     {
      "intent_id": "1798568523420-ab95b8b7-LTC-open.json",
      "intent": {
@@ -1180,6 +1168,28 @@
       "position_id": "P000160"
      },
      "processed_ts": 1798618020.9415276
+    },
+    {
+     "intent_id": "1798642492613-462c1137-BTC-push.json",
+     "intent": {
+      "action": "push",
+      "coin": "BTC",
+      "side": "short",
+      "lev": 10,
+      "position_id": "P000156"
+     },
+     "command": "!pull short BTC 10x",
+     "result": {
+      "status": "adjusted",
+      "coin": "BTC",
+      "side": "short",
+      "old_lev": 20,
+      "lev": 10,
+      "liq": 51541.912862,
+      "carried_pnl": -5170,
+      "position_id": "P000156"
+     },
+     "processed_ts": 1798642492.6143363
     }
    ]
   },
@@ -1210,8 +1220,8 @@
      "ref_price": 48755.49,
      "carried_pnl": 0,
      "liq": 51193.2645,
-     "upnl": -873,
-     "pct": -8.7,
+     "upnl": -1768,
+     "pct": -17.7,
      "opened_at": 1798611108.9213881,
      "segments": [
       {
@@ -1231,8 +1241,8 @@
      "ref_price": 39.87,
      "carried_pnl": 0,
      "liq": 41.8635,
-     "upnl": -1555,
-     "pct": -15.6,
+     "upnl": -1505,
+     "pct": -15.1,
      "opened_at": 1798632858.7649007,
      "segments": [
       {
@@ -3285,20 +3295,20 @@
     "balance": 107242,
     "busts": 0,
     "streak": 4,
-    "last_cmd_ts": 1798618019.3368514
+    "last_cmd_ts": 1798642492.716792
    },
    "positions": [
     {
      "position_id": "P000155",
      "coin": "BTC",
      "side": "short",
-     "lev": 20,
+     "lev": 10,
      "entry": 47928.25,
-     "ref_price": 47928.25,
-     "carried_pnl": 0,
-     "liq": 50324.6625,
-     "upnl": -4340,
-     "pct": -43.4,
+     "ref_price": 49167.14,
+     "carried_pnl": -5170,
+     "liq": 51541.912862,
+     "upnl": -5209,
+     "pct": -52.1,
      "opened_at": 1798605024.4487593,
      "segments": [
       {
@@ -3306,6 +3316,12 @@
        "lev": 20,
        "carried_pnl": 0,
        "started_ts": 1798605024.4487593
+      },
+      {
+       "ref_price": 49167.14,
+       "lev": 10,
+       "carried_pnl": -5170,
+       "started_ts": 1798642492.716792
       }
      ]
     },
@@ -3318,8 +3334,8 @@
      "ref_price": 39.64,
      "carried_pnl": 0,
      "liq": 41.622,
-     "upnl": -2725,
-     "pct": -27.2,
+     "upnl": -2674,
+     "pct": -26.7,
      "opened_at": 1798618019.3368514,
      "segments": [
       {
@@ -3332,26 +3348,6 @@
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1798488561604-f321534f-LTC-open.json",
-     "intent": {
-      "action": "open",
-      "coin": "LTC",
-      "side": "long",
-      "lev": 20
-     },
-     "command": "!long LTC 20x",
-     "result": {
-      "status": "opened",
-      "side": "long",
-      "coin": "LTC",
-      "lev": 20,
-      "entry": 39.34,
-      "liq": 37.373000000000005,
-      "position_id": "P000077"
-     },
-     "processed_ts": 1798488561.6050217
-    },
     {
      "intent_id": "1798490133174-c08e156d-BTC-open.json",
      "intent": {
@@ -4331,6 +4327,28 @@
       "position_id": "P000159"
      },
      "processed_ts": 1798618019.3368514
+    },
+    {
+     "intent_id": "1798642492617-fc4f70dc-BTC-push.json",
+     "intent": {
+      "action": "push",
+      "coin": "BTC",
+      "side": "short",
+      "lev": 10,
+      "position_id": "P000155"
+     },
+     "command": "!pull short BTC 10x",
+     "result": {
+      "status": "adjusted",
+      "coin": "BTC",
+      "side": "short",
+      "old_lev": 20,
+      "lev": 10,
+      "liq": 51541.912862,
+      "carried_pnl": -5170,
+      "position_id": "P000155"
+     },
+     "processed_ts": 1798642492.716792
     }
    ]
   },
@@ -4349,20 +4367,20 @@
     "balance": 105599,
     "busts": 0,
     "streak": 4,
-    "last_cmd_ts": 1798618017.732266
+    "last_cmd_ts": 1798642492.6725435
    },
    "positions": [
     {
      "position_id": "P000154",
      "coin": "BTC",
      "side": "short",
-     "lev": 20,
+     "lev": 10,
      "entry": 47928.25,
-     "ref_price": 47928.25,
-     "carried_pnl": 0,
-     "liq": 50324.6625,
-     "upnl": -4340,
-     "pct": -43.4,
+     "ref_price": 49167.14,
+     "carried_pnl": -5170,
+     "liq": 51541.912862,
+     "upnl": -5209,
+     "pct": -52.1,
      "opened_at": 1798605022.9461238,
      "segments": [
       {
@@ -4370,6 +4388,12 @@
        "lev": 20,
        "carried_pnl": 0,
        "started_ts": 1798605022.9461238
+      },
+      {
+       "ref_price": 49167.14,
+       "lev": 10,
+       "carried_pnl": -5170,
+       "started_ts": 1798642492.6725435
       }
      ]
     },
@@ -4382,8 +4406,8 @@
      "ref_price": 39.64,
      "carried_pnl": 0,
      "liq": 41.622,
-     "upnl": -2725,
-     "pct": -27.2,
+     "upnl": -2674,
+     "pct": -26.7,
      "opened_at": 1798618017.732266,
      "segments": [
       {
@@ -4396,26 +4420,6 @@
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1798481438832-775644bf-BTC-open.json",
-     "intent": {
-      "action": "open",
-      "coin": "BTC",
-      "side": "short",
-      "lev": 20
-     },
-     "command": "!short BTC 20x",
-     "result": {
-      "status": "opened",
-      "side": "short",
-      "coin": "BTC",
-      "lev": 20,
-      "entry": 48531.51,
-      "liq": 50958.0855,
-      "position_id": "P000071"
-     },
-     "processed_ts": 1798481438.832662
-    },
     {
      "intent_id": "1798483249796-8aa2bd15-BTC-push.json",
      "intent": {
@@ -5395,6 +5399,28 @@
       "position_id": "P000158"
      },
      "processed_ts": 1798618017.732266
+    },
+    {
+     "intent_id": "1798642492616-ff537620-BTC-push.json",
+     "intent": {
+      "action": "push",
+      "coin": "BTC",
+      "side": "short",
+      "lev": 10,
+      "position_id": "P000154"
+     },
+     "command": "!pull short BTC 10x",
+     "result": {
+      "status": "adjusted",
+      "coin": "BTC",
+      "side": "short",
+      "old_lev": 20,
+      "lev": 10,
+      "liq": 51541.912862,
+      "carried_pnl": -5170,
+      "position_id": "P000154"
+     },
+     "processed_ts": 1798642492.6725435
     }
    ]
   },
@@ -5567,13 +5593,13 @@
    "position_id": "P000156",
    "coin": "BTC",
    "side": "short",
-   "lev": 20,
+   "lev": 10,
    "entry": 47928.25,
-   "ref_price": 47928.25,
-   "carried_pnl": 0,
-   "liq": 50324.6625,
-   "upnl": -4340,
-   "pct": -43.4,
+   "ref_price": 49167.14,
+   "carried_pnl": -5170,
+   "liq": 51541.912862,
+   "upnl": -5209,
+   "pct": -52.1,
    "opened_at": 1798605025.951473,
    "segments": [
     {
@@ -5581,6 +5607,12 @@
      "lev": 20,
      "carried_pnl": 0,
      "started_ts": 1798605025.951473
+    },
+    {
+     "ref_price": 49167.14,
+     "lev": 10,
+     "carried_pnl": -5170,
+     "started_ts": 1798642492.6143363
     }
    ],
    "user": "astratrainee",
@@ -5595,8 +5627,8 @@
    "ref_price": 39.64,
    "carried_pnl": 0,
    "liq": 41.622,
-   "upnl": -2725,
-   "pct": -27.2,
+   "upnl": -2674,
+   "pct": -26.7,
    "opened_at": 1798618020.9415276,
    "segments": [
     {
@@ -5618,8 +5650,8 @@
    "ref_price": 48755.49,
    "carried_pnl": 0,
    "liq": 51193.2645,
-   "upnl": -873,
-   "pct": -8.7,
+   "upnl": -1768,
+   "pct": -17.7,
    "opened_at": 1798611108.9213881,
    "segments": [
     {
@@ -5641,8 +5673,8 @@
    "ref_price": 39.87,
    "carried_pnl": 0,
    "liq": 41.8635,
-   "upnl": -1555,
-   "pct": -15.6,
+   "upnl": -1505,
+   "pct": -15.1,
    "opened_at": 1798632858.7649007,
    "segments": [
     {
@@ -5659,13 +5691,13 @@
    "position_id": "P000155",
    "coin": "BTC",
    "side": "short",
-   "lev": 20,
+   "lev": 10,
    "entry": 47928.25,
-   "ref_price": 47928.25,
-   "carried_pnl": 0,
-   "liq": 50324.6625,
-   "upnl": -4340,
-   "pct": -43.4,
+   "ref_price": 49167.14,
+   "carried_pnl": -5170,
+   "liq": 51541.912862,
+   "upnl": -5209,
+   "pct": -52.1,
    "opened_at": 1798605024.4487593,
    "segments": [
     {
@@ -5673,6 +5705,12 @@
      "lev": 20,
      "carried_pnl": 0,
      "started_ts": 1798605024.4487593
+    },
+    {
+     "ref_price": 49167.14,
+     "lev": 10,
+     "carried_pnl": -5170,
+     "started_ts": 1798642492.716792
     }
    ],
    "user": "cwl_lexatrainee",
@@ -5687,8 +5725,8 @@
    "ref_price": 39.64,
    "carried_pnl": 0,
    "liq": 41.622,
-   "upnl": -2725,
-   "pct": -27.2,
+   "upnl": -2674,
+   "pct": -26.7,
    "opened_at": 1798618019.3368514,
    "segments": [
     {
@@ -5705,13 +5743,13 @@
    "position_id": "P000154",
    "coin": "BTC",
    "side": "short",
-   "lev": 20,
+   "lev": 10,
    "entry": 47928.25,
-   "ref_price": 47928.25,
-   "carried_pnl": 0,
-   "liq": 50324.6625,
-   "upnl": -4340,
-   "pct": -43.4,
+   "ref_price": 49167.14,
+   "carried_pnl": -5170,
+   "liq": 51541.912862,
+   "upnl": -5209,
+   "pct": -52.1,
    "opened_at": 1798605022.9461238,
    "segments": [
     {
@@ -5719,6 +5757,12 @@
      "lev": 20,
      "carried_pnl": 0,
      "started_ts": 1798605022.9461238
+    },
+    {
+     "ref_price": 49167.14,
+     "lev": 10,
+     "carried_pnl": -5170,
+     "started_ts": 1798642492.6725435
     }
    ],
    "user": "cwl_lyratrainee",
@@ -5733,8 +5777,8 @@
    "ref_price": 39.64,
    "carried_pnl": 0,
    "liq": 41.622,
-   "upnl": -2725,
-   "pct": -27.2,
+   "upnl": -2674,
+   "pct": -26.7,
    "opened_at": 1798618017.732266,
    "segments": [
     {
@@ -5792,6 +5836,27 @@
   }
  ],
  "events": [
+  {
+   "ts": 1798642492.716792,
+   "kind": "adjusted",
+   "user": "cwl_lexatrainee",
+   "display": "CWL_LexaTrainee",
+   "text": "CWL_LexaTrainee pushed SHORT BTC to 10x (carried -5170)"
+  },
+  {
+   "ts": 1798642492.6725435,
+   "kind": "adjusted",
+   "user": "cwl_lyratrainee",
+   "display": "CWL_LyraTrainee",
+   "text": "CWL_LyraTrainee pushed SHORT BTC to 10x (carried -5170)"
+  },
+  {
+   "ts": 1798642492.6143363,
+   "kind": "adjusted",
+   "user": "astratrainee",
+   "display": "AstraTrainee",
+   "text": "AstraTrainee pushed SHORT BTC to 10x (carried -5170)"
+  },
   {
    "ts": 1798632858.7649007,
    "kind": "opened",
@@ -6135,32 +6200,52 @@
    "user": "cwl_lexatrainee",
    "display": "CWL_LexaTrainee",
    "text": "CWL_LexaTrainee opened SHORT BTC 20x @ $48,202.74"
-  },
-  {
-   "ts": 1798595302.9862661,
-   "kind": "opened",
-   "user": "cwl_danitrainee",
-   "display": "CWL_DaniTrainee",
-   "text": "CWL_DaniTrainee opened SHORT BTC 20x @ $48,199.27"
-  },
-  {
-   "ts": 1798595301.484041,
-   "kind": "opened",
-   "user": "cwl_lyratrainee",
-   "display": "CWL_LyraTrainee",
-   "text": "CWL_LyraTrainee opened SHORT BTC 20x @ $48,199.27"
-  },
-  {
-   "ts": 1798592847.7900627,
-   "kind": "closed",
-   "user": "astratrainee",
-   "display": "AstraTrainee",
-   "text": "AstraTrainee closed SHORT LTC",
-   "pnl": -191
   }
  ],
  "desk_calls": {
   "dani": [
+   {
+    "ts_utc": "2026-12-30T14:52:58Z",
+    "ts_mst": "2026-12-30 07:52 MST",
+    "agent": "dani",
+    "coin": "LTC",
+    "frame": "DAY",
+    "kind": "temp_top",
+    "state": "FORMING",
+    "level": 40.58,
+    "live": 40.17,
+    "detail": "inside: 6H greens pushing up toward top, bodies 0.12->0.28, no slowing, no touch yet; velocity: 3M PVC gap +0.01; BTC DAY red / 6H green pushing up alongside",
+    "qstate": {
+     "agent": "dani",
+     "subject": "LTC temp top, DAY frame, $40.58",
+     "setup": "forming-extreme-short",
+     "probabilities": {
+      "short": 0.55,
+      "long": 0.45
+     },
+     "proposed_side": "short",
+     "phase_deg": 55,
+     "evidence": [
+      "DAY forming red, temp top = HA high/open 40.58, live 40.17 (0.99% away at wake, 1.02% on recheck)",
+      "direction drill-down: MONTH red / WEEK red / DAY red / 6H green \u2014 DAY+6H split, no clean day direction",
+      "inside 6H: greens pushing up toward the top, bodies 0.12 -> 0.28, no slowing, no touch, no rejection yet \u2014 FORMING not REJECTING",
+      "velocity: 3M PVC gap +0.01 (live above 3M HA close 40.16) \u2014 mild up-velocity into the level, no extension through it",
+      "payload s28 fields: wick grade SMALL (wick_pct 0.0), fight-building verdict FLAT (directional 16.33% vs baseline 24.07%) \u2014 level uncontested so far; E1 big-frame class: 0 pierced first in 3,268 extremes at 6H+",
+      "BTC reference: DAY red but forming 6H green pushing up (live 48942.17) \u2014 market pushing up into LTC's top alongside it"
+     ],
+     "evidence_ids": [
+      "s28:LTC:DAY:top:1798588800000"
+     ],
+     "entangled_with": [
+      "BTC market-reference state",
+      "LTC DAY top level vs pressure at that level"
+     ],
+     "collapse_trigger": "REJECTED at the 40.58 DAY top, level pierced, or DAY candle close",
+     "issued_at": "2026-12-30T07:52:58-07:00",
+     "ttl_seconds": 1800,
+     "weight": 1.0
+    }
+   },
    {
     "ts_utc": "2026-12-30T12:15:45Z",
     "ts_mst": "2026-12-30 05:15 MST",
@@ -8281,53 +8366,35 @@
      "ttl_seconds": 1800,
      "weight": 1.0
     }
-   },
-   {
-    "ts_utc": "2026-12-29T06:31:07Z",
-    "ts_mst": "2026-12-28 23:31 MST",
-    "agent": "dani",
-    "coin": "BTC",
-    "frame": "6H",
-    "kind": "temp_top",
-    "state": "REJECTING",
-    "level": 49069.6,
-    "live": 48995.99,
-    "detail": "inside: 1H greens shrank then flipped red forming, live back inside; velocity: 3M PVC gap +5.44",
-    "qstate": {
-     "agent": "dani",
-     "subject": "BTC temp top, 6H frame, $49069.6",
-     "setup": "rejected-extreme-short",
-     "probabilities": {
-      "short": 0.58,
-      "long": 0.42
-     },
-     "proposed_side": "short",
-     "phase_deg": 55,
-     "evidence": [
-      "6H temp top 49069.60 REJECTED per detector (lit event, reason rejecting), live 48995.99 back inside, 0.150% below level, no pierce (pierce >49094.13)",
-      "inside 1H: greens shrank 208.06 to 49.83 then forming 1H flipped red body 94.49 - slowing/flip at the level",
-      "velocity: 3M PVC gap +5.44 - flat, no upward velocity through the top",
-      "direction drill-down MONTH red / WEEK green / DAY red / 6H green - split, DAY red aligns short, 6H+WEEK green against, priced into phase",
-      "fight-building RISING, directional wick upper 24.06%, wick grade SMALL (E4/E5 context only, never a firing condition)",
-      "6H maturity: count 1, not mature, forming green extends run",
-      "E1: big frames >=6H high-trust lane - 0 pierced first in 3,268 extremes (study phase)"
-     ],
-     "evidence_ids": [
-      "s28:BTC:6H:top:1798524000000"
-     ],
-     "entangled_with": [
-      "BTC market-reference state",
-      "LTC 6H red state (live 39.73, no top call)",
-      "level 49069.60 pressure/fight-building state"
-     ],
-     "collapse_trigger": "level pierced (>0.05% through 49069.60) or 6H candle close, or REJECTED confirmed on close record",
-     "issued_at": "2026-12-29T06:31:07Z",
-     "ttl_seconds": 1800,
-     "weight": 1.0
-    }
    }
   ],
   "lexa": [
+   {
+    "ts_utc": "2026-12-30T14:55:52Z",
+    "ts_mst": "2026-12-30 07:55 MST",
+    "agent": "lexa",
+    "coin": "BTC",
+    "frame": "6H",
+    "kind": "spread",
+    "state": "GOOD CYCLE",
+    "origin": "late-move exhaustion",
+    "level": 48888.55,
+    "live": 49148.25,
+    "detail": "EXHAUSTION FLAG UP +0.531% GOOD (own Binance math, live 49148.25 vs 6H HA close 48888.55); NOT flat land - prior 6H bodies large (415.87/55.18/449.10/530.44), price already ran 47703.30 DAY low to 49185 high this DAY candle, DAY forming red split vs 6H green, fight RISING 70.15 vs 60.23 baseline contested, maturity 6H count 1 not mature; 3M PVC +0.058% alive up, 3M greens expanding, live 0.075% under forming 3M HA high 49185; disposition: exhaustion flag, no ignition fire"
+   },
+   {
+    "ts_utc": "2026-12-30T14:55:52Z",
+    "ts_mst": "2026-12-30 07:55 MST",
+    "agent": "lexa",
+    "coin": "BTC",
+    "frame": "4H",
+    "kind": "spread",
+    "state": "GOOD CYCLE",
+    "origin": "late-move exhaustion",
+    "level": 48887.24,
+    "live": 49148.25,
+    "detail": "SAME-EVENT twin of BTC 6H exhaustion flag (same candle open 1798632000000, same move/price) - own math +0.534% GOOD vs 4H HA close 48887.24; logged, not fired separately"
+   },
    {
     "ts_utc": "2026-12-30T14:19:36Z",
     "ts_mst": "2026-12-30 07:19 MST",
@@ -9971,87 +10038,9 @@
      "ttl_seconds": 1800,
      "weight": 1.0
     }
-   },
-   {
-    "ts_utc": "2026-12-30T00:02:18Z",
-    "ts_mst": "2026-12-29 17:02 MST",
-    "agent": "lexa",
-    "coin": "LTC",
-    "frame": "6H",
-    "kind": "spread",
-    "state": "FAKE",
-    "origin": "building",
-    "level": 39.4275,
-    "live": 39.43,
-    "detail": "board 6H open: spread +0.006% FAKE UP, own Binance live 39.43 vs forming 6H HA close 39.4275; 4H +0.006% FAKE (does not ride, below GRAY); origin building - new candle 1798588800000, DAY red + 6H red = SHORT day, WEEK red forming; 3M PVC gap +0.006% flat; no ignition/exhaustion; LONGSHOT DAILY - AWARENESS ONLY: call 2026-12-28 LTC top 40.72 / bottom 38.85, BTC top 49583.58 / bottom 48463.03",
-    "qstate": {
-     "agent": "lexa",
-     "subject": "LTC 6H spread board @ 2026-12-30 00:00Z candle",
-     "setup": "spread-board",
-     "probabilities": {
-      "long": 0.42,
-      "short": 0.58
-     },
-     "proposed_side": "short",
-     "phase_deg": 70,
-     "evidence": [
-      "own Binance: LTC 6H spread +0.006% FAKE (live 39.43 vs HA close 39.4275), 4H +0.006% FAKE - below GRAY, no ignition",
-      "direction drill-down: DAY red (completed prev red, forming red), 6H red forming, WEEK red forming - DAY+6H red = SHORT day background",
-      "prior 6H bodies shrinking 1.092->0.449->0.282->0.154->0.228, no hard run in the + spread direction at birth - origin building, not flat-land ignition (FAKE class cannot fire)",
-      "3M PVC gap +0.006% flat - no velocity",
-      "open Lexa book: BTC short P000129 only, no LTC position - no exit read on LTC"
-     ],
-     "entangled_with": [
-      "LTC<->BTC market reference",
-      "call<->open Lexa BTC short P000129 (same-direction SHORT day)"
-     ],
-     "collapse_trigger": "6H candle close or spread class upgrade to GRAY/GOOD CYCLE on this candle, whichever first",
-     "issued_at": "2026-12-30T00:02:18Z",
-     "ttl_seconds": 1800,
-     "weight": 1.0
-    }
-   },
-   {
-    "ts_utc": "2026-12-30T00:02:18Z",
-    "ts_mst": "2026-12-29 17:02 MST",
-    "agent": "lexa",
-    "coin": "BTC",
-    "frame": "6H",
-    "kind": "spread",
-    "state": "FAKE",
-    "origin": "building",
-    "level": 48081.06,
-    "live": 48084.73,
-    "detail": "board 6H open: spread +0.008% FAKE UP, own Binance live 48084.73 vs forming 6H HA close 48081.06; 4H +0.008% FAKE (does not ride, below GRAY); origin building - new candle 1798588800000, DAY red + 6H red = SHORT day, WEEK red forming; 3M PVC gap +0.008% flat; no ignition/exhaustion; exit check: BTC short P000129 (entry 48111.06, uPnL +121 at engine check) - no exit call, no inside-frame slowing gate met at candle birth, PVC flat not collapsing against; LONGSHOT DAILY - AWARENESS ONLY: call 2026-12-28 BTC top 49583.58 / bottom 48463.03, LTC top 40.72 / bottom 38.85",
-    "qstate": {
-     "agent": "lexa",
-     "subject": "BTC 6H spread board @ 2026-12-30 00:00Z candle",
-     "setup": "spread-board",
-     "probabilities": {
-      "long": 0.43,
-      "short": 0.57
-     },
-     "proposed_side": "short",
-     "phase_deg": 70,
-     "evidence": [
-      "own Binance: BTC 6H spread +0.008% FAKE (live 48084.73 vs HA close 48081.06), 4H +0.008% FAKE - below GRAY, no ignition",
-      "direction drill-down: DAY red, 6H red forming, WEEK red forming - DAY+6H red = SHORT day background",
-      "prior 6H red bodies 530.44 then 449.10 in the preceding down run, spread at birth is ~zero on a newborn candle - origin building, not a flat-land ignition (FAKE class cannot fire)",
-      "3M PVC gap +0.008% flat - no velocity; 3M live within 0.15% of forming 3M HA high/low is a candle-birth artifact, no watch note issued",
-      "open Lexa position BTC short P000129 entry 48111.06 uPnL +121 - no \u00a717 slowing gate against it at candle birth, no exit call"
-     ],
-     "entangled_with": [
-      "BTC<->LTC primary",
-      "call<->open Lexa BTC short P000129"
-     ],
-     "collapse_trigger": "6H candle close or spread class upgrade to GRAY/GOOD CYCLE on this candle, or an exit call on P000129, whichever first",
-     "issued_at": "2026-12-30T00:02:18Z",
-     "ttl_seconds": 1800,
-     "weight": 1.0
-    }
    }
   ],
-  "updated": 1798642341.110403
+  "updated": 1798642645.7016432
  },
  "longshot_daily": {
   "call_date": "2026-12-29",
@@ -10131,10 +10120,10 @@
      "coin": "BTC",
      "side": "short",
      "entry": 47928.25,
-     "lev": 20,
-     "upnl": -4218,
-     "pct": -42.2,
-     "carried_pnl": 0,
+     "lev": 10,
+     "upnl": -5209,
+     "pct": -52.1,
+     "carried_pnl": -5170,
      "owner": false
     },
     {
@@ -10144,10 +10133,10 @@
      "coin": "BTC",
      "side": "short",
      "entry": 47928.25,
-     "lev": 20,
-     "upnl": -4218,
-     "pct": -42.2,
-     "carried_pnl": 0,
+     "lev": 10,
+     "upnl": -5209,
+     "pct": -52.1,
+     "carried_pnl": -5170,
      "owner": false
     },
     {
@@ -10158,8 +10147,8 @@
      "side": "short",
      "entry": 48755.49,
      "lev": 20,
-     "upnl": -753,
-     "pct": -7.5,
+     "upnl": -1768,
+     "pct": -17.7,
      "carried_pnl": 0,
      "owner": false
     },
@@ -10170,10 +10159,10 @@
      "coin": "BTC",
      "side": "short",
      "entry": 47928.25,
-     "lev": 20,
-     "upnl": -4218,
-     "pct": -42.2,
-     "carried_pnl": 0,
+     "lev": 10,
+     "upnl": -5209,
+     "pct": -52.1,
+     "carried_pnl": -5170,
      "owner": false
     }
    ],
@@ -10185,14 +10174,14 @@
    ],
    "leg_count": 4,
    "book_count": 4,
-   "combined_upnl": -13407,
+   "combined_upnl": -17395,
    "combined_margin_sats": 40000,
    "worst_leg": {
     "player": "AstraTrainee",
     "display": "AstraTrainee",
     "position_id": "P000156",
-    "pct": -42.2,
-    "upnl": -4218
+    "pct": -52.1,
+    "upnl": -5209
    },
    "has_owner_leg": false
   },
@@ -10211,8 +10200,8 @@
      "side": "short",
      "entry": 39.64,
      "lev": 20,
-     "upnl": -2725,
-     "pct": -27.2,
+     "upnl": -2674,
+     "pct": -26.7,
      "carried_pnl": 0,
      "owner": false
     },
@@ -10224,8 +10213,8 @@
      "side": "short",
      "entry": 39.64,
      "lev": 20,
-     "upnl": -2725,
-     "pct": -27.2,
+     "upnl": -2674,
+     "pct": -26.7,
      "carried_pnl": 0,
      "owner": false
     },
@@ -10237,8 +10226,8 @@
      "side": "short",
      "entry": 39.87,
      "lev": 20,
-     "upnl": -1555,
-     "pct": -15.6,
+     "upnl": -1505,
+     "pct": -15.1,
      "carried_pnl": 0,
      "owner": false
     },
@@ -10250,8 +10239,8 @@
      "side": "short",
      "entry": 39.64,
      "lev": 20,
-     "upnl": -2725,
-     "pct": -27.2,
+     "upnl": -2674,
+     "pct": -26.7,
      "carried_pnl": 0,
      "owner": false
     }
@@ -10264,17 +10253,17 @@
    ],
    "leg_count": 4,
    "book_count": 4,
-   "combined_upnl": -9730,
+   "combined_upnl": -9527,
    "combined_margin_sats": 40000,
    "worst_leg": {
     "player": "AstraTrainee",
     "display": "AstraTrainee",
     "position_id": "P000160",
-    "pct": -27.2,
-    "upnl": -2725
+    "pct": -26.7,
+    "upnl": -2674
    },
    "has_owner_leg": false
   }
  ],
- "exposure_ts": 1798642329.1154075
+ "exposure_ts": 1798642645.3842256
 }
