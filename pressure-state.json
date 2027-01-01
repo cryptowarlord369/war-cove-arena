@@ -1,46 +1,60 @@
 {
  "room": "War Cove Pressure Room",
- "generated_ts": 1798767962,
- "generated_mst": "2026-12-31 18:46:02 MST",
+ "generated_ts": 1798768327,
+ "generated_mst": "2026-12-31 18:52:07 MST",
  "coins": {
   "LTC": {
    "coin": "LTC",
    "symbol": "LTCUSDT",
-   "live": 39.84,
-   "price_ts": 1798767962,
-   "flow_ts": 1798767960,
+   "live": 39.88,
+   "price_ts": 1798768327,
+   "flow_ts": 1798768380,
    "gauge": {
-    "buy3": 40.79,
-    "sell3": 39.633,
-    "buy_share3": 50.72,
-    "delta3": 1.157,
-    "buy15": 242.932,
-    "sell15": 282.0,
-    "buy_share15": 46.28,
-    "delta15": -39.068,
+    "buy3": 49.926,
+    "sell3": 13.809,
+    "buy_share3": 78.33,
+    "delta3": 36.117,
+    "buy15": 377.294,
+    "sell15": 198.992,
+    "buy_share15": 65.47,
+    "delta15": 178.302,
     "verdict": "FLAT \u2014 NO EDGE",
-    "window_note": "bucket minutes [1798767780..1798767900] UTC"
+    "window_note": "bucket minutes [1798768200..1798768320] UTC"
    },
    "whales": {
     "basis": "single prints >= 50 LTC (aggTrades tracker)",
-    "feed": [],
-    "biggest": null,
-    "whale_delta15": 0,
+    "feed": [
+     {
+      "ts": 1798768114,
+      "price": 39.84,
+      "qty": 66.921,
+      "notional": 2666.1326400000003,
+      "side": "BUY"
+     }
+    ],
+    "biggest": {
+     "ts": 1798768114,
+     "price": 39.84,
+     "qty": 66.921,
+     "notional": 2666.1326400000003,
+     "side": "BUY"
+    },
+    "whale_delta15": 66.921,
     "lines": {
      "delta3": {
-      "value": 1.16,
+      "value": 36.12,
       "target": 750.0,
-      "dist": 748.84
+      "dist": 713.88
      },
      "whale": {
-      "value": 0,
+      "value": 66.92,
       "target": 750.0,
-      "dist": 750.0
+      "dist": 683.08
      },
      "print": {
-      "value": null,
-      "target": null,
-      "dist": null
+      "value": 66.921,
+      "target": 300.0,
+      "dist": 233.08
      }
     }
    },
@@ -692,33 +706,33 @@
       "open": 40.41552333453407,
       "high": 40.41552333453407,
       "low": 39.8,
-      "close": 39.935
+      "close": 39.945
      },
      "color": "red",
      "bands": [
       {
        "lo": 39.8,
        "hi": 39.82564680560559,
-       "bid": 469.678,
+       "bid": 473.55,
        "ask": 53.902
       },
       {
        "lo": 39.82564680560559,
        "hi": 39.85129361121117,
-       "bid": 62.539,
-       "ask": 99.202
+       "bid": 86.736,
+       "ask": 267.418
       },
       {
        "lo": 39.85129361121117,
        "hi": 39.87694041681676,
-       "bid": 544.12,
-       "ask": 499.292
+       "bid": 548.434,
+       "ask": 575.251
       },
       {
        "lo": 39.87694041681676,
        "hi": 39.90258722242234,
-       "bid": 403.015,
-       "ask": 481.258
+       "bid": 442.423,
+       "ask": 533.603
       },
       {
        "lo": 39.90258722242234,
@@ -842,15 +856,23 @@
       }
      ],
      "poc": 6,
-     "minutes": 105,
-     "prints": []
+     "minutes": 112,
+     "prints": [
+      {
+       "ts": 1798768114,
+       "price": 39.84,
+       "qty": 66.921,
+       "notional": 2666.1326400000003,
+       "side": "BUY"
+      }
+     ]
     }
    ],
    "spread": {
-    "usd": -0.095,
-    "pct": -0.2379,
+    "usd": -0.065,
+    "pct": -0.1627,
     "cls": "FAKE",
-    "ha_close": 39.935
+    "ha_close": 39.945
    },
    "predictions": {
     "enabled": true,
@@ -869,7 +891,7 @@
        "prob": 0.432,
        "state": "ARMED",
        "hit_ts": null,
-       "dist_pct": 2.51
+       "dist_pct": 2.4
       },
       "bottom": {
        "price": 39.7,
@@ -877,7 +899,7 @@
        "prob": 0.4145,
        "state": "ARMED",
        "hit_ts": null,
-       "dist_pct": -0.35
+       "dist_pct": -0.45
       }
      },
      "DAY": {
@@ -893,7 +915,7 @@
        "prob": 0.4267,
        "state": "ARMED",
        "hit_ts": null,
-       "dist_pct": 4.92
+       "dist_pct": 4.81
       },
       "bottom": {
        "price": 39.7,
@@ -901,7 +923,7 @@
        "prob": 0.407,
        "state": "ARMED",
        "hit_ts": null,
-       "dist_pct": -0.35
+       "dist_pct": -0.45
       }
      }
     },
@@ -939,40 +961,40 @@
      "color": "red",
      "points": {
       "P1": 40.290420161737515,
-      "P2": 40.11396008086876,
-      "P3": 39.9375,
+      "P2": 40.11771008086876,
+      "P3": 39.945,
       "P4": 39.8
      },
-     "live": 39.86,
-     "stale": false
+     "live": 39.88,
+     "stale": true
     },
     "6H": {
      "color": "red",
      "points": {
       "P1": 40.41552333453407,
-      "P2": 40.176511667267036,
-      "P3": 39.9375,
+      "P2": 40.18026166726703,
+      "P3": 39.945,
       "P4": 39.8
      },
-     "live": 39.86,
+     "live": 39.88,
      "stale": false
     }
    },
-   "fp_ts": 1798767961.5856166,
+   "fp_ts": 1798768327.5399764,
    "lit": {
     "DAY": {
      "top": {
       "level": 40.290420161737515,
       "state": "clear",
       "lit": false,
-      "dist_pct": 1.0931138468388726,
+      "dist_pct": 1.018654459521559,
       "stale": true
      },
      "bottom": {
       "level": 39.8,
-      "state": "hit",
-      "lit": true,
-      "dist_pct": null,
+      "state": "clear",
+      "lit": false,
+      "dist_pct": 0.20100502512564172,
       "stale": true
      }
     },
@@ -981,15 +1003,15 @@
       "level": 40.41552333453407,
       "state": "clear",
       "lit": false,
-      "dist_pct": 1.3745296081800118,
-      "stale": true
+      "dist_pct": 1.3250436722081929,
+      "stale": false
      },
      "bottom": {
       "level": 39.8,
       "state": "clear",
-      "lit": true,
-      "dist_pct": 0.1507537688442268,
-      "stale": true
+      "lit": false,
+      "dist_pct": 0.20100502512564172,
+      "stale": false
      }
     },
     "4H": {
@@ -997,57 +1019,71 @@
       "level": 40.289050392071104,
       "state": "clear",
       "lit": false,
-      "dist_pct": 1.0649305156011863,
+      "dist_pct": 1.015289236381711,
       "stale": false
      },
      "bottom": {
       "level": 39.8,
       "state": "clear",
-      "lit": true,
-      "dist_pct": 0.1507537688442268,
+      "lit": false,
+      "dist_pct": 0.20100502512564172,
       "stale": false
      }
     }
    },
-   "lit_ts": 1798767950.3879604,
+   "lit_ts": 1798768321.5901473,
    "levels6h": {
     "top": {
      "level": 40.41552333453407,
      "state": "clear",
      "lit": false,
-     "dist_pct": 1.3745296081800118,
-     "stale": true
+     "dist_pct": 1.3250436722081929,
+     "stale": false
     },
     "bottom": {
      "level": 39.8,
      "state": "clear",
-     "lit": true,
-     "dist_pct": 0.1507537688442268,
-     "stale": true
+     "lit": false,
+     "dist_pct": 0.20100502512564172,
+     "stale": false
     }
    }
   },
   "BTC": {
    "coin": "BTC",
    "symbol": "BTCUSDT",
-   "live": 49194.18,
-   "price_ts": 1798767962,
-   "flow_ts": 1798768020,
+   "live": 49246.31,
+   "price_ts": 1798768327,
+   "flow_ts": 1798768380,
    "gauge": {
-    "buy3": 8.8378,
-    "sell3": 7.2589,
-    "buy_share3": 54.9,
-    "delta3": 1.5789,
-    "buy15": 65.6951,
-    "sell15": 86.8751,
-    "buy_share15": 43.06,
-    "delta15": -21.1799,
+    "buy3": 5.026,
+    "sell3": 9.867,
+    "buy_share3": 33.75,
+    "delta3": -4.841,
+    "buy15": 71.4783,
+    "sell15": 74.1844,
+    "buy_share15": 49.07,
+    "delta15": -2.7061,
     "verdict": "FLAT \u2014 NO EDGE",
-    "window_note": "bucket minutes [1798767840..1798767960] UTC"
+    "window_note": "bucket minutes [1798768200..1798768320] UTC"
    },
    "whales": {
     "basis": "big prints >= $100,000 notional (cluster big_prints)",
     "feed": [
+     {
+      "ts": 1798768307,
+      "price": 49221.71,
+      "qty": 2.19002,
+      "notional": 107796.52933420001,
+      "side": "SELL"
+     },
+     {
+      "ts": 1798767975,
+      "price": 49194.18,
+      "qty": 3.83958,
+      "notional": 188884.98964440002,
+      "side": "BUY"
+     },
      {
       "ts": 1798767833,
       "price": 49151.57,
@@ -1075,51 +1111,30 @@
       "qty": 2.38566,
       "notional": 117374.8059924,
       "side": "BUY"
-     },
-     {
-      "ts": 1798767302,
-      "price": 49233.9,
-      "qty": 7.8987,
-      "notional": 388883.80593000003,
-      "side": "SELL"
-     },
-     {
-      "ts": 1798767302,
-      "price": 49233.91,
-      "qty": 12.18289,
-      "notional": 599811.3097999,
-      "side": "SELL"
-     },
-     {
-      "ts": 1798767282,
-      "price": 49203.46,
-      "qty": 2.8317,
-      "notional": 139329.437682,
-      "side": "BUY"
      }
     ],
     "biggest": {
-     "ts": 1798767302,
-     "price": 49233.91,
-     "qty": 12.18289,
-     "notional": 599811.3097999,
-     "side": "SELL"
+     "ts": 1798767975,
+     "price": 49194.18,
+     "qty": 3.83958,
+     "notional": 188884.98964440002,
+     "side": "BUY"
     },
-    "whale_delta15": -21.9047,
+    "whale_delta15": -3.0052,
     "lines": {
      "delta3": {
-      "value": 1.58,
+      "value": -4.84,
       "target": 750.0,
-      "dist": 748.42
+      "dist": 745.16
      },
      "whale": {
-      "value": -21.9,
+      "value": -3.01,
       "target": 750.0,
-      "dist": 728.1
+      "dist": 746.99
      },
      "print": {
-      "value": 12.18289,
-      "notional": 599811.3097999,
+      "value": 3.83958,
+      "notional": 188884.98964440002,
       "target": null,
       "dist": null
      }
@@ -1773,7 +1788,7 @@
       "open": 49807.97488812164,
       "high": 49807.97488812164,
       "low": 49080.65,
-      "close": 49286.792499999996
+      "close": 49299.8275
      },
      "color": "red",
      "bands": [
@@ -1798,20 +1813,20 @@
       {
        "lo": 49171.565611015205,
        "hi": 49201.87081468694,
-       "bid": 40.2267,
-       "ask": 73.5186
+       "bid": 41.5625,
+       "ask": 79.1416
       },
       {
        "lo": 49201.87081468694,
        "hi": 49232.176018358674,
-       "bid": 207.0805,
-       "ask": 126.7155
+       "bid": 227.4161,
+       "ask": 149.8103
       },
       {
        "lo": 49232.176018358674,
        "hi": 49262.48122203041,
-       "bid": 98.0419,
-       "ask": 110.6674
+       "bid": 111.2055,
+       "ask": 120.707
       },
       {
        "lo": 49262.48122203041,
@@ -1923,27 +1938,13 @@
       }
      ],
      "poc": 4,
-     "minutes": 106,
+     "minutes": 112,
      "prints": [
       {
-       "ts": 1798767302,
-       "price": 49233.91,
-       "qty": 12.18289,
-       "notional": 599811.3097999,
-       "side": "SELL"
-      },
-      {
-       "ts": 1798767302,
-       "price": 49233.9,
-       "qty": 7.8987,
-       "notional": 388883.80593000003,
-       "side": "SELL"
-      },
-      {
-       "ts": 1798767282,
-       "price": 49203.46,
-       "qty": 2.8317,
-       "notional": 139329.437682,
+       "ts": 1798767975,
+       "price": 49194.18,
+       "qty": 3.83958,
+       "notional": 188884.98964440002,
        "side": "BUY"
       },
       {
@@ -1968,6 +1969,13 @@
        "side": "SELL"
       },
       {
+       "ts": 1798768307,
+       "price": 49221.71,
+       "qty": 2.19002,
+       "notional": 107796.52933420001,
+       "side": "SELL"
+      },
+      {
        "ts": 1798767833,
        "price": 49151.57,
        "qty": 2.07962,
@@ -1978,86 +1986,13 @@
     }
    ],
    "spread": {
-    "usd": -92.6125,
-    "pct": -0.1879,
+    "usd": -53.5175,
+    "pct": -0.1086,
     "cls": "FAKE",
-    "ha_close": 49286.792499999996
+    "ha_close": 49299.8275
    },
    "predictions": {
-    "enabled": true,
-    "launched_ts": 1798372460,
-    "frames": {
-     "6H": {
-      "candle_open": 1798761600,
-      "candle_close": 1798783200,
-      "ha_open": 49807.97488812164,
-      "issued_ts": 1798761607,
-      "streak_state": "1",
-      "prior_color": "red",
-      "top": {
-       "price": 50285.74227624326,
-       "leg": "carried",
-       "prob": 0.4268,
-       "state": "ARMED",
-       "hit_ts": null,
-       "dist_pct": 2.22
-      },
-      "bottom": {
-       "price": 49059.01,
-       "leg": "carried",
-       "prob": 0.3968,
-       "state": "ARMED",
-       "hit_ts": null,
-       "dist_pct": -0.27
-      }
-     },
-     "DAY": {
-      "candle_open": 1798761600,
-      "candle_close": 1798848000,
-      "ha_open": 49439.853756573524,
-      "issued_ts": 1798761607,
-      "streak_state": "1",
-      "prior_color": "green",
-      "top": {
-       "price": 51691.63,
-       "leg": "carried",
-       "prob": 0.4314,
-       "state": "ARMED",
-       "hit_ts": null,
-       "dist_pct": 5.08
-      },
-      "bottom": {
-       "price": 48874.01,
-       "leg": "carried",
-       "prob": 0.3899,
-       "state": "ARMED",
-       "hit_ts": null,
-       "dist_pct": -0.65
-      }
-     }
-    },
-    "record": {
-     "6H": {
-      "top": {
-       "hits": 9,
-       "total": 19
-      },
-      "bottom": {
-       "hits": 9,
-       "total": 19
-      }
-     },
-     "DAY": {
-      "top": {
-       "hits": 3,
-       "total": 5
-      },
-      "bottom": {
-       "hits": 2,
-       "total": 5
-      }
-     }
-    }
+    "enabled": false
    },
    "direction": {
     "MONTH": "red",
@@ -2070,40 +2005,40 @@
      "color": "red",
      "points": {
       "P1": 49439.853756573524,
-      "P2": 49362.526878286764,
-      "P3": 49285.2,
+      "P2": 49367.683128286764,
+      "P3": 49295.5125,
       "P4": 49080.65
      },
      "live": null,
-     "stale": true
+     "stale": false
     },
     "6H": {
      "color": "red",
      "points": {
       "P1": 49807.97488812164,
-      "P2": 49544.31619406082,
-      "P3": 49280.6575,
+      "P2": 49551.74369406082,
+      "P3": 49295.5125,
       "P4": 49080.65
      },
      "live": null,
-     "stale": true
+     "stale": false
     }
    },
-   "fp_ts": 1798767961.5856166,
+   "fp_ts": 1798768327.5399764,
    "lit": {
     "DAY": {
      "top": {
       "level": 49489.39,
       "state": "clear",
       "lit": false,
-      "dist_pct": 0.653129893094249,
+      "dist_pct": 0.526011737061216,
       "stale": false
      },
      "bottom": {
       "level": 49080.65,
       "state": "clear",
-      "lit": true,
-      "dist_pct": 0.17422344651100186,
+      "lit": false,
+      "dist_pct": 0.3024002330857441,
       "stale": false
      }
     },
@@ -2112,14 +2047,14 @@
       "level": 49807.97488812164,
       "state": "clear",
       "lit": false,
-      "dist_pct": 1.2885785651058361,
+      "dist_pct": 1.1622734901829863,
       "stale": false
      },
      "bottom": {
       "level": 49080.65,
       "state": "clear",
-      "lit": true,
-      "dist_pct": 0.17422344651100186,
+      "lit": false,
+      "dist_pct": 0.3024002330857441,
       "stale": false
      }
     },
@@ -2128,32 +2063,32 @@
       "level": 49703.59875905707,
       "state": "clear",
       "lit": false,
-      "dist_pct": 1.0812874167569941,
-      "stale": false
+      "dist_pct": 0.944959260060599,
+      "stale": true
      },
      "bottom": {
       "level": 49080.65,
       "state": "clear",
-      "lit": true,
-      "dist_pct": 0.17422344651100186,
-      "stale": false
+      "lit": false,
+      "dist_pct": 0.31228192780657305,
+      "stale": true
      }
     }
    },
-   "lit_ts": 1798767950.3879604,
+   "lit_ts": 1798768321.5901473,
    "levels6h": {
     "top": {
      "level": 49807.97488812164,
      "state": "clear",
      "lit": false,
-     "dist_pct": 1.2885785651058361,
+     "dist_pct": 1.1622734901829863,
      "stale": false
     },
     "bottom": {
      "level": 49080.65,
      "state": "clear",
-     "lit": true,
-     "dist_pct": 0.17422344651100186,
+     "lit": false,
+     "dist_pct": 0.3024002330857441,
      "stale": false
     }
    }
@@ -2169,56 +2104,56 @@
     "coin": "LTC",
     "side": "long",
     "lev": 10,
-    "upnl": -5373,
-    "pct": -53.7
+    "upnl": -5298,
+    "pct": -53.0
    },
    {
     "book": "AstraTrainee",
     "coin": "BTC",
     "side": "long",
     "lev": 20,
-    "upnl": -1037,
-    "pct": -10.4
+    "upnl": -840,
+    "pct": -8.4
    },
    {
     "book": "CWL_LyraTrainee",
     "coin": "LTC",
     "side": "long",
     "lev": 10,
-    "upnl": -5468,
-    "pct": -54.7
+    "upnl": -5393,
+    "pct": -53.9
    },
    {
     "book": "CWL_LyraTrainee",
     "coin": "BTC",
     "side": "long",
     "lev": 20,
-    "upnl": -1051,
-    "pct": -10.5
+    "upnl": -853,
+    "pct": -8.5
    },
    {
     "book": "CWL_DaniTrainee",
     "coin": "BTC",
     "side": "long",
     "lev": 20,
-    "upnl": -1051,
-    "pct": -10.5
+    "upnl": -853,
+    "pct": -8.5
    },
    {
     "book": "CWL_LexaTrainee",
     "coin": "LTC",
     "side": "long",
     "lev": 10,
-    "upnl": -5468,
-    "pct": -54.7
+    "upnl": -5393,
+    "pct": -53.9
    },
    {
     "book": "CWL_LexaTrainee",
     "coin": "BTC",
     "side": "long",
     "lev": 20,
-    "upnl": -1037,
-    "pct": -10.4
+    "upnl": -840,
+    "pct": -8.4
    }
   ]
  },
