@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1798821192.6734166,
- "published_ts": 1798821194.280177,
+ "engine_ts": 1798821504.8234742,
+ "published_ts": 1798821507.0238853,
  "prices": {
-  "LTC": 40.24,
-  "BTC": 49146.98,
-  "ETH": 1616.52,
-  "BNB": 463.8,
-  "SOL": 60.79
+  "LTC": 40.21,
+  "BTC": 49088.11,
+  "ETH": 1613.49,
+  "BNB": 463.4,
+  "SOL": 60.68
  },
  "price_timestamps": {
-  "LTC": 1798821192.6734166,
-  "BTC": 1798821192.6734166,
-  "ETH": 1798821192.6734166,
-  "BNB": 1798821192.6734166,
-  "SOL": 1798821192.6734166
+  "LTC": 1798821504.8234742,
+  "BTC": 1798821504.8234742,
+  "ETH": 1798821504.8234742,
+  "BNB": 1798821504.8234742,
+  "SOL": 1798821504.8234742
  },
- "price_ts": 1798821192.6734166,
+ "price_ts": 1798821504.8234742,
  "coins": [
   "LTC",
   "BTC",
@@ -38,12 +38,12 @@
   "green": {
    "realized": -45549,
    "open": 3,
-   "unrealized": -51
+   "unrealized": -770
   },
   "red": {
    "realized": -34619,
-   "open": 0,
-   "unrealized": 0
+   "open": 3,
+   "unrealized": 447
   }
  },
  "leaderboard": [
@@ -136,7 +136,7 @@
     "balance": 79486,
     "busts": 0,
     "streak": 2,
-    "last_cmd_ts": 1798820110.6015441
+    "last_cmd_ts": 1798821424.3934665
    },
    "positions": [
     {
@@ -148,8 +148,8 @@
      "ref_price": 49150.0,
      "carried_pnl": 0,
      "liq": 46692.5,
-     "upnl": -12,
-     "pct": -0.1,
+     "upnl": -252,
+     "pct": -2.5,
      "opened_at": 1798820110.6015441,
      "segments": [
       {
@@ -159,27 +159,30 @@
        "started_ts": 1798820110.6015441
       }
      ]
+    },
+    {
+     "position_id": "P000256",
+     "coin": "LTC",
+     "side": "short",
+     "lev": 20,
+     "entry": 40.24,
+     "ref_price": 40.24,
+     "carried_pnl": 0,
+     "liq": 42.252,
+     "upnl": 149,
+     "pct": 1.5,
+     "opened_at": 1798821424.3934665,
+     "segments": [
+      {
+       "ref_price": 40.24,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1798821424.3934665
+      }
+     ]
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1798690209111-f4784aad-BTC-close.json",
-     "intent": {
-      "action": "close",
-      "coin": "BTC",
-      "side": "long",
-      "position_id": "P000191"
-     },
-     "command": "!close long BTC",
-     "result": {
-      "status": "closed",
-      "pnl": 923,
-      "coin": "BTC",
-      "side": "long",
-      "position_id": "P000191"
-     },
-     "processed_ts": 1798690209.1121306
-    },
     {
      "intent_id": "1798696723818-5223e4c0-BTC-open.json",
      "intent": {
@@ -1163,6 +1166,26 @@
       "position_id": "P000253"
      },
      "processed_ts": 1798820110.6015441
+    },
+    {
+     "intent_id": "1798821424393-d37da19f-LTC-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "LTC",
+      "side": "short",
+      "lev": 20
+     },
+     "command": "!short LTC 20x",
+     "result": {
+      "status": "opened",
+      "side": "short",
+      "coin": "LTC",
+      "lev": 20,
+      "entry": 40.24,
+      "liq": 42.252,
+      "position_id": "P000256"
+     },
+     "processed_ts": 1798821424.3934665
     }
    ]
   },
@@ -3229,7 +3252,7 @@
     "balance": 78721,
     "busts": 0,
     "streak": 2,
-    "last_cmd_ts": 1798820109.0987177
+    "last_cmd_ts": 1798821422.8913546
    },
    "positions": [
     {
@@ -3241,8 +3264,8 @@
      "ref_price": 49150.0,
      "carried_pnl": 0,
      "liq": 46692.5,
-     "upnl": -12,
-     "pct": -0.1,
+     "upnl": -252,
+     "pct": -2.5,
      "opened_at": 1798820109.0987177,
      "segments": [
       {
@@ -3252,29 +3275,30 @@
        "started_ts": 1798820109.0987177
       }
      ]
+    },
+    {
+     "position_id": "P000255",
+     "coin": "LTC",
+     "side": "short",
+     "lev": 20,
+     "entry": 40.24,
+     "ref_price": 40.24,
+     "carried_pnl": 0,
+     "liq": 42.252,
+     "upnl": 149,
+     "pct": 1.5,
+     "opened_at": 1798821422.8913546,
+     "segments": [
+      {
+       "ref_price": 40.24,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1798821422.8913546
+      }
+     ]
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1798724626287-369b67ec-BTC-open.json",
-     "intent": {
-      "action": "open",
-      "coin": "BTC",
-      "side": "long",
-      "lev": 20
-     },
-     "command": "!long BTC 20x",
-     "result": {
-      "status": "opened",
-      "side": "long",
-      "coin": "BTC",
-      "lev": 20,
-      "entry": 50896.79,
-      "liq": 48351.9505,
-      "position_id": "P000196"
-     },
-     "processed_ts": 1798724626.2872155
-    },
     {
      "intent_id": "1798727549308-86c310d7-BTC-push.json",
      "intent": {
@@ -4258,6 +4282,26 @@
       "position_id": "P000252"
      },
      "processed_ts": 1798820109.0987177
+    },
+    {
+     "intent_id": "1798821422890-59e7c07d-LTC-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "LTC",
+      "side": "short",
+      "lev": 20
+     },
+     "command": "!short LTC 20x",
+     "result": {
+      "status": "opened",
+      "side": "short",
+      "coin": "LTC",
+      "lev": 20,
+      "entry": 40.24,
+      "liq": 42.252,
+      "position_id": "P000255"
+     },
+     "processed_ts": 1798821422.8913546
     }
    ]
   },
@@ -4276,7 +4320,7 @@
     "balance": 75726,
     "busts": 0,
     "streak": 2,
-    "last_cmd_ts": 1798820107.5965736
+    "last_cmd_ts": 1798821421.3875182
    },
    "positions": [
     {
@@ -4288,8 +4332,8 @@
      "ref_price": 49153.55,
      "carried_pnl": 0,
      "liq": 46695.8725,
-     "upnl": -27,
-     "pct": -0.3,
+     "upnl": -266,
+     "pct": -2.7,
      "opened_at": 1798820107.5965736,
      "segments": [
       {
@@ -4299,27 +4343,30 @@
        "started_ts": 1798820107.5965736
       }
      ]
+    },
+    {
+     "position_id": "P000254",
+     "coin": "LTC",
+     "side": "short",
+     "lev": 20,
+     "entry": 40.24,
+     "ref_price": 40.24,
+     "carried_pnl": 0,
+     "liq": 42.252,
+     "upnl": 149,
+     "pct": 1.5,
+     "opened_at": 1798821421.3875182,
+     "segments": [
+      {
+       "ref_price": 40.24,
+       "lev": 20,
+       "carried_pnl": 0,
+       "started_ts": 1798821421.3875182
+      }
+     ]
     }
    ],
    "recent_results": [
-    {
-     "intent_id": "1798666034700-7c3d3245-BTC-close.json",
-     "intent": {
-      "action": "close",
-      "coin": "BTC",
-      "side": "long",
-      "position_id": "P000169"
-     },
-     "command": "!close long BTC",
-     "result": {
-      "status": "closed",
-      "pnl": -414,
-      "coin": "BTC",
-      "side": "long",
-      "position_id": "P000169"
-     },
-     "processed_ts": 1798666034.7025776
-    },
     {
      "intent_id": "1798666694007-e72fe43f-LTC-push.json",
      "intent": {
@@ -5307,6 +5354,26 @@
       "position_id": "P000251"
      },
      "processed_ts": 1798820107.5965736
+    },
+    {
+     "intent_id": "1798821421387-910b3cd9-LTC-open.json",
+     "intent": {
+      "action": "open",
+      "coin": "LTC",
+      "side": "short",
+      "lev": 20
+     },
+     "command": "!short LTC 20x",
+     "result": {
+      "status": "opened",
+      "side": "short",
+      "coin": "LTC",
+      "lev": 20,
+      "entry": 40.24,
+      "liq": 42.252,
+      "position_id": "P000254"
+     },
+     "processed_ts": 1798821421.3875182
     }
    ]
   },
@@ -5484,8 +5551,8 @@
    "ref_price": 49150.0,
    "carried_pnl": 0,
    "liq": 46692.5,
-   "upnl": -12,
-   "pct": -0.1,
+   "upnl": -252,
+   "pct": -2.5,
    "opened_at": 1798820110.6015441,
    "segments": [
     {
@@ -5493,6 +5560,29 @@
      "lev": 20,
      "carried_pnl": 0,
      "started_ts": 1798820110.6015441
+    }
+   ],
+   "user": "astratrainee",
+   "display": "AstraTrainee"
+  },
+  {
+   "position_id": "P000256",
+   "coin": "LTC",
+   "side": "short",
+   "lev": 20,
+   "entry": 40.24,
+   "ref_price": 40.24,
+   "carried_pnl": 0,
+   "liq": 42.252,
+   "upnl": 149,
+   "pct": 1.5,
+   "opened_at": 1798821424.3934665,
+   "segments": [
+    {
+     "ref_price": 40.24,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1798821424.3934665
     }
    ],
    "user": "astratrainee",
@@ -5507,8 +5597,8 @@
    "ref_price": 49150.0,
    "carried_pnl": 0,
    "liq": 46692.5,
-   "upnl": -12,
-   "pct": -0.1,
+   "upnl": -252,
+   "pct": -2.5,
    "opened_at": 1798820109.0987177,
    "segments": [
     {
@@ -5516,6 +5606,29 @@
      "lev": 20,
      "carried_pnl": 0,
      "started_ts": 1798820109.0987177
+    }
+   ],
+   "user": "cwl_lexatrainee",
+   "display": "CWL_LexaTrainee"
+  },
+  {
+   "position_id": "P000255",
+   "coin": "LTC",
+   "side": "short",
+   "lev": 20,
+   "entry": 40.24,
+   "ref_price": 40.24,
+   "carried_pnl": 0,
+   "liq": 42.252,
+   "upnl": 149,
+   "pct": 1.5,
+   "opened_at": 1798821422.8913546,
+   "segments": [
+    {
+     "ref_price": 40.24,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1798821422.8913546
     }
    ],
    "user": "cwl_lexatrainee",
@@ -5530,8 +5643,8 @@
    "ref_price": 49153.55,
    "carried_pnl": 0,
    "liq": 46695.8725,
-   "upnl": -27,
-   "pct": -0.3,
+   "upnl": -266,
+   "pct": -2.7,
    "opened_at": 1798820107.5965736,
    "segments": [
     {
@@ -5543,9 +5656,32 @@
    ],
    "user": "cwl_lyratrainee",
    "display": "CWL_LyraTrainee"
+  },
+  {
+   "position_id": "P000254",
+   "coin": "LTC",
+   "side": "short",
+   "lev": 20,
+   "entry": 40.24,
+   "ref_price": 40.24,
+   "carried_pnl": 0,
+   "liq": 42.252,
+   "upnl": 149,
+   "pct": 1.5,
+   "opened_at": 1798821421.3875182,
+   "segments": [
+    {
+     "ref_price": 40.24,
+     "lev": 20,
+     "carried_pnl": 0,
+     "started_ts": 1798821421.3875182
+    }
+   ],
+   "user": "cwl_lyratrainee",
+   "display": "CWL_LyraTrainee"
   }
  ],
- "open_positions_total": 3,
+ "open_positions_total": 6,
  "biggest_win": {
   "display": "CWL_LexaTrainee",
   "coin": "LTC",
@@ -5589,6 +5725,27 @@
   }
  ],
  "events": [
+  {
+   "ts": 1798821424.3934665,
+   "kind": "opened",
+   "user": "astratrainee",
+   "display": "AstraTrainee",
+   "text": "AstraTrainee opened SHORT LTC 20x @ $40.24"
+  },
+  {
+   "ts": 1798821422.8913546,
+   "kind": "opened",
+   "user": "cwl_lexatrainee",
+   "display": "CWL_LexaTrainee",
+   "text": "CWL_LexaTrainee opened SHORT LTC 20x @ $40.24"
+  },
+  {
+   "ts": 1798821421.3875182,
+   "kind": "opened",
+   "user": "cwl_lyratrainee",
+   "display": "CWL_LyraTrainee",
+   "text": "CWL_LyraTrainee opened SHORT LTC 20x @ $40.24"
+  },
   {
    "ts": 1798820110.6015441,
    "kind": "opened",
@@ -5933,29 +6090,6 @@
    "user": "cwl_lyratrainee",
    "display": "CWL_LyraTrainee",
    "text": "CWL_LyraTrainee opened SHORT BTC 20x @ $49,426.36"
-  },
-  {
-   "ts": 1798806028.475967,
-   "kind": "closed",
-   "user": "astratrainee",
-   "display": "AstraTrainee",
-   "text": "AstraTrainee closed LONG BTC",
-   "pnl": -434
-  },
-  {
-   "ts": 1798806027.458724,
-   "kind": "adjusted",
-   "user": "astratrainee",
-   "display": "AstraTrainee",
-   "text": "AstraTrainee pushed LONG BTC to 5x (carried -434)"
-  },
-  {
-   "ts": 1798806026.4331787,
-   "kind": "closed",
-   "user": "cwl_lexatrainee",
-   "display": "CWL_LexaTrainee",
-   "text": "CWL_LexaTrainee closed LONG BTC",
-   "pnl": -475
   }
  ],
  "desk_calls": {
@@ -9380,7 +9514,7 @@
     }
    }
   ],
-  "updated": 1798821194.2802007
+  "updated": 1798821507.023908
  },
  "longshot_daily": {
   "call_date": "2026-12-31",
@@ -9473,8 +9607,8 @@
      "side": "long",
      "entry": 49150.0,
      "lev": 20,
-     "upnl": -97,
-     "pct": -1.0,
+     "upnl": -233,
+     "pct": -2.3,
      "carried_pnl": 0,
      "owner": false
     },
@@ -9486,8 +9620,8 @@
      "side": "long",
      "entry": 49153.55,
      "lev": 20,
-     "upnl": -111,
-     "pct": -1.1,
+     "upnl": -248,
+     "pct": -2.5,
      "carried_pnl": 0,
      "owner": false
     },
@@ -9499,8 +9633,8 @@
      "side": "long",
      "entry": 49150.0,
      "lev": 20,
-     "upnl": -97,
-     "pct": -1.0,
+     "upnl": -233,
+     "pct": -2.3,
      "carried_pnl": 0,
      "owner": false
     }
@@ -9512,17 +9646,82 @@
    ],
    "leg_count": 3,
    "book_count": 3,
-   "combined_upnl": -305,
+   "combined_upnl": -714,
    "combined_margin_sats": 30000,
    "worst_leg": {
     "player": "CWL_LyraTrainee",
     "display": "CWL_LyraTrainee",
     "position_id": "P000251",
-    "pct": -1.1,
-    "upnl": -111
+    "pct": -2.5,
+    "upnl": -248
+   },
+   "has_owner_leg": false
+  },
+  {
+   "group_key": "coin_side:LTC|short",
+   "link_id": null,
+   "grouped_by": "coin_side",
+   "coin": "LTC",
+   "side": "short",
+   "legs": [
+    {
+     "player": "AstraTrainee",
+     "display": "AstraTrainee",
+     "position_id": "P000256",
+     "coin": "LTC",
+     "side": "short",
+     "entry": 40.24,
+     "lev": 20,
+     "upnl": 99,
+     "pct": 1.0,
+     "carried_pnl": 0,
+     "owner": false
+    },
+    {
+     "player": "CWL_LyraTrainee",
+     "display": "CWL_LyraTrainee",
+     "position_id": "P000254",
+     "coin": "LTC",
+     "side": "short",
+     "entry": 40.24,
+     "lev": 20,
+     "upnl": 99,
+     "pct": 1.0,
+     "carried_pnl": 0,
+     "owner": false
+    },
+    {
+     "player": "CWL_LexaTrainee",
+     "display": "CWL_LexaTrainee",
+     "position_id": "P000255",
+     "coin": "LTC",
+     "side": "short",
+     "entry": 40.24,
+     "lev": 20,
+     "upnl": 99,
+     "pct": 1.0,
+     "carried_pnl": 0,
+     "owner": false
+    }
+   ],
+   "books": [
+    "AstraTrainee",
+    "CWL_LyraTrainee",
+    "CWL_LexaTrainee"
+   ],
+   "leg_count": 3,
+   "book_count": 3,
+   "combined_upnl": 297,
+   "combined_margin_sats": 30000,
+   "worst_leg": {
+    "player": "AstraTrainee",
+    "display": "AstraTrainee",
+    "position_id": "P000256",
+    "pct": 1.0,
+    "upnl": 99
    },
    "has_owner_leg": false
   }
  ],
- "exposure_ts": 1798821183.4854162
+ "exposure_ts": 1798821499.4777818
 }
