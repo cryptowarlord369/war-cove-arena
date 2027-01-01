@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1798827449.1672754,
- "published_ts": 1798827450.2219954,
+ "engine_ts": 1798827757.366607,
+ "published_ts": 1798827759.5148969,
  "prices": {
-  "LTC": 40.53,
-  "BTC": 49057.48,
-  "ETH": 1614.74,
-  "BNB": 463.9,
-  "SOL": 60.78
+  "LTC": 40.54,
+  "BTC": 49042.29,
+  "ETH": 1614.8,
+  "BNB": 463.7,
+  "SOL": 60.76
  },
  "price_timestamps": {
-  "LTC": 1798827449.1672754,
-  "BTC": 1798827449.1672754,
-  "ETH": 1798827449.1672754,
-  "BNB": 1798827449.1672754,
-  "SOL": 1798827449.1672754
+  "LTC": 1798827757.366607,
+  "BTC": 1798827757.366607,
+  "ETH": 1798827757.366607,
+  "BNB": 1798827757.366607,
+  "SOL": 1798827757.366607
  },
- "price_ts": 1798827449.1672754,
+ "price_ts": 1798827757.366607,
  "coins": [
   "LTC",
   "BTC",
@@ -43,7 +43,7 @@
   "red": {
    "realized": -32998,
    "open": 3,
-   "unrealized": -4323
+   "unrealized": -4473
   }
  },
  "leaderboard": [
@@ -148,8 +148,8 @@
      "ref_price": 40.24,
      "carried_pnl": 0,
      "liq": 42.252,
-     "upnl": -1441,
-     "pct": -14.4,
+     "upnl": -1491,
+     "pct": -14.9,
      "opened_at": 1798821424.3934665,
      "segments": [
       {
@@ -3243,8 +3243,8 @@
      "ref_price": 40.24,
      "carried_pnl": 0,
      "liq": 42.252,
-     "upnl": -1441,
-     "pct": -14.4,
+     "upnl": -1491,
+     "pct": -14.9,
      "opened_at": 1798821422.8913546,
      "segments": [
       {
@@ -4290,8 +4290,8 @@
      "ref_price": 40.24,
      "carried_pnl": 0,
      "liq": 42.252,
-     "upnl": -1441,
-     "pct": -14.4,
+     "upnl": -1491,
+     "pct": -14.9,
      "opened_at": 1798821421.3875182,
      "segments": [
       {
@@ -5486,8 +5486,8 @@
    "ref_price": 40.24,
    "carried_pnl": 0,
    "liq": 42.252,
-   "upnl": -1441,
-   "pct": -14.4,
+   "upnl": -1491,
+   "pct": -14.9,
    "opened_at": 1798821424.3934665,
    "segments": [
     {
@@ -5509,8 +5509,8 @@
    "ref_price": 40.24,
    "carried_pnl": 0,
    "liq": 42.252,
-   "upnl": -1441,
-   "pct": -14.4,
+   "upnl": -1491,
+   "pct": -14.9,
    "opened_at": 1798821422.8913546,
    "segments": [
     {
@@ -5532,8 +5532,8 @@
    "ref_price": 40.24,
    "carried_pnl": 0,
    "liq": 42.252,
-   "upnl": -1441,
-   "pct": -14.4,
+   "upnl": -1491,
+   "pct": -14.9,
    "opened_at": 1798821421.3875182,
    "segments": [
     {
@@ -5961,6 +5961,51 @@
  ],
  "desk_calls": {
   "dani": [
+   {
+    "ts_utc": "2027-01-01T18:22:07Z",
+    "ts_mst": "2027-01-01 11:22 MST",
+    "agent": "dani",
+    "coin": "LTC",
+    "frame": "6H",
+    "kind": "temp_bottom",
+    "state": "FORMING",
+    "level": 40.10162791681676,
+    "live": 40.53,
+    "detail": "inside: 1H forming green body 0.30 vs prior green 0.54, 3M red bodies shrinking 0.11->0.07->0.06->0.03 with lows stalling 40.52/40.52/40.47/40.48 - no touch/rejection yet, FORMING not REJECTING; velocity: 3M PVC gap +0.03; BTC 6H red forming, no upside support",
+    "qstate": {
+     "agent": "dani",
+     "subject": "LTC temp bottom, 6H frame, $40.10",
+     "setup": "forming-extreme-long",
+     "probabilities": {
+      "long": 0.52,
+      "short": 0.48
+     },
+     "proposed_side": "long",
+     "phase_deg": 65,
+     "evidence": [
+      "level verified on own Binance HA chain: 6H forming (candle open 1798826400000) HA low 40.1016 exact = wake level 40.10162791681676, HA open 40.1016 / HA close 40.62 green, live 40.53 was 0.94% above at wake (payload live 40.48)",
+      "direction drill-down: MONTH red / WEEK red / DAY red (body 0.09, low 39.48) / 6H green forming - DAY+6H split, bigger frames red background, so this bottom is counter-direction on the day",
+      "inside NOT rejecting: no touch of 40.10 in this candle, live moving up away from the birth low; 1H forming green body 0.30, 3M red bodies shrinking 0.11->0.07->0.06->0.03 - slowing micro-downside only, no rejection confirmed, so FORMING not REJECTING (REJECTING discipline)",
+      "velocity: 3M PVC gap +0.03 (live 40.53 vs forming 3M HA close 40.51) - essentially flat, no downward velocity through the level, no pierce (pierce band below 40.08)",
+      "payload evidence: fight-building verdict RISING (directional lower 33.43% vs baseline directional 31.68%, E4 attention only), wick grade SMALL lower 0.0% (E5 grade only, never a firing condition), maturity_6h count 0 not mature (E3)",
+      "Four Points 6H green: bottom 40.10 is P1 (bottom of body / birth point); live 40.53 sits above P2 midpoint, inside the candle",
+      "cross-coin: BTC live ~49065, 6H red forming (HA low 49022.85), DAY red / WEEK green - market reference gives no upside support",
+      "E1 big-frame class: 6H-and-above extremes pierced first 0.0% in 3,268 study extremes - class context only, rejection still makes any entry"
+     ],
+     "evidence_ids": [
+      "s28:LTC:6H:bottom:1798826400000"
+     ],
+     "entangled_with": [
+      "BTC market-reference state",
+      "LTC 6H/DAY level 40.10 pressure at the level",
+      "call<->any position opened on CWL_DaniTrainee off this call"
+     ],
+     "collapse_trigger": "REJECTED confirmed, level pierced, or 6H candle close",
+     "issued_at": "2027-01-01T11:22:07-07:00",
+     "ttl_seconds": 1800,
+     "weight": 1.0
+    }
+   },
    {
     "ts_utc": "2027-01-01T18:06:10.013209Z",
     "ts_mst": "2027-01-01 11:06 MST",
@@ -8151,52 +8196,6 @@
      "ttl_seconds": 1800,
      "weight": 1.0
     }
-   },
-   {
-    "ts_utc": "2026-12-31T15:00:08Z",
-    "ts_mst": "2026-12-31 08:00 MST",
-    "agent": "dani",
-    "coin": "BTC",
-    "frame": "6H",
-    "kind": "temp_bottom",
-    "state": "REJECTING",
-    "level": 50456.25,
-    "live": 50707.28,
-    "detail": "inside: 3M bodies 155.29/241.80/210.79 then 48.40, no fresh ground, live back inside +251.03; velocity: 3M PVC gap +68.33; DAY+6H green LONG direction; fight FLAT, wick SMALL",
-    "qstate": {
-     "agent": "dani",
-     "subject": "BTC temp bottom, 6H frame, $50456.25",
-     "setup": "rejected-extreme-long",
-     "probabilities": {
-      "long": 0.62,
-      "short": 0.38
-     },
-     "proposed_side": "long",
-     "phase_deg": 35,
-     "evidence": [
-      "detector REJECTED at BTC 6H bottom 50456.25, evidence_id s28:BTC:6H:bottom:1798718400000",
-      "direction drill-down MONTH red / WEEK green / DAY green / 6H green - DAY+6H both green = direction LONG for the day",
-      "live 50707.28 is +251.03 (+0.50%) back inside above the level, no pierce (pierce band 0.05%)",
-      "inside 3M slowing: bodies 155.29/241.80/210.79 then current 48.40, current 3M low 50556.50 makes no fresh ground below 50456.25",
-      "velocity: 3M PVC gap +68.33 (live minus forming 3M HA close 50643.93) - up off the bottom, not extending down",
-      "fight-building FLAT (approach_combined 39.97% vs baseline 61.91%), wick grade SMALL wick_pct 0.0% lower - context only per E4/E5, never a firing condition",
-      "maturity 6H count 2 green, mature false; DAY count 0, mature false",
-      "counter-evidence priced in phase: forming 1H red body 137.86 expanding vs prior 29.68, MONTH red background",
-      "cross-coin: LTC live 41.07, DAY green / 6H green, 3M PVC gap +0.05 - not extending down with BTC"
-     ],
-     "evidence_ids": [
-      "s28:BTC:6H:bottom:1798718400000"
-     ],
-     "entangled_with": [
-      "BTC level<->pressure at 50456.25",
-      "LTC<->BTC market reference",
-      "call<->any open position on CWL_DaniTrainee at that level"
-     ],
-     "collapse_trigger": "REJECTED confirmed by 6H candle close holding above 50456.25, or level pierced, or close record on any trade fired off this call",
-     "issued_at": "2026-12-31T15:00:08Z",
-     "ttl_seconds": 1800,
-     "weight": 1.0
-    }
    }
   ],
   "lexa": [
@@ -9322,7 +9321,7 @@
     "detail": "4H temp top FORMING, live 0.740% below level, no touch/rejection; fight FLAT, wick SMALL 0%, 3M PVC +0.013% flat; DAY+6H red = SHORT day"
    }
   ],
-  "updated": 1798827450.2220304
+  "updated": 1798827759.5149205
  },
  "longshot_daily": {
   "call_date": "2026-12-31",
@@ -9466,5 +9465,5 @@
    "has_owner_leg": false
   }
  ],
- "exposure_ts": 1798827445.0116465
+ "exposure_ts": 1798827746.0049536
 }
