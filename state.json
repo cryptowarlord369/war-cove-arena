@@ -1,22 +1,22 @@
 {
  "game": "War Cove Arena",
- "engine_ts": 1798819619.373554,
- "published_ts": 1798819621.7070906,
+ "engine_ts": 1798819934.8335392,
+ "published_ts": 1798819938.3028069,
  "prices": {
-  "LTC": 40.07,
-  "BTC": 49074.49,
-  "ETH": 1617.96,
-  "BNB": 463.3,
-  "SOL": 60.64
+  "LTC": 40.13,
+  "BTC": 49147.97,
+  "ETH": 1620.16,
+  "BNB": 464.4,
+  "SOL": 60.77
  },
  "price_timestamps": {
-  "LTC": 1798819619.373554,
-  "BTC": 1798819619.373554,
-  "ETH": 1798819619.373554,
-  "BNB": 1798819619.373554,
-  "SOL": 1798819619.373554
+  "LTC": 1798819934.8335392,
+  "BTC": 1798819934.8335392,
+  "ETH": 1798819934.8335392,
+  "BNB": 1798819934.8335392,
+  "SOL": 1798819934.8335392
  },
- "price_ts": 1798819619.373554,
+ "price_ts": 1798819934.8335392,
  "coins": [
   "LTC",
   "BTC",
@@ -8069,6 +8069,32 @@
   ],
   "lexa": [
    {
+    "ts_utc": "2027-01-01T16:09:11Z",
+    "ts_mst": "2027-01-01 09:09 MST",
+    "agent": "lexa",
+    "coin": "LTC",
+    "frame": "4H",
+    "kind": "temp_bottom",
+    "state": "REJECTING",
+    "origin": "extremes",
+    "level": 39.89244064950445,
+    "live": 40.04,
+    "detail": "REJECTING: 4H bottom lit 16:01:02Z live 39.92, LIT_OFF 16:05:46Z live 40.05, pierced=false (litwatch) - lit->unlit rejection; live 40.04 +0.37% above level; inside 1H forming green HA close 39.9950, 3M PVC gap -0.025% (live 40.04 vs forming 3M HA close 40.05) flat/dying; spreads FAKE (6H +0.244%, 4H +0.113%) no ignition; DAY red / 6H green split drill-down; Q P(long)0.58/P(short)0.42 phase 55deg TTL 900s, evidence_ids none (payload evidence_id null); collapse: pierce below 39.8924 or 4H candle close. LONGSHOT DAILY - AWARENESS ONLY: 2026-12-31 LTC 40.84/38.88 BTC 50548.01/48023.23 lean RED slight."
+   },
+   {
+    "ts_utc": "2027-01-01T16:09:11Z",
+    "ts_mst": "2027-01-01 09:09 MST",
+    "agent": "lexa",
+    "coin": "BTC",
+    "frame": "4H",
+    "kind": "temp_top",
+    "state": "FORMING",
+    "origin": "extremes",
+    "level": 49318.126484941065,
+    "live": 49113.27,
+    "detail": "FORMING only, no touch/rejection: forming 4H red, HA high 49318.13 = HA open (no upper wick), live 49113.27 -0.42% below level, never lit (litwatch hits 0, state clear); wick_grade SMALL upper 0.0%, fight FLAT directional 26.16% vs baseline 30.23%, maturity_day count 0 not mature; 3M PVC gap +0.032% flat; spreads FAKE (6H -0.172%, 4H +0.032%) no ignition; DAY red / 6H red = SHORT drill-down background; Q P(short)0.48/P(long)0.52 phase 80deg TTL 900s evidence_ids [s28:BTC:4H:top:1798819200000]; collapse: touch+REJECTED, pierce above 49318.13, or 4H candle close. LONGSHOT DAILY - AWARENESS ONLY: 2026-12-31 LTC 40.84/38.88 BTC 50548.01/48023.23 lean RED slight."
+   },
+   {
     "ts_utc": "2027-01-01T14:36:45Z",
     "ts_mst": "2027-01-01 07:36 MST",
     "agent": "lexa",
@@ -9274,97 +9300,9 @@
      "ttl_seconds": 900,
      "weight": 1.0
     }
-   },
-   {
-    "ts_utc": "2027-01-01T00:06:33Z",
-    "ts_mst": "2026-12-31 17:06 MST",
-    "agent": "lexa",
-    "coin": "BTC",
-    "frame": "6H",
-    "kind": "temp_top",
-    "state": "FORMING",
-    "origin": "extremes",
-    "level": 49807.97,
-    "live": 49379.89,
-    "detail": "inside: 1H push stalled at 49603.86 well below level, greens littler 220.33/21.28 then red forming body 47.32 - slowing below the level, not at it; velocity: 3M PVC gap -8.69 (-0.0176%) flat",
-    "qstate": {
-     "agent": "lexa",
-     "subject": "BTC 6H temp top @ 49807.97 FORMING",
-     "setup": "proximity-forming-extreme-top",
-     "probabilities": {
-      "short": 0.55,
-      "long": 0.45
-     },
-     "proposed_side": "short",
-     "phase_deg": 60,
-     "evidence": [
-      "own Binance HA (limit 100): forming 6H HA high 49807.9749 exact vs payload 49807.97488812164, red candle HA open 49807.9749 / HA close 49384.5275; live 49379.89 is 0.87% below - proximity_forming only, no touch, pierce or REJECTED event",
-      "inside: 1H push stalled at 49603.86, greens littler 220.33 -> 21.28 then red forming 47.32 - slowing below the level, not at it; FORMING not REJECTING per Audit #8 discipline",
-      "velocity: 3M PVC gap -8.69 (-0.0176% vs forming 3M HA close 49388.5825) flat - no approach velocity toward the level",
-      "fight-building FLAT (payload: directional upper 0.0% at extreme, combined approach 40.90% vs baseline 61.70%); wick SMALL upper 0.0% (E5 grade only, never a trigger)",
-      "maturity: 6H count1 red forming extends run, not mature; DAY red forming, WEEK green forming background; DAY+6H both red forming = SHORT day direction per s22 drill-down",
-      "spreads own math all FAKE (LTC 6H +0.012% / 4H +0.012%, BTC 6H -0.009% / 4H -0.009%) - no ignition/exhaustion; no exit call: only open Lexa position is LTC long P000203 @41.03, 10x guard-pulled, desk/extremes-origin not spread-origin, 3M PVC flat -0.0125% LTC / -0.0176% BTC, no s17 slowing-against or PVC collapse (BTC long P000208 closed -5,051 on engine since last round, not a Lexa exit call); no board due; 3M watch: LTC live 0.10% below just-born 3M HA high 40.07 but proximity is candle-birth incidental and spreads FAKE - no note per prior rounds; LONGSHOT DAILY - AWARENESS ONLY: call 2026-12-30 LTC top 41.06 / bottom 39.17, BTC top 50769.98 / bottom 49123.65, lean RED slight (pulled 2026-12-31T00:14:36Z, within 36h) - never a condition"
-     ],
-     "evidence_ids": [
-      "s28:BTC:6H:top:1798761600000"
-     ],
-     "entangled_with": [
-      "BTC<->LTC primary pair",
-      "level<->pressure at BTC 6H top 49807.97 (fight FLAT)",
-      "BTC 4H top 49703.60 FORMING same candle/move"
-     ],
-     "collapse_trigger": "REJECTED (lit->unlit at 49807.97 with inside slowing, no pierce) or pierce above 49807.97, or 6H candle close for candle 1798761600000",
-     "issued_at": "2027-01-01T00:06:33Z",
-     "ttl_seconds": 900,
-     "weight": 1.0
-    }
-   },
-   {
-    "ts_utc": "2027-01-01T00:06:33Z",
-    "ts_mst": "2026-12-31 17:06 MST",
-    "agent": "lexa",
-    "coin": "BTC",
-    "frame": "4H",
-    "kind": "temp_top",
-    "state": "FORMING",
-    "origin": "extremes",
-    "level": 49703.6,
-    "live": 49379.89,
-    "detail": "inside: same 1H stall at 49603.86, 0.20% below this 4H level, greens littler then red forming - slowing below the level, not at it; velocity: 3M PVC gap -8.69 (-0.0176%) flat; twin read of the BTC 6H top on the same move, not a separate event",
-    "qstate": {
-     "agent": "lexa",
-     "subject": "BTC 4H temp top @ 49703.60 FORMING",
-     "setup": "proximity-forming-extreme-top",
-     "probabilities": {
-      "short": 0.54,
-      "long": 0.46
-     },
-     "proposed_side": "short",
-     "phase_deg": 62,
-     "evidence": [
-      "own Binance HA (limit 100): forming 4H HA high 49703.5988 exact vs payload 49703.59875905707, red candle HA open 49703.5988 / HA close 49384.5300; live 49379.89 is 0.66% below - proximity_forming only, no touch, pierce or REJECTED event",
-      "inside: 1H push stalled at 49603.86 (0.20% below this level), greens littler 220.33 -> 21.28 then red forming 47.32 - slowing below the level, not at it; FORMING not REJECTING",
-      "velocity: 3M PVC gap -8.69 (-0.0176%) flat",
-      "fight-building FLAT (payload: directional upper 0.0% at extreme, combined approach 45.19% vs baseline 60.13%); wick SMALL upper 0.0% (E5 grade only)",
-      "maturity: 6H count1 red forming not mature; DAY+6H red/red forming = SHORT day per s22; twin of BTC 6H top 49807.97 on same candle birth/move - one field, two frame levels, logged separately per frame",
-      "spreads own math all FAKE (LTC 6H +0.012% / 4H +0.012%, BTC 6H -0.009% / 4H -0.009%) - no ignition/exhaustion; no exit call: only open Lexa position is LTC long P000203 @41.03, 10x guard-pulled, desk/extremes-origin not spread-origin, 3M PVC flat -0.0125% LTC / -0.0176% BTC, no s17 slowing-against or PVC collapse (BTC long P000208 closed -5,051 on engine since last round, not a Lexa exit call); no board due; 3M watch: LTC live 0.10% below just-born 3M HA high 40.07 but proximity is candle-birth incidental and spreads FAKE - no note per prior rounds; LONGSHOT DAILY - AWARENESS ONLY: call 2026-12-30 LTC top 41.06 / bottom 39.17, BTC top 50769.98 / bottom 49123.65, lean RED slight (pulled 2026-12-31T00:14:36Z, within 36h) - never a condition"
-     ],
-     "evidence_ids": [
-      "s28:BTC:4H:top:1798761600000"
-     ],
-     "entangled_with": [
-      "BTC 6H top 49807.97 FORMING (same move)",
-      "BTC<->LTC primary pair",
-      "level<->pressure at BTC 4H top 49703.60 (fight FLAT)"
-     ],
-     "collapse_trigger": "REJECTED (lit->unlit at 49703.60 with inside slowing, no pierce) or pierce above 49703.60, or 4H candle close for candle 1798761600000",
-     "issued_at": "2027-01-01T00:06:33Z",
-     "ttl_seconds": 900,
-     "weight": 1.0
-    }
    }
   ],
-  "updated": 1798819621.7071142
+  "updated": 1798819938.3028314
  },
  "longshot_daily": {
   "call_date": "2026-12-31",
@@ -9442,5 +9380,5 @@
   }
  },
  "thesis_groups": [],
- "exposure_ts": 1798819617.011557
+ "exposure_ts": 1798819933.7719421
 }
